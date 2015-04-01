@@ -9,5 +9,5 @@ If a validation script fails, the fast mode may not provide much information abo
 We publish all of the validation scripts, see [listings](ValidationResults) below.  Thus you can read through them and see what they are supposed to do, even without running them.  Although the validation scripts are not intended to be as tutorial as the ISETBIO tutorial scripts, they may also be useful as tutorial examples.
 
 ##  [Installation/configuration for validation](Installation and Configuration for Validation)
-##  [Validation script listings](Validation Listings)
+##  [Validation script listings](ValidationResults)
 
