@@ -43,3 +43,4 @@ _This section contains example validation script that demonstrate different feat
 ####  codedevscripts 
 _This section contains example validation script that demonstrate different features of the @UnitTest framework._ 
 * [ v_numericalPrecision ]( http://isetbio.github.io/isetbio/validationdocs/codedevscripts/v_numericalPrecision/v_numericalPrecision.html) -  Script assessing the effects of rounding at different numerical precisions. 
+* [ v_skeleton ]( http://isetbio.github.io/isetbio/validationdocs/codedevscripts/v_skeleton/v_skeleton.html) -  Skeleton script containing the minimally required code. Copy and add your ISETBIO validation code. 
