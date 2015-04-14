@@ -12,7 +12,8 @@ _This section contains validation scripts for the isetbio cones structure and co
 
 ####  display 
 _This section contains example validation script that demonstrate different features of the @UnitTest framework._ 
-* [ v_DisplayColorConversion ]( http://isetbio.github.io/isetbio/validationdocs/display/v_DisplayColorConversion/v_DisplayColorConversion.html) -  Validate display calibration color conversion against PTB.  Oddly enough, 
+_Note: Script'v_DisplayColorConversion' was updated on 14-Apr-2015 13:48:53 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu)._
+tml) -  Validate display calibration color conversion against PTB.  Oddly enough, 
 * [ v_DisplayLUTinversion ]( http://isetbio.github.io/isetbio/validationdocs/display/v_DisplayLUTinversion/v_DisplayLUTinversion.html) -  Validate display calibration lut inversion against PTB. 
 
 ####  human 
