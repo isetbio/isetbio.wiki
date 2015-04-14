@@ -32,6 +32,8 @@ _This section contains validation scripts related to iset optical images._
 *
 _Note: Script'v_diffuser' was updated on 14-Apr-2015 14:00:21 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu)._
 ion of optical image calculations.  
+
+_Note: Script'v_oi' was updated on 14-Apr-2015 14:25:38 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu)._
 * [ v_oi ]( http://isetbio.github.io/isetbio/validationdocs/optics/v_oi/v_oi.html) -  Test optical image functions 
 
 ####  radiometry 
