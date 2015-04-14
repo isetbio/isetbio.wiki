@@ -7,8 +7,9 @@ _This section contains validation scripts that relate color vision and colorimet
 * [ v_stockman2xyz ]( http://isetbio.github.io/isetbio/validationdocs/color/v_stockman2xyz/v_stockman2xyz.html) -  Test that colorTransformMatrix does the right thing for Stockman-Sharpe to XYZ and back. 
 
 ####  cones 
-_This section contains validation scripts for the isetbio cones structure and code._ 
-* [ v_Cones ]( http://isetbio.github.io/isetbio/validationdocs/cones/v_Cones/v_Cones.html) -  Test cone, lens and macular function calls.  Compare against PTB answers. 
+
+_Note: Script'v_Cones' was updated on 14-Apr-2015 13:53:17 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu)._
+io/isetbio/validationdocs/cones/v_Cones/v_Cones.html) -  Test cone, lens and macular function calls.  Compare against PTB answers. 
 
 ####  display 
 _This section contains example validation script that demonstrate different features of the @UnitTest framework._ 
