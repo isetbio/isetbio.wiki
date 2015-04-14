@@ -38,6 +38,8 @@ _Note: Script'v_oi' was updated on 14-Apr-2015 14:25:38 by nicolas (host name: w
 
 ####  radiometry 
 _This section contains validation scripts for radiometry and related calculations._ 
+
+_Note: Script'v_IrradianceIsomerizations' was updated on 14-Apr-2015 14:26:05 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu)._
 * [ v_IrradianceIsomerizations ]( http://isetbio.github.io/isetbio/validationdocs/radiometry/v_IrradianceIsomerizations/v_IrradianceIsomerizations.html) -  Validate ISETBIO-based irradiance/isomerization computations by comparing to PTB-based irradiance/isomerization computations. 
 
 ####  scene 
