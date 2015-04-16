@@ -17,6 +17,8 @@ _This section contains validation scripts related to display computations._
 
 ####  human 
 _This section contains validation scripts related to human eye computations._ 
+
+***Note: Script 'v_HumanRetinalIlluminance580nm' was updated separately on 16-Apr-2015 09:52:20 by dhb (host name: ray.PSYCH.UPENN.EDU).***
 * [ v_HumanRetinalIlluminance580nm ]( http://isetbio.github.io/isetbio/validationdocs/human/v_HumanRetinalIlluminance580nm/v_HumanRetinalIlluminance580nm.html) -  Validate that a photon flux of 10^15 photons/cm^2/sec at 580 nm corresponds to a retinal illuminance of 590,000 photopic trolands.   
 * [ v_OTFandPupilSize ]( http://isetbio.github.io/isetbio/validationdocs/human/v_OTFandPupilSize/v_OTFandPupilSize.html) -  Validate the ISETBIO's OTF as a function of pupil size by comparing it to the Watson (2013) OTF model. 
 
