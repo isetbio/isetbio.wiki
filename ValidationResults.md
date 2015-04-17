@@ -12,6 +12,8 @@ _This section contains validation scripts for the isetbio cones structure and co
 
 ####  display 
 _This section contains validation scripts related to display computations._ 
+
+***Note: Script 'v_DisplayColorConversion' was updated separately on 17-Apr-2015 14:12:00 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
 * [ v_DisplayColorConversion ]( http://isetbio.github.io/isetbio/validationdocs/display/v_DisplayColorConversion/v_DisplayColorConversion.html) -  Validate display calibration color conversion against PTB.  Oddly enough, this also does some checking of LUT inversion. 
 * [ v_DisplayLUTinversion ]( http://isetbio.github.io/isetbio/validationdocs/display/v_DisplayLUTinversion/v_DisplayLUTinversion.html) -  Validate display calibration lut inversion against PTB. 
 
