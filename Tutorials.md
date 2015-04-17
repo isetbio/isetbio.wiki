@@ -25,6 +25,8 @@ _**Last run performed on 17-Apr-2015 12:29:53**._
 
 ####  display 
 * [ t_display2Scene ](http://isetbio.github.io/isetbio/tutorialdocs/display/t_display2Scene/t_display2Scene.html) 
+
+***Note: Tutorial 't_displayIntroduction' was updated separately on 17-Apr-2015 12:51:10 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
 * [ t_displayIntroduction ](http://isetbio.github.io/isetbio/tutorialdocs/display/t_displayIntroduction/t_displayIntroduction.html) 
 * [ t_displayPSF ](http://isetbio.github.io/isetbio/tutorialdocs/display/t_displayPSF/t_displayPSF.html) 
 * [ t_displayRendering ](http://isetbio.github.io/isetbio/tutorialdocs/display/t_displayRendering/t_displayRendering.html) 
