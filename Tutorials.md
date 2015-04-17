@@ -19,6 +19,8 @@ _**Last run performed on 17-Apr-2015 12:29:53**._
 ***Note: Tutorial 't_colorSpectrum' was updated separately on 17-Apr-2015 12:37:09 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
 
 ***Note: Tutorial 't_colorSpectrum' was updated separately on 17-Apr-2015 12:38:41 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
+
+***Note: Tutorial 't_colorSpectrum' was updated separately on 17-Apr-2015 12:40:56 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
 * [ t_colorSpectrum ](http://isetbio.github.io/isetbio/tutorialdocs/color/t_colorSpectrum/t_colorSpectrum.html) 
 
 ####  display 
