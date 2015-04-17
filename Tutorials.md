@@ -15,6 +15,8 @@ _**Last run performed on 17-Apr-2015 12:29:53**._
 * [ t_colorEnergyQuanta ](http://isetbio.github.io/isetbio/tutorialdocs/color/t_colorEnergyQuanta/t_colorEnergyQuanta.html) 
 * [ t_colorMatching ](http://isetbio.github.io/isetbio/tutorialdocs/color/t_colorMatching/t_colorMatching.html) 
 * [ t_colorMetamerism ](http://isetbio.github.io/isetbio/tutorialdocs/color/t_colorMetamerism/t_colorMetamerism.html) 
+
+***Note: Tutorial 't_colorSpectrum' was updated separately on 17-Apr-2015 12:37:09 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
 * [ t_colorSpectrum ](http://isetbio.github.io/isetbio/tutorialdocs/color/t_colorSpectrum/t_colorSpectrum.html) 
 
 ####  display 
