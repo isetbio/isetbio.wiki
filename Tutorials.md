@@ -54,4 +54,6 @@ _**Last run performed on 17-Apr-2015 13:46:47**._
 * [ t_wvfZernike ](http://isetbio.github.io/isetbio/tutorialdocs/wavefront/t_wvfZernike/t_wvfZernike.html) 
 
 ####  test 
+
+***Note: Tutorial 't_testing' was updated separately on 18-Apr-2015 01:21:17 by nicolas (host name: Ithaka.lan).***
 * [ t_testing ](http://isetbio.github.io/isetbio/tutorialdocs/test/t_testing/t_testing.html) 
