@@ -57,3 +57,4 @@ _**Last run performed on 17-Apr-2015 13:46:47**._
 
 ***Note: Tutorial 't_testing' was updated separately on 18-Apr-2015 01:21:17 by nicolas (host name: Ithaka.lan).***
 * [ t_testing ](http://isetbio.github.io/isetbio/tutorialdocs/test/t_testing/t_testing.html) 
+* [ t_testing2 ](http://isetbio.github.io/isetbio/tutorialdocs/sensor/t_testing2/t_testing2.html) 
