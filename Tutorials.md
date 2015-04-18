@@ -29,7 +29,8 @@ _**Last run performed on 18-Apr-2015 13:45:22**._
 * [ t_eyemovement ](http://isetbio.github.io/isetbio/tutorialdocs/human/t_eyemovement/t_eyemovement.html) 
 * [ t_humanLineSpread ](http://isetbio.github.io/isetbio/tutorialdocs/human/t_humanLineSpread/t_humanLineSpread.html) 
 
-####  optics 
+####  optics* [ t_oiIntro2 ](http://isetbio.github.io/isetbio/tutorialdocs/optics/t_oiIntro2/t_oiIntro2.html) 
+ 
 * [ t_oiCompute ](http://isetbio.github.io/isetbio/tutorialdocs/optics/t_oiCompute/t_oiCompute.html) 
 * [ t_oiIntroduction ](http://isetbio.github.io/isetbio/tutorialdocs/optics/t_oiIntroduction/t_oiIntroduction.html) 
 * [ t_opticsAiryDisk ](http://isetbio.github.io/isetbio/tutorialdocs/optics/t_opticsAiryDisk/t_opticsAiryDisk.html) 
