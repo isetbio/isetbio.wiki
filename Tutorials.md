@@ -12,7 +12,8 @@ _**Last run performed on 18-Apr-2015 13:45:22**._
 * [ t_codeWindowAppearance ](http://isetbio.github.io/isetbio/tutorialdocs/code/t_codeWindowAppearance/t_codeWindowAppearance.html) 
 
 ####  color 
-* [ t_colorEnergyQuanta ](http://isetbio.github.io/isetbio/tutorialdocs/color/t_colorEnergyQuanta/t_colorEnergyQuanta.html) 
+** [ t_colorMetamerism2 ](http://isetbio.github.io/isetbio/tutorialdocs/color/t_colorMetamerism2/t_colorMetamerism2.html) 
+ [ t_colorEnergyQuanta ](http://isetbio.github.io/isetbio/tutorialdocs/color/t_colorEnergyQuanta/t_colorEnergyQuanta.html) 
 * [ t_colorMatching ](http://isetbio.github.io/isetbio/tutorialdocs/color/t_colorMatching/t_colorMatching.html) 
 * [ t_colorMetamerism ](http://isetbio.github.io/isetbio/tutorialdocs/color/t_colorMetamerism/t_colorMetamerism.html) 
 * [ t_colorSpectrum ](http://isetbio.github.io/isetbio/tutorialdocs/color/t_colorSpectrum/t_colorSpectrum.html) 
