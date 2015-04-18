@@ -37,6 +37,7 @@ _**Last run performed on 18-Apr-2015 13:45:22**._
 * [ t_opticsImageFormation ](http://isetbio.github.io/isetbio/tutorialdocs/optics/t_opticsImageFormation/t_opticsImageFormation.html) 
 * [ t_opticsPSFPlot ](http://isetbio.github.io/isetbio/tutorialdocs/optics/t_opticsPSFPlot/t_opticsPSFPlot.html) 
 
+* [ t_sceneKTest ](http://isetbio.github.io/isetbio/tutorialdocs/scene/t_sceneKTest/t_sceneKTest.html) 
 ####  scene 
 * [ t_sceneIntroduction ](http://isetbio.github.io/isetbio/tutorialdocs/scene/t_sceneIntroduction/t_sceneIntroduction.html) 
 * [ t_sceneRGB2Radiance ](http://isetbio.github.io/isetbio/tutorialdocs/scene/t_sceneRGB2Radiance/t_sceneRGB2Radiance.html) 
