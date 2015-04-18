@@ -47,6 +47,7 @@ _**Last run performed on 18-Apr-2015 13:45:22**._
 * [ t_sceneSurfaceModels ](http://isetbio.github.io/isetbio/tutorialdocs/scene/t_sceneSurfaceModels/t_sceneSurfaceModels.html) 
 
 ####  sensor 
+* [ t_sensorExposureValue2 ](http://isetbio.github.io/isetbio/tutorialdocs/sensor/t_sensorExposureValue2/t_sensorExposureValue2.html) 
 * [ t_sensorExposureValue ](http://isetbio.github.io/isetbio/tutorialdocs/sensor/t_sensorExposureValue/t_sensorExposureValue.html) 
 * [ t_sensorSpatialResolution ](http://isetbio.github.io/isetbio/tutorialdocs/sensor/t_sensorSpatialResolution/t_sensorSpatialResolution.html) 
 
