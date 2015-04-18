@@ -29,6 +29,8 @@ _**Last run performed on 18-Apr-2015 13:45:22**._
 
 ####  human 
 * [ t_eyemovement ](http://isetbio.github.io/isetbio/tutorialdocs/human/t_eyemovement/t_eyemovement.html) 
+
+***Note: Tutorial 't_humanLineSpread' was updated separately on 18-Apr-2015 14:13:02 by nicolas (host name: Ithaka.lan).***
 * [ t_humanLineSpread ](http://isetbio.github.io/isetbio/tutorialdocs/human/t_humanLineSpread/t_humanLineSpread.html) 
 
 ####  optics* [ t_oiIntro2 ](http://isetbio.github.io/isetbio/tutorialdocs/optics/t_oiIntro2/t_oiIntro2.html) 
