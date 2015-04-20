@@ -42,3 +42,7 @@ _This section contains validation scripts related to scene generation._
 
 ***Note: Script 'v_sceneReIllumination' was updated separately on 20-Apr-2015 14:38:35 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
 * [ v_sceneReIllumination ]( http://isetbio.github.io/isetbio/validationdocs/scene/v_sceneReIllumination/v_sceneReIllumination.html) -  Validate changes in scene illuminant.  
+
+####  test99 
+_This section contains validation scripts related to scene generation._ 
+* [ v_testExamples ]( http://isetbio.github.io/isetbio/validationdocs/test99/v_testExamples/v_testExamples.html) -  Illustrate and test the types of synthetic scenes. 
