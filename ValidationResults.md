@@ -28,6 +28,8 @@ _This section contains validation scripts related to iset optical images._
 
 ####  radiometry 
 _This section contains validation scripts for radiometry and related calculations._ 
+
+***Note: Script 'v_IrradianceIsomerizations' was updated separately on 20-Apr-2015 14:35:38 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
 * [ v_IrradianceIsomerizations ]( http://isetbio.github.io/isetbio/validationdocs/radiometry/v_IrradianceIsomerizations/v_IrradianceIsomerizations.html) -  Validate ISETBIO-based irradiance/isomerization computations by comparing to PTB-based irradiance/isomerization computations. 
 
 ####  scene 
