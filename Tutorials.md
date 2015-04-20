@@ -52,6 +52,8 @@ _There is no information file (info.txt) for section 'scene'_
 ***Note: Script 't_sceneIntroduction' was updated separately on 20-Apr-2015 16:00:49 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
 
 ***Note: Script 't_sceneIntroduction' was updated separately on 20-Apr-2015 16:01:51 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
+
+***Note: Script 't_sceneIntroduction' was updated separately on 20-Apr-2015 16:12:05 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
 * [ t_sceneIntroduction ](http://isetbio.github.io/isetbio/tutorialdocs/scene/t_sceneIntroduction/t_sceneIntroduction.html) -  An introduction to ISETBIO objects and functions: Scene
 * [ t_sceneRGB2Radiance ](http://isetbio.github.io/isetbio/tutorialdocs/scene/t_sceneRGB2Radiance/t_sceneRGB2Radiance.html) -  Tutorial for how to generate ISET scene for any given bitmap
 * [ t_sceneSurfaceModels ](http://isetbio.github.io/isetbio/tutorialdocs/scene/t_sceneSurfaceModels/t_sceneSurfaceModels.html) -  We create linear basis functions for the Gretag/Macbeth color checker
