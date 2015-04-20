@@ -45,4 +45,6 @@ _This section contains validation scripts related to scene generation._
 
 ####  test99 
 _This section contains validation scripts related to scene generation._ 
+
+***Note: Script 'v_testExamples' was updated separately on 20-Apr-2015 14:44:31 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
 * [ v_testExamples ]( http://isetbio.github.io/isetbio/validationdocs/test99/v_testExamples/v_testExamples.html) -  Illustrate and test the types of synthetic scenes. 
