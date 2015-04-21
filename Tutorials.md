@@ -22,6 +22,8 @@ _There is no information file (info.txt) for section 'color'_
 ####  display 
 _There is no information file (info.txt) for section 'display'_ 
 * [ t_display2Scene ](http://isetbio.github.io/isetbio/tutorialdocs/display/t_display2Scene/t_display2Scene.html) -  Convert an RGB image on a display into a radiometric scene (sceneWindow).
+
+***Note: Script 't_displayIntroduction' was updated separately on 21-Apr-2015 00:12:58 by nicolas (host name: Ithaka.lan).***
 * [ t_displayIntroduction ](http://isetbio.github.io/isetbio/tutorialdocs/display/t_displayIntroduction/t_displayIntroduction.html) -  Introduction to ISETBIO objects and functions: display
 * [ t_displayPSF ](http://isetbio.github.io/isetbio/tutorialdocs/display/t_displayPSF/t_displayPSF.html) -  HJ is updating the display structure calls to account for display point
 * [ t_displayRendering ](http://isetbio.github.io/isetbio/tutorialdocs/display/t_displayRendering/t_displayRendering.html) -  Review of rendering images on a display
