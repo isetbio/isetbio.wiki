@@ -8,9 +8,9 @@
 * Key methods for the OpticalImage have names like oiCreate, oiGet, and oiSet.
 
 #### Questions
-* How should the OpticalImage object interact with the Optics and WavefrontOptics objects?
+* How should the OpticalImage object interact with the Optics, WavefrontOptics, and StilesCrawfordEffect objects?
 
 #### Action items
-* I think we need some sort of type field on the opticalImage structure, so that if we ever deal more carefully with directionality, or ray tracing optics, etc. we can plug and play a bit better.
+* There is a type field in the OpticalImage object, but it is just set to 'opticalimage'.  We might aim for something more specific, and check for it in other places where we compute.  That way, if we ever deal more carefully with directionality, shift-varying optics, or ray tracing optics, etc. we can plug and play a bit better.
 
 #### Relevant tutorials/validations
