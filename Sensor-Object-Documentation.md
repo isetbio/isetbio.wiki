@@ -3,6 +3,7 @@
 
 #### Questions
 * We have a Cone object, which contains information about the spectral sensitivity of the cones.  This is now part of the Sensor object, but there is a lot of baggage left from when the Sensor object described silicon sensors in ISET.
+* It seems to me that this object should hold Lens, Macular, and Cone objects and use them to compute isomerizations (with the possibility that the Cone object be renamed something like Transduction or something similar, so that we can eventually have a Cone object that is a bit more all encompassing if we like.)
 
 #### Action items
 * Strip out stuff not relevant to biology, simply to make this simpler and clearer to deal with.
