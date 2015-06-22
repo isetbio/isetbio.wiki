@@ -7,5 +7,5 @@ This page is a work in progress outline of how we might like to rearrange some o
     * [WavefrontObjects Object](WavefrontOptics Object Documentation)
 * [Sensor Object](Sensor Object Documentation)
     * [Cone Object](Cone Object Documentation)
-* [EyeMovements Object](EyeMovements Object Documentation)
+* [EyeMovement Object](EyeMovement Object Documentation)
 * [OuterSegment Object](OuterSegment Object Documentation)
