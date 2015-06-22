@@ -9,8 +9,8 @@
 * We also have a Display object.  To what degree do our Scene objects know about our Display objects?
 
 #### Action items
-* Add 'type' to scene, and call what we have something like 'flatDiffuse'.  Try to check this field when we pass the scene object to something that computes on it.
-* Have oiCompute check the type of the Scene object it is passed, and use this to determine how the optical image is computed from the scene.
+* There is a type field in the Scene object, but it seems to get set to 'scene'.  We might actually start using it and be a little more specific.
+* If we don't already, we should check the type field when we pass the Scene object to something that computes on it.
 * Understand how Display objects do or don't interact with Scene objects.
 
 #### Relevant tutorials/validations
