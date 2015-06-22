@@ -5,4 +5,4 @@ The basic principle of the architecture is that we have implemented a set of obj
 Our original implementation of objects is in terms of structs and associated methods, but without actually using the support for classes in Matlab.  We are currently exploring using Matlab classes, and for a while things may be mixed between various modes of programming style.  But the basic principle is object oriented, with access to data and computations implemented via methods that act on encapsulated data.
 
 
-(ISETBIO Internals)
+##[Early version of object documentation](ISETBIO Internals) - Overview of some of the key objects
