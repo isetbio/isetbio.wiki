@@ -5,10 +5,11 @@
 * Our primary model of the eye's optics is shift-invariant wavelength-dependent blurring by a point spread function.
 * We currently compute the OpticalImage object from the Scene object, using oiCompute.
 * We currently compute the Sensor object from the OpticalImage object, using sensorCompute or maybe other wrapper functions.
-• Key methods for the OpticalImage have names like oiCreate, oiGet, and oiSet.
+* Key methods for the OpticalImage have names like oiCreate, oiGet, and oiSet.
 
 #### Questions
 
-#### Action Items
+#### Action items
+* I think we need some sort of type field on the opticalImage structure, so that if we ever deal more carefully with directionality, or ray tracing optics, etc. we can plug and play a bit better.
 
 #### Relevant tutorials/validations
