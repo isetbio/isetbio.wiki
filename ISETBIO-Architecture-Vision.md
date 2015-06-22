@@ -8,5 +8,7 @@ This page is a work in progress outline of how we might like to rearrange some o
     * [StilesCrawfordEffect Object](StilesCrawfordEffect Object Documentation)
 * [Sensor Object](Sensor Object Documentation)
     * [Cone Object](Cone Object Documentation)
+    * [Lens Object](Lens Object Documentation)
+    * [Macular Object](Macular Object Documentation)
 * [EyeMovement Object](EyeMovement Object Documentation)
 * [OuterSegment Object](OuterSegment Object Documentation)
