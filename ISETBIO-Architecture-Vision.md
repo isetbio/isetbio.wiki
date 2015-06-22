@@ -5,6 +5,7 @@ This page is a work in progress outline of how we might like to rearrange some o
 * [OpticalImage Object](OpticalImage Object Documentation)
     * [Optics Object](Optics Object Documentation)
     * [WavefrontObjects Object](WavefrontOptics Object Documentation)
+    * [StilesCrawfordEffect Object](StilesCrawfordEffect Object Documentation)
 * [Sensor Object](Sensor Object Documentation)
     * [Cone Object](Cone Object Documentation)
 * [EyeMovement Object](EyeMovement Object Documentation)
