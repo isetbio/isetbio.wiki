@@ -11,6 +11,8 @@ _There is no information file (info.txt) for section 'code'_
 _There is no information file (info.txt) for section 'cones'_ 
 
 ***Note: Script 't_generateConeMosaicImage' was updated separately on 29-Jun-2015 12:06:42 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
+
+***Note: Script 't_generateConeMosaicImage' was updated separately on 29-Jun-2015 12:09:33 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
 * [ t_generateConeMosaicImage ](http://isetbio.github.io/isetbio/tutorialdocs/cones/t_generateConeMosaicImage/t_generateConeMosaicImage.html) -  Show how to make a nice viewable image of a cone mosaic, as well as an
 
 * [ t_codeISETPref ](http://isetbio.github.io/isetbio/tutorialdocs/code/t_codeISETPref/t_codeISETPref.html) -  ISETBIO preferences
