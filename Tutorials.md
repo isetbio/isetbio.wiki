@@ -23,6 +23,8 @@ _There is no information file (info.txt) for section 'color'_
 _There is no information file (info.txt) for section 'cones'_ 
 ***Note: Script 't_generateConeMosaicImage' was updated separately on 29-Jun-2015 12:36:14 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
 * [ t_generateConeMosaicImage ](http://isetbio.github.io/isetbio/tutorialdocs/cones/t_generateConeMosaicImage/t_generateConeMosaicImage.html) -  Show how to make a nice viewable image of a cone mosaic, as well as an image representing the photon responses. 
+
+***Note: Script 't_generateConeMosaicImageUsingISETBIOfunctions' was updated separately on 29-Jun-2015 12:41:15 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
 * [ t_generateConeMosaicImageUsingISETBIOfunctions ](http://isetbio.github.io/isetbio/tutorialdocs/cones/t_generateConeMosaicImageUsingISETBIOfunctions/t_generateConeMosaicImageUsingISETBIOfunctions.html) -  
 
 ####  display 
