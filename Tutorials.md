@@ -71,3 +71,4 @@ _There is no information file (info.txt) for section 'wavefront'_
 * [ t_wvfZernike ](http://isetbio.github.io/isetbio/tutorialdocs/wavefront/t_wvfZernike/t_wvfZernike.html) -  Representing wavefront aberrations using Zernike polynomials.
 
 
+* [ t_generateConeMosaicImageUsingNativeISETBIOfunctions ](http://isetbio.github.io/isetbio/tutorialdocs/cones/t_generateConeMosaicImageUsingNativeISETBIOfunctions/t_generateConeMosaicImageUsingNativeISETBIOfunctions.html) -  Show an anterlative way to make a nice viewable image of a cone mosaic, as well as an image representing the photon responses  using native ISETBIO functions. 
