@@ -6,14 +6,13 @@ _**Last run performed on 29-Jun-2015 11:02:39**._
 ####  code 
 _There is no information file (info.txt) for section 'code'_ 
 * [ t_codeFFTinMatlab ](http://isetbio.github.io/isetbio/tutorialdocs/code/t_codeFFTinMatlab/t_codeFFTinMatlab.html) -  Explains the Matlab conventions for transforming from space to the frequency domain.  
-<<<<<<< HEAD
 
 ####  cones 
 _There is no information file (info.txt) for section 'cones'_ 
 
 ***Note: Script 't_generateConeMosaicImage' was updated separately on 29-Jun-2015 12:06:42 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
 * [ t_generateConeMosaicImage ](http://isetbio.github.io/isetbio/tutorialdocs/cones/t_generateConeMosaicImage/t_generateConeMosaicImage.html) -  Show how to make a nice viewable image of a cone mosaic, as well as an
-=======
+
 * [ t_codeISETPref ](http://isetbio.github.io/isetbio/tutorialdocs/code/t_codeISETPref/t_codeISETPref.html) -  ISETBIO preferences
 * [ t_codeImageMultiview ](http://isetbio.github.io/isetbio/tutorialdocs/code/t_codeImageMultiview/t_codeImageMultiview.html) -  Illustrate how to display multiple RGB images from one of the current
 * [ t_codeROI ](http://isetbio.github.io/isetbio/tutorialdocs/code/t_codeROI/t_codeROI.html) -  How to retrieve data from a region of interest in isetbio.
