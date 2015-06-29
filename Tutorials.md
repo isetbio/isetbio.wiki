@@ -21,6 +21,9 @@ _There is no information file (info.txt) for section 'color'_
 
 ####  cones 
 _There is no information file (info.txt) for section 'cones'_ 
+***Note: Script 't_generateConeMosaicImage' was updated separately on 29-Jun-2015 12:36:14 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
+* [ t_generateConeMosaicImage ](http://isetbio.github.io/isetbio/tutorialdocs/cones/t_generateConeMosaicImage/t_generateConeMosaicImage.html) -  Show how to make a nice viewable image of a cone mosaic, as well as an image representing the photon responses. 
+* [ t_generateConeMosaicImageUsingISETBIOfunctions ](http://isetbio.github.io/isetbio/tutorialdocs/cones/t_generateConeMosaicImageUsingISETBIOfunctions/t_generateConeMosaicImageUsingISETBIOfunctions.html) -  
 
 ####  display 
 _There is no information file (info.txt) for section 'display'_ 
@@ -65,6 +68,4 @@ _There is no information file (info.txt) for section 'wavefront'_
 * [ t_wvfAstigmatism ](http://isetbio.github.io/isetbio/tutorialdocs/wavefront/t_wvfAstigmatism/t_wvfAstigmatism.html) -  Compute the wavefront-based PSF for various astigmatism and blur levels.
 * [ t_wvfZernike ](http://isetbio.github.io/isetbio/tutorialdocs/wavefront/t_wvfZernike/t_wvfZernike.html) -  Representing wavefront aberrations using Zernike polynomials.
 
-***Note: Script 't_generateConeMosaicImage' was updated separately on 29-Jun-2015 12:36:14 by nicolas (host name: wal-isc-video015.isc-video.upenn.edu).***
-* [ t_generateConeMosaicImage ](http://isetbio.github.io/isetbio/tutorialdocs/cones/t_generateConeMosaicImage/t_generateConeMosaicImage.html) -  Show how to make a nice viewable image of a cone mosaic, as well as an image representing the photon responses. 
-* [ t_generateConeMosaicImageUsingISETBIOfunctions ](http://isetbio.github.io/isetbio/tutorialdocs/cones/t_generateConeMosaicImageUsingISETBIOfunctions/t_generateConeMosaicImageUsingISETBIOfunctions.html) -  
+
