@@ -1,7 +1,7 @@
 
-The Image System Engineering Toolbox for Biology (ISETBIO) is a Matlab toolbox designed that integrates vision science calculations, starting with the scene radiance, through the optics, and into the front end (retina, and ultimately beyond) of biological visual systems. 
+The Image System Engineering Toolbox for Biology (ISETBIO) is a Matlab toolbox designed to integrate vision science calculations. The tools enable you to compute from the scene radiance, through the optics, and into the front end (retina, and ultimately beyond) of biological visual systems. 
 
-# Documentation
+## Documentation
 
 * [Introduction](Introduction) 
 * [Installation](ISETBIO Installation) 
@@ -10,7 +10,7 @@ The Image System Engineering Toolbox for Biology (ISETBIO) is a Matlab toolbox d
 * [Validation](ISETBIO Validation) 
 * [For Developers](Developer Information) 
 
-# Related links
+## Related links
 
 * [Wandell's Foundations of Vision](http://foundationsofvision.stanford.edu/)
 * [Psychophysics Toolbox](http://psychtoolbox.org)
