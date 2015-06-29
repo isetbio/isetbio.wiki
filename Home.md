@@ -4,17 +4,17 @@ The Image System Engineering Toolbox for Biology (ISETBIO) is a Matlab toolbox d
 
 # Documentation
 
-####[Installing ISETBIO](ISETBIO Installation) - How to install ISETBIO
-####[Introduction to ISETBIO](Introduction) - Introduction to the tools
-####[Introduction to Architecture](ISETBIO Architecture Overview) - ISETBIO architecture
-####[ISETBIO Tutorials](TutorialsOverview) - Overview of tutorial scripts
-####[ISETBIO Validation](ISETBIO Validation) - Overview of validation scripts
-####[Info for Developers](Developer Information) - Nuts and bolts
+* [Installing ISETBIO](ISETBIO Installation) 
+* [Introduction to ISETBIO](Introduction) 
+* [Introduction to Architecture](ISETBIO Architecture Overview) 
+* [ISETBIO Tutorials](TutorialsOverview) 
+* [ISETBIO Validation](ISETBIO Validation) 
+* [Info for Developers](Developer Information) 
 
-# Related projects/links
+# Related links
 
-####[Wandell's Foundations of Vision](http://foundationsofvision.stanford.edu/)
-####[Psychophysics Toolbox](http://psychtoolbox.org)
-####[RenderToolbox3](http://rendertoolbox.org)
-####[Silent Substitution Toolbox](http://silentsubstitutiontoolbox.org)
-####[Brainard Lab Toolbox](https://github.com/DavidBrainard/BrainardLabToolbox)
+* [Wandell's Foundations of Vision](http://foundationsofvision.stanford.edu/)
+* [Psychophysics Toolbox](http://psychtoolbox.org)
+* [RenderToolbox3](http://rendertoolbox.org)
+* [Silent Substitution Toolbox](http://silentsubstitutiontoolbox.org)
+* [Brainard Lab Toolbox](https://github.com/DavidBrainard/BrainardLabToolbox)
