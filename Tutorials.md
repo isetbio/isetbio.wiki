@@ -74,3 +74,4 @@ _There is no information file (info.txt) for section 'wavefront'_
 * [ t_wvfAstigmatism ](http://isetbio.github.io/isetbio/tutorialdocs/wavefront/t_wvfAstigmatism/t_wvfAstigmatism.html) -  Compute the wavefront-based PSF for various astigmatism and blur levels.
 * [ t_wvfZernike ](http://isetbio.github.io/isetbio/tutorialdocs/wavefront/t_wvfZernike/t_wvfZernike.html) -  Representing wavefront aberrations using Zernike polynomials.
 >>>>>>> 56d4170eb6e187fb2b49cf452a2963a3f4fd65d1
+* [ t_generateConeMosaicImageUsingISETBIOfunctions ](http://isetbio.github.io/isetbio/tutorialdocs/cones/t_generateConeMosaicImageUsingISETBIOfunctions/t_generateConeMosaicImageUsingISETBIOfunctions.html) -  
