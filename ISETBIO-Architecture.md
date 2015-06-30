@@ -1,4 +1,4 @@
-ISETBIO is written in terms of critical data structures that represent the essential elements of visual encoding and processing.  These include descriptions of the scene, the optics, the photoreceptors, and so forth. Each structure is implemented as either a structure with corresponding set/get/create/plot routines, or as a class.  Computations are implemented with respect to these data structures.
+ISETBIO is organized conceptually in terms of the critical data structures that encode and process the visual image.  These structures capture of quantitative properties of the scene, the optics, the photoreceptors, and so forth. Each structure is implemented as either a structure with corresponding set/get/create/plot routines, or as a class.  Computations are implemented with respect to these data structures.
 
 For example, the scene data structure describes the scene radiance (photons).  In the simplest case, the scene is simply a lambertian radiance field originating from a single plane.  The scene structure is general enough to include depth information.  The entire package is being extended to compute depth-of-field and the light field (plenoptic function).
 
