@@ -8,4 +8,4 @@ The code base is constantly evolving and being checked by many different individ
 
 The current scope of the project begins with specifications of the scene, optics, photoreceptors, retinal encoding, eye movements, and various computational classifiers.  Our ambitions go beyond this scope.  After we get some experience with the current scope, we will decide how much further we can advance the ideas and implementations. 
 
-For more information, see [ISETBIO Tutorials](TutorialsOverview) and [ISETBIO Architecture]()
+For more information, see [Tutorials](TutorialsOverview) and [Architecture](ISETBIO Architecture)
