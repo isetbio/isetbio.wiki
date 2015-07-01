@@ -4,9 +4,13 @@ For example, the scene data structure describes the scene radiance (photons).  I
 
 The optical image represents the irradiance distribution at the cone photoreceptors. There are several computational models that implement the transformation: diffraction limited, shift invariant, and wavefront aberrations. Lens pigment density is included in the calculation. The current implementation of the optics of the human eye include models based on measured wavefront aberrations and a computation defined by Marimont and Wandell. We expect to incorporate the Gullstrand eye model.
 
-The irradiance is transformed into a spatial array of cone absorptions.  This transformation includes information about the macular pigment and photopigment optical density. Eye movements are simulated, and the photon absorptions can be modeled for the cone (and rod) mosaics. We are implementing models of the dynamic voltage responses. 
+The irradiance is transformed into a spatial array of cone absorptions.  The cone mosaic properties can be controlled to create models of dichromacy and anomalous trichromacy. The cone absorption calculations account for information about the macular pigment and photopigment optical density. 
 
-Our original implementation of objects is in terms of structs and associated methods, but without actually using the support for classes in Matlab.  We are currently exploring using Matlab classes, and for a while things may be mixed between various modes of programming style.  But the basic principle is object oriented, with access to data and computations implemented via methods that act on encapsulated data.
+Eye movements are simulated, and the photon absorptions can be modeled for the cone (and rod) mosaics. We are implementing models of the dynamic voltage responses.
+
+There is also a model of a visual display and calibration data about various displays. The display and data are included to assist in simulations relating to visual psychophysics.
+
+Finally, there are routines to perform computational observer calculations that assess how much information is present in the simulated biological signals.
 
 #####[Architecture vision](ISETBIO Architecture Vision) - Where we might go in the near term
 #####[Object documentation, 2014-15](ISETBIO Internals) - Initial stab at documentation
