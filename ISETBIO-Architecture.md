@@ -13,4 +13,4 @@ There is also a model of a visual display and calibration data about various dis
 Finally, there are routines to perform computational observer calculations (using support vector machines and other classifiers) that assess how much information is present in the simulated biological signals.
 
 #####[Architecture vision](ISETBIO Architecture Vision) - Where we might go in the near term
-#####[Object documentation, 2014-15](ISETBIO Internals) - Initial stab at documentation
+#####[Object documentation, 2014-15](ISETBIO Internals) - An initial stab at data structure documentation
