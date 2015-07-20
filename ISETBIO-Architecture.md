@@ -1,6 +1,6 @@
 ISETBIO is organized conceptually in terms of several critical components of biological vision.  For example, representations encapsulate the quantitative properties of the input scene, the physiological optics, the photoreceptor absorptions, and so forth. These elements are implemented as either a Matlab structure (with corresponding set/get/create/plot routines) or as a Matlab class.  Computations are implemented as transformations between these data objects.
 
-The **scene** data structure describes the scene radiance (photons).  In the simplest case, the scene is simply a lambertian spectral radiance field originating from a single plane.  In more complex calculations, the scene includes depth information.  
+The **scene** data structure describes the scene radiance (photons).  In the simplest case, the scene is a lambertian spectral radiance field originating from a single plane.  In more complex calculations, the scene includes depth information.  We are developing methods to represent even the angle of the rays emitted from each point and incident at the front of the lens (light fields).
 
 The **optics** includes information about the cornea, lens and pupil that enable calculations about depth-of-field and light field (plenoptic function). Using the scene and optics, we compute the spectral irradiance image at the cone photoreceptors. There are several computational models that implement the transformation: diffraction limited, shift invariant, and wavefront aberrations. 
 
