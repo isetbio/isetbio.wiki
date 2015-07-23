@@ -20,6 +20,8 @@ _This section contains validation scripts related to display computations._
 ***Note: Script 'v_DisplayColorConversion' was updated separately on 23-Jul-2015 09:49:36 by dhb (host name: wal-apn.339.wlan.wireless-pennnet.upenn.edu).***
 
 ***Note: Script 'v_DisplayColorConversion' was updated separately on 23-Jul-2015 09:50:04 by dhb (host name: wal-apn.339.wlan.wireless-pennnet.upenn.edu).***
+
+***Note: Script 'v_DisplayColorConversion' was updated separately on 23-Jul-2015 10:01:30 by dhb (host name: wal-apn.339.wlan.wireless-pennnet.upenn.edu).***
 * [ v_DisplayColorConversion ]( http://isetbio.github.io/isetbio/validationdocs/display/v_DisplayColorConversion/v_DisplayColorConversion.html) -  Validate display calibration color conversion against PTB.  Oddly enough, this also does some checking of LUT inversion. 
 * [ v_DisplayLUTinversion ]( http://isetbio.github.io/isetbio/validationdocs/display/v_DisplayLUTinversion/v_DisplayLUTinversion.html) -  Validate display calibration lut inversion against PTB. 
 * [ v_PTBcalStructToIsetbioDisplayObjectAndBack ]( http://isetbio.github.io/isetbio/validationdocs/display/v_PTBcalStructToIsetbioDisplayObjectAndBack/v_PTBcalStructToIsetbioDisplayObjectAndBack.html) -  Validate conversion of PTBcalStruct to isetbio display object and back. 
