@@ -8,7 +8,7 @@ If you would simply like to read through the current validation scripts, please 
 
 To run the validation scripts you will need the UnitTestToolbox on your Matlab path and configured.  See [installation/configuration for validation](Installation and Configuration for Validation). Once you have ISETBIO and the UnitTestToolbox on your path, you can run the full validation suite with the script 
 
- ValidateAllFast 
+ * ValidateAllFast 
 
 Although this is not fast in an absolute sense (it will take some time to run them all, go get a cup of coffee or plan your next vacation while it runs).  But the script is fast in that it does its checks against a compact (hashed) version of the ground truth results.  The hashed ground truth data are included as part of the ISETBIO distribution.
 
