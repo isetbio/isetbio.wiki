@@ -13,7 +13,7 @@ The Image System Engineering Toolbox for Biology (ISETBIO) is a Matlab toolbox d
 ## Projects using ISETBIO
 
 * [Brainard Lab Illumination Discrimination Calculations](https://github.com/isetbio/BLIlluminationDiscriminationCalcs)
-* [Brainard Lab Hyperspectal Image Computations](  )
+* [Brainard Lab Hyperspectal Image Computations](https://github.com/isetbio/BLHyperspectralImageComputations)
 * [Brainard Figure Code](https://github.com/DavidBrainard/BrainardFigListings/)
 * [Brainard/Stockman Book Figure Code](https://github.com/DavidBrainard/ColorBookListings/)
 
