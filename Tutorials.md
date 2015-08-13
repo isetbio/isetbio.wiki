@@ -74,6 +74,8 @@ _This section contains tutorial scripts related to the sensor structure._
 ####  wavefront 
 _This section contains tutorial scripts related to wavefront optics._ 
 * [ t_wvfAstigmatism ](http://isetbio.github.io/isetbio/tutorialdocs/wavefront/t_wvfAstigmatism/t_wvfAstigmatism.html) -  Compute the wavefront-based PSF for various astigmatism and blur levels.
+
+***Note: Script 't_wvfPlot' was updated separately on 13-Aug-2015 07:18:35 by dhb (host name: ray.PSYCH.UPENN.EDU).***
 * [ t_wvfPlot ](http://isetbio.github.io/isetbio/tutorialdocs/wavefront/t_wvfPlot/t_wvfPlot.html) - 
 * [ t_wvfPupilSize ](http://isetbio.github.io/isetbio/tutorialdocs/wavefront/t_wvfPupilSize/t_wvfPupilSize.html) - 
 * [ t_wvfZernickeSet ](http://isetbio.github.io/isetbio/tutorialdocs/wavefront/t_wvfZernickeSet/t_wvfZernickeSet.html) -  Illustrate the effects on the PSF of adjusting different Z-coefficients.
