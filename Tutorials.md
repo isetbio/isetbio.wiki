@@ -55,6 +55,8 @@ _This section contains tutorial scripts related to the optics of the eye._
 * [ t_oiIntroduction ](http://isetbio.github.io/isetbio/tutorialdocs/optics/t_oiIntroduction/t_oiIntroduction.html) -  Introduction to ISET objects and functions:  The optical image (OI)
 * [ t_oiWave ](http://isetbio.github.io/isetbio/tutorialdocs/optics/t_oiWave/t_oiWave.html) -  Do some unit testing about changing the wavelength samples in a scene and
 * [ t_opticsAiryDisk ](http://isetbio.github.io/isetbio/tutorialdocs/optics/t_opticsAiryDisk/t_opticsAiryDisk.html) -  Plotting an Airy disk for diffraction limited optics.
+
+***Note: Script 't_opticsDiffraction' was updated separately on 13-Aug-2015 07:26:09 by dhb (host name: ray.PSYCH.UPENN.EDU).***
 * [ t_opticsDiffraction ](http://isetbio.github.io/isetbio/tutorialdocs/optics/t_opticsDiffraction/t_opticsDiffraction.html) -  Calculate images using diffraction limited optics and a few simple examples.
 * [ t_opticsImageFormation ](http://isetbio.github.io/isetbio/tutorialdocs/optics/t_opticsImageFormation/t_opticsImageFormation.html) -  Tutorial on optics and image formation
 * [ t_opticsPSFPlot ](http://isetbio.github.io/isetbio/tutorialdocs/optics/t_opticsPSFPlot/t_opticsPSFPlot.html) -  Plot the point spread function (PSF) for diffraction limited optics
