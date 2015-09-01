@@ -1,6 +1,7 @@
 * [Home](Home)
   * [Introduction](Introduction) 
   * [Installation](ISETBIO Installation) 
+  * [Getting Started] (Getting Started)
   * [Architecture](ISETBIO Architecture) 
   * [Tutorials](ISETBIO Tutorials) 
   * [Validation](ISETBIO Validation) 
