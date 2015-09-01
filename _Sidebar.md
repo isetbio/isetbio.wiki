@@ -3,6 +3,6 @@
   * [Installation](ISETBIO Installation) 
   * [Getting Started] (Getting Started)
   * [Architecture](ISETBIO Architecture) 
-  * [Tutorials](ISETBIO Tutorials) 
+  * [Tutorial scripts](Tutorials) 
   * [Validation](ISETBIO Validation) 
   * [For Developers](Developer Information) 
