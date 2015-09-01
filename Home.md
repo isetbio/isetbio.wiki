@@ -4,7 +4,8 @@ The Image System Engineering Toolbox for Biology (ISETBIO) is a Matlab toolbox d
 ## Documentation
 
 * [Introduction](Introduction) 
-* [Installation](ISETBIO Installation) 
+* [Installation](ISETBIO Installation)
+# [Getting Started](Getting Started) 
 * [Architecture](ISETBIO Architecture) 
 * [Tutorials](ISETBIO Tutorials) 
 * [Validation](ISETBIO Validation) 
