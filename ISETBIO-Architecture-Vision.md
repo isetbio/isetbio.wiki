@@ -14,4 +14,5 @@ Our original implementation of objects is in terms of structs and associated met
         * [Macular Object](Macular Object Documentation)
         * [Cone Object](Cone Object Documentation)
         * [OuterSegment Object](OuterSegment Object Documentation)
+    * [Inner retina](Inner retina ganglion cell mosaics)
     * [EyeMovement Object](EyeMovement Object Documentation)
