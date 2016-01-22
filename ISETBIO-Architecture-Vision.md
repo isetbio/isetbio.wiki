@@ -1,6 +1,6 @@
-This page is a work in progress outline of how we might like to rearrange some of our current objects.  Ideally, we will tune up each of the object descriptions so that eventually the code and documentation come to agree, and are something we are happy with.
+This page is aspirational, describing how we might like to create and organize visual pathway objects. We will update the object descriptions so that eventually the code and documentation come to agree.
 
-Our original implementation of objects is in terms of structs and associated methods, but without actually using the support for classes in Matlab.  We are currently exploring using Matlab classes, and for a while things may be mixed between various modes of programming style.  But the basic principle is object oriented, with access to data and computations implemented via methods that act on encapsulated data.
+Our original implementation of objects is in terms of structs and associated methods, but without actually using the support for classes in Matlab.  We are transitioning into relying heavily on Matlab classes. For a while programming organization will be mixed between various modes of programming style.  But in both cases the basic code is object oriented, with access to data and computations implemented via methods that act on encapsulated data.
 
 * [Scene Object](Scene Object Documentation)
 * [Display Object](Display Object Documentation)
