@@ -2,9 +2,9 @@ This page is a work in progress outline of how we might like to rearrange some o
 
 Our original implementation of objects is in terms of structs and associated methods, but without actually using the support for classes in Matlab.  We are currently exploring using Matlab classes, and for a while things may be mixed between various modes of programming style.  But the basic principle is object oriented, with access to data and computations implemented via methods that act on encapsulated data.
 
+* [Scene Object](Scene Object Documentation)
+* [Display Object](Display Object Documentation)
 * [Eyeball Object](Eyeball Object Documentation)
-    * [Scene Object](Scene Object Documentation)
-    * [Display Object](Display Object Documentation)
     * [Optical Image Object](Optical Image Object Documentation)
         * [Optics Object](Optics Object Documentation)
         * [WavefrontOptics Object](WavefrontOptics Object Documentation)
@@ -15,10 +15,12 @@ Our original implementation of objects is in terms of structs and associated met
         * [Lens Object](Lens Object Documentation)
         * [Macular Object](Macular Object Documentation)
     * [Ganglion cell mosaics and mdoels](Inner retina)
-    * [EyeMovement Object](EyeMovement Object Documentation)
-    * [LGN Object]
-    * [V1 Object]
-    * [Pulvinar Object]
-    * [Extrastriate regions]
-      *[MT]
-      *[V2]
+* [EyeMovement Object](EyeMovement Object Documentation)
+* [LGN Object]
+* [V1 Object]
+* [Extrastriate regions]
+   *[MT]
+   *[V2]
+* [Pulvinar Object]
+
+
