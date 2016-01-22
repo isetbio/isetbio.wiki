@@ -16,10 +16,9 @@ Our original implementation of objects is in terms of structs and associated met
         * [Macular Object](Macular Object Documentation)
     * [Ganglion cell mosaics and mdoels](Inner retina)
     * [EyeMovement Object](EyeMovement Object Documentation)
-
-* [LGN Object]
-* [V1 Object]
-* [Pulvinar Object]
-* [Extrastriate regions]
-   *[MT]
-   *[V2]
+    * [LGN Object]
+    * [V1 Object]
+    * [Pulvinar Object]
+    * [Extrastriate regions]
+      *[MT]
+      *[V2]
