@@ -10,9 +10,16 @@ Our original implementation of objects is in terms of structs and associated met
         * [WavefrontOptics Object](WavefrontOptics Object Documentation)
         * [StilesCrawfordEffect Object](Stiles Crawford Effect Object Documentation)
     * [Sensor Object](Sensor Object Documentation)
+        * [OuterSegment Object](OuterSegment Object Documentation)
+        * [Cone Object](Cone Object Documentation)
         * [Lens Object](Lens Object Documentation)
         * [Macular Object](Macular Object Documentation)
-        * [Cone Object](Cone Object Documentation)
-        * [OuterSegment Object](OuterSegment Object Documentation)
-    * [Ganglion cell mosaics and mdoels](Inner retina )
+    * [Ganglion cell mosaics and mdoels](Inner retina)
     * [EyeMovement Object](EyeMovement Object Documentation)
+
+* [LGN Object]
+* [V1 Object]
+* [Pulvinar Object]
+* [Extrastriate regions]
+   *[MT]
+   *[V2]
