@@ -8,16 +8,19 @@ Our plan for the ganglion cell mosaics of the inner retina includes these classe
 
 % The class creation and interactions would look something like this, where ir means inner retina and msc means mosaic.
 % Rough code look is:
+
     ir = innerRetina;  % Create the object with default parameters
 
 % Create a mosaic with a computational method. 
-    ir.mosaicCreate('parasol','LN'); 
-    ir.mosaicCreate('midget','coupled-GLM');
+
+    `ir.mosaicCreate('parasol','LN'); `
+    `ir.mosaicCreate('midget','coupled-GLM');`
 
 % The mosaic will be attached to the inner retina object so that ir.mosaic{1} will be the relevant mosaic object.
 
 % The stimulus can be of several types, from a dynamic scene or potentially a outer segment response structure.
 % To compute at the inner retina level, we will loop over the mosaics
+
  ir.compute(stimulus);
 % This would just be
     for ii=1:length(ir.mosaics)
