@@ -1,4 +1,4 @@
-Draft.  JG/BW
+PROPOSAL FOR IR/MOSAIC STRUCTURE  JG/BW
 
 Our plan for the ganglion cell mosaics of the inner retina includes these classes.
 
