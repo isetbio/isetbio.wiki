@@ -5,7 +5,7 @@ Our original implementation of objects is in terms of structs and associated met
 * [Eyeball Object](Eyeball Object Documentation)
     * [Scene Object](Scene Object Documentation)
     * [Display Object](Display Object Documentation)
-    * [OpticalImage Object](Optical Image Object Documentation)
+    * [Optical Image Object](Optical Image Object Documentation)
         * [Optics Object](Optics Object Documentation)
         * [WavefrontOptics Object](WavefrontOptics Object Documentation)
         * [StilesCrawfordEffect Object](Stiles Crawford Effect Object Documentation)
