@@ -8,7 +8,7 @@ The **photoreceptor mosaic** is represented as well, and the properties of the c
 
 As noted above, important biological factors, such as lens pigment and macular pigment, are included in the calculations. These too are implemented as data structures. Eye movements are simulated and the photon absorptions can be modeled for the cone (and rod) mosaics. We are implementing models of the spatiotemporal array of cone voltages.
 
-We are in the midst of implementing several models of **ganglion cell mosaics**.  These include include the different cell types and different computational models (linear-nonlinear, coupled-GLM, and others).
+We are in the midst of implementing several models of **ganglion cell mosaics** as they would be found in the inner retina.  These include include the different cell types and different computational models (linear-nonlinear, coupled-GLM, and others).
 
 There is also a model of a **visual display** and calibration data about various displays. The display and data are included to assist in simulations relating to visual psychophysics and physiology.
 
