@@ -6,8 +6,6 @@ The repository is open so that anyone can download data from the site.
 
 To upload to the site requires permission.  Please contact one of us if you think you have something you would like to add to the repository.
 
-#ISETBIO data resources
-
 ## Multispectral and hyperspectral natural Scenes
 
 Define what that means
