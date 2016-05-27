@@ -1,0 +1,13 @@
+There are two types of data we keep in the repository.  One set of data comprise files that we use to test the integrity of the code.  These are in a directory called validation.
+
+The data we focus on here are used for scientific analysis and testing.  We call these resources, and we describe the organization and content of the data here.
+
+The repository is open so that anyone can download data from the site.
+
+To upload to the site requires permission.  Please contact one of us if you think you have something you would like to add to the repository.
+
+ISETBIO data resources
+
+
+ISETBIO validation files
+
