@@ -17,4 +17,4 @@ Finally, a very few people may want to examine every bit of the validation code 
 ##  [Installation/configuration for validation](Installation and Configuration for Validation)
 ##  [Validation script listings](ValidationResults)
 ##  Remote Data Toolbox (About)
-
+Here, we should describe the use of the RDT mechanism and give pointers to the validation sections of the RDT usage.
