@@ -8,20 +8,29 @@ To upload to the site requires permission.  Please contact one of us if you thin
 
 #ISETBIO data resources
 
-## Fixed natural Scenes
+## Multispectral and hyperspectral natural Scenes
 
-Testing stimuli
+Define what that means
+
+Link to Joyce's pages showing the Stanford scenes
+
+Offer a general link to the other database scenes the NC put in there.
+
+
+## Testing stimuli
+
 We precomputed a range of stimuli that are used for simple testing protocols.  These stimuli are useful when you are developing code and want to create some intuitions about how you the algorithm is working and whether the code makes sense.
 
-Moving bars
-Large field gratings
-White noise
-Gabor patches
-Intensity ramp
-Resolution targets (E)
-Natural scene examples with eye movements
+* Moving bars
+* Large field gratings
+* White noise
+* Gabor patches
+* Intensity ramp
+* Resolution targets (E)
+* Natural scene examples with eye movements
 
-## ISETBIO validation files
+## Validation files
+
 
 See the validation page.
 
