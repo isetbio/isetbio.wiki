@@ -1,4 +1,4 @@
-There are two types of data we keep in the repository.  One set of data comprise files that we use to test the integrity of the code.  These are in a directory called validation.
+We maintain two types of data in the repository.  One set of data comprise files that we use to test the integrity of the code.  These are in a directory called validation.
 
 The data we focus on here are used for scientific analysis and testing.  We call these resources, and we describe the organization and content of the data here.
 
@@ -6,8 +6,23 @@ The repository is open so that anyone can download data from the site.
 
 To upload to the site requires permission.  Please contact one of us if you think you have something you would like to add to the repository.
 
-ISETBIO data resources
+#ISETBIO data resources
 
+## Fixed natural Scenes
 
-ISETBIO validation files
+Testing stimuli
+We precomputed a range of stimuli that are used for simple testing protocols.  These stimuli are useful when you are developing code and want to create some intuitions about how you the algorithm is working and whether the code makes sense.
+
+Moving bars
+Large field gratings
+White noise
+Gabor patches
+Intensity ramp
+Resolution targets (E)
+Natural scene examples with eye movements
+
+## ISETBIO validation files
+
+See the validation page.
+
 
