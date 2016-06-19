@@ -4,13 +4,19 @@ The data we focus on here are used for scientific analysis and testing.  We call
 
 The repository is open so that anyone can download data from the site.
 
+
 To upload to the site requires permission.  Please contact one of us if you think you have something you would like to add to the repository.
 
 ## Multispectral and hyperspectral natural Scenes
 
-Define what that means
+We use hyperspectral to refer to data that were captured by a series of narrowband sensors across the wavelength dimension. We have data from the group at Manchester and the group at Stanford here.
 
-Link to Joyce's pages showing the Stanford scenes
+* [Manchester 2002 data](http://www.imageval.com/2002-manchester-database/)
+* [Manchester 2004 data](http://www.imageval.com/manchester-2004-database/)
+
+We use multiband to refer to data that were captured by a series of broadband sensors and then converted to the wavelength representation, typically by using linear models.  We have data from the Stanford group here.
+
+
 
 Offer a general link to the other database scenes the NC put in there.
 
