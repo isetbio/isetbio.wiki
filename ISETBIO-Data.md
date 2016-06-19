@@ -9,7 +9,7 @@ To upload to the site requires permission.  Please contact one of us if you thin
 
 ## Multispectral and hyperspectral natural Scenes
 
-We use **hyperspectral** to refer to data that were captured by a series of narrowband sensors across the wavelength dimension. We have data from the group at Manchester and the group at Stanford here.
+**Hyperspectral** describes data captured by narrowband sensors across the wavelength dimension. We link to hyperspectral data from the Manchester and Stanford groups here.
 
 * [2002 Manchester landscapes (400 - 720 nm)](http://www.imageval.com/2002-manchester-database/)
 * [2004 Manchester landscapes (400 - 720 nm)](http://www.imageval.com/manchester-2004-database/)
@@ -18,15 +18,11 @@ We use **hyperspectral** to refer to data that were captured by a series of narr
 * [2012 Stanford Landscape (415 –  915 nm)](http://www.imageval.com/scene-database-4-landscape-scenes/)
 * [2012 Stanford Fruit and Vegetables (415 –  915 nm)](http://www.imageval.com/scene-database-4-fruit-and-vegetables/)
 
-We use **multispectral** to refer to data that were captured by a series of broadband sensors and then converted to the wavelength representation, typically by using linear models.
+**Multispectral** describes data captured by multiple broadband sensors that are processed to create the wavelength representation. Typically the processing involves linear models and some assumptions about likely wavelength functions.
 
 * [2004 Stanford Faces, Fruit, Vegetables, Toys, Flowers, Color Checker (400 – 700 nm)](http://www.imageval.com/scene-database-1-400-700-nm/)
 * [2008 Stanford Faces (400 – 700 nm)](http://www.imageval.com/scene-database-2-400-700-nm/)
 * [2009 Stanford Fruit, Vegetables, Books, Color Targets (380 – 1068 nm)](http://www.imageval.com/scene-database-3-380-1080-nm/)
-
-
-Offer a general link to the other database scenes the NC put in there.
-
 
 ## Testing stimuli
 
