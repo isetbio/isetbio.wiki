@@ -30,10 +30,12 @@ To download
 
 ## High dynamic range scenes
 
+* [2004 HDR Linear RGB data for visualization](http://scarlet.stanford.edu/~brian/hdr/hdr.html)
+* [Data on the Maven Archiva server](http://52.32.77.154/repository/isetbio/resources/scenes/hdr/)
+
 Still to be curated
 
-* [2004 HDR Multispectral Images (400-700 nm): Backlight person, Person in Shadow, Stanford Memorial Church Interior](http://52.32.77.154/repository/isetbio///resources/scenes/hdr/)
-* [2004 HDR Linear RGB data](http://scarlet.stanford.edu/~brian/hdr/hdr.html)
+* 2004 HDR Multispectral Images (400-700 nm): Backlight person, Person in Shadow, Stanford Memorial Church Interior (To be curated)
 
 ## Testing stimuli
 
