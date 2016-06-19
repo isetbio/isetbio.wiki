@@ -20,8 +20,8 @@ We use **hyperspectral** to refer to data that were captured by a series of narr
 
 We use **multispectral** to refer to data that were captured by a series of broadband sensors and then converted to the wavelength representation, typically by using linear models.
 
-* [Stanford 2004 data](http://www.imageval.com/scene-database-1-400-700-nm/)
-* [Stanford 2008 data](http://www.imageval.com/scene-database-2-400-700-nm/)
+* [Stanford 2004 Miscellaneous](http://www.imageval.com/scene-database-1-400-700-nm/)
+* [Stanford 2008 People](http://www.imageval.com/scene-database-2-400-700-nm/)
 * [Stanford 2009 data](http://www.imageval.com/scene-database-2-400-700-nm/)
 * [Stanford 2009 Multispectral](http://www.imageval.com/scene-database-3-380-1080-nm/)
 
