@@ -31,6 +31,7 @@ To download
 ## High dynamic range scenes
 
 * [HDR data from Feng Xiao and Jeff DiCarlo (Stanford)](http://52.32.77.154/repository/isetbio/resources/scenes/hdr/)
+
 [Thumbnails of the images and statistical summaries ](http://scarlet.stanford.edu/~brian/hdr/hdr.html)
 
 Available, but still to be curated
