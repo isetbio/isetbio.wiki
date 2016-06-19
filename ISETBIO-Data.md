@@ -30,11 +30,15 @@ To download
 
 ## High dynamic range scenes
 
-* [HDR data from Feng Xiao and Jeff DiCarlo (Stanford)](http://52.32.77.154/repository/isetbio/resources/scenes/hdr/)
+We have placed HDR data collected by Feng Xiao and Jeff DiCarlo (Stanford) on the Maven server. 
 
-There is a page showing [thumbnails of the images and statistical summaries](http://scarlet.stanford.edu/~brian/hdr/hdr.html).  We will update this when we get a chance.
+* [HDR RGB data](http://52.32.77.154/repository/isetbio/resources/scenes/hdr/)
 
-Available, but still to be curated
+The acquisition methods are described in [this paper by Feng Xiao, Jeffrey M. DiCarlo, Peter B. Catrysse and Brian A. Wandell](http://scarlet.stanford.edu/~brian/papers/pdc/CIC10_Paper88.pdf). 
+
+Here is a page showing [thumbnails of the images and statistical summaries](http://scarlet.stanford.edu/~brian/hdr/hdr.html).  We will update this when we get a chance.
+
+We have these data, but they remain to be curated and uploaded.
 
 * 2004 HDR Multispectral Images (400-700 nm): Backlight person, Person in Shadow, Stanford Memorial Church Interior (To be curated)
 
@@ -54,4 +58,3 @@ We precomputed a range of stimuli that are used for simple testing protocols.  T
 
 
 See the validation page.
-
