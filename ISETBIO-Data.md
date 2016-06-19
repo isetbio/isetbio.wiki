@@ -11,8 +11,8 @@ To upload to the site requires permission.  Please contact one of us if you thin
 
 We use **hyperspectral** to refer to data that were captured by a series of narrowband sensors across the wavelength dimension. We have data from the group at Manchester and the group at Stanford here.
 
-* [2002 Manchester landscapes](http://www.imageval.com/2002-manchester-database/)
-* [2004 Manchester landscapes](http://www.imageval.com/manchester-2004-database/)
+* [2002 Manchester landscapes (410-710/720 nm)](http://www.imageval.com/2002-manchester-database/)
+* [2004 Manchester landscapes (410-710/720 nm)](http://www.imageval.com/manchester-2004-database/)
 * [2012 Hyperspectral Scene Data: (415 – 915 nm): High Resolution Faces](http://www.imageval.com/scene-database-4-faces-1-meter/)
 * [2012 Hyperspectral Scene Data (415 –  915 nm): Low Resolution Faces](http://www.imageval.com/scene-database-4-faces-3-meters/)
 * [2012 Hyperspectral Scene Data (415 –  915 nm): Landscape](http://www.imageval.com/scene-database-4-landscape-scenes/)
