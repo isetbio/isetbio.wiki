@@ -11,18 +11,18 @@ To upload to the site requires permission.  Please contact one of us if you thin
 
 We use **hyperspectral** to refer to data that were captured by a series of narrowband sensors across the wavelength dimension. We have data from the group at Manchester and the group at Stanford here.
 
-* [2002 Manchester landscapes (410-710/720 nm)](http://www.imageval.com/2002-manchester-database/)
-* [2004 Manchester landscapes (410-710/720 nm)](http://www.imageval.com/manchester-2004-database/)
-* [2012 Hyperspectral Scene Data: (415 – 915 nm): High Resolution Faces](http://www.imageval.com/scene-database-4-faces-1-meter/)
-* [2012 Hyperspectral Scene Data (415 –  915 nm): Low Resolution Faces](http://www.imageval.com/scene-database-4-faces-3-meters/)
-* [2012 Hyperspectral Scene Data (415 –  915 nm): Landscape](http://www.imageval.com/scene-database-4-landscape-scenes/)
-* [2012 Hyperspectral Scene Data (415 –  915 nm): Fruit and Vegetables](http://www.imageval.com/scene-database-4-fruit-and-vegetables/)
+* [2002 Manchester landscapes (400 - 720 nm)](http://www.imageval.com/2002-manchester-database/)
+* [2004 Manchester landscapes (400 - 720 nm)](http://www.imageval.com/manchester-2004-database/)
+* [2012 Stanford High Resolution Faces (415 – 915 nm):](http://www.imageval.com/scene-database-4-faces-1-meter/)
+* [2012 Stanford Low Resolution Faces (415 –  915 nm)](http://www.imageval.com/scene-database-4-faces-3-meters/)
+* [2012 Stanford Landscape (415 –  915 nm)](http://www.imageval.com/scene-database-4-landscape-scenes/)
+* [2012 Stanford Fruit and Vegetables (415 –  915 nm)](http://www.imageval.com/scene-database-4-fruit-and-vegetables/)
 
 We use **multispectral** to refer to data that were captured by a series of broadband sensors and then converted to the wavelength representation, typically by using linear models.
 
-* [2004 Multispectral Scene Data (400 – 700 nm): Faces, Fruit, Vegetables, Toys, Flowers, Macbeth Color Checker](http://www.imageval.com/scene-database-1-400-700-nm/)
-* [2008 Multispectral Scene Data (400 – 700 nm): Faces](http://www.imageval.com/scene-database-2-400-700-nm/)
-* [2009 Multispectral Scene Data: (380 – 1068 nm): Fruit, Vegetables, Books, Calibration Targets](http://www.imageval.com/scene-database-3-380-1080-nm/)
+* [2004 Stanford Faces, Fruit, Vegetables, Toys, Flowers, Macbeth Color Checker (400 – 700 nm)](http://www.imageval.com/scene-database-1-400-700-nm/)
+* [2008 Stanford Faces (400 – 700 nm)](http://www.imageval.com/scene-database-2-400-700-nm/)
+* [2009 Stanford Fruit, Vegetables, Books, Calibration Targets (380 – 1068 nm)](http://www.imageval.com/scene-database-3-380-1080-nm/)
 
 
 Offer a general link to the other database scenes the NC put in there.
