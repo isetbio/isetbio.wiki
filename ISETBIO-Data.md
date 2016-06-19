@@ -7,9 +7,11 @@ The repository is open so that anyone can download data from the site.
 
 To upload to the site requires permission.  Please contact one of us if you think you have something you would like to add to the repository.
 
-## Multispectral and hyperspectral natural Scenes
+## Natural scene spectral radiance
 
-**Hyperspectral** describes data captured by narrowband sensors across the wavelength dimension. We link to hyperspectral data from the Manchester and Stanford groups here.
+We have created ISETBIO spectral radiance scenes of different natural scenes, people, and targets.  These were captured using different instruments over different wavelength regions.  These scene data can be downloaded from the server using the RemoteDataToolbox functions.
+
+**Hyperspectral** data were captured by narrowband sensors across the wavelength dimension. 
 
 * [2002 Manchester landscapes (400 - 720 nm)](http://www.imageval.com/2002-manchester-database/)
 * [2004 Manchester landscapes (400 - 720 nm)](http://www.imageval.com/manchester-2004-database/)
@@ -18,11 +20,15 @@ To upload to the site requires permission.  Please contact one of us if you thin
 * [2012 Stanford Landscape (415 –  915 nm)](http://www.imageval.com/scene-database-4-landscape-scenes/)
 * [2012 Stanford Fruit and Vegetables (415 –  915 nm)](http://www.imageval.com/scene-database-4-fruit-and-vegetables/)
 
-**Multispectral** describes data captured by multiple broadband sensors that are processed to create the wavelength representation. Typically the processing involves linear models and some assumptions about likely wavelength functions.
+**Multispectral** data were captured by multiple broadband sensors and then processed to estimate the wavelength representation. Typically the processing involves linear models and some assumptions about likely wavelength functions.
 
 * [2004 Stanford Faces, Fruit, Vegetables, Toys, Flowers, Color Checker (400 – 700 nm)](http://www.imageval.com/scene-database-1-400-700-nm/)
 * [2008 Stanford Faces (400 – 700 nm)](http://www.imageval.com/scene-database-2-400-700-nm/)
 * [2009 Stanford Fruit, Vegetables, Books, Color Targets (380 – 1068 nm)](http://www.imageval.com/scene-database-3-380-1080-nm/)
+
+To download 
+
+## High dynamic range scenes
 
 ## Testing stimuli
 
