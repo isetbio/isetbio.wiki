@@ -20,7 +20,7 @@ We use **hyperspectral** to refer to data that were captured by a series of narr
 
 We use **multispectral** to refer to data that were captured by a series of broadband sensors and then converted to the wavelength representation, typically by using linear models.
 
-* [2004 Stanford Faces, Fruit, Vegetables, Toys, Flowers, Macbeth Color Checker (400 – 700 nm)](http://www.imageval.com/scene-database-1-400-700-nm/)
+* [2004 Stanford Faces, Fruit, Vegetables, Toys, Flowers,Color Checker (400 – 700 nm)](http://www.imageval.com/scene-database-1-400-700-nm/)
 * [2008 Stanford Faces (400 – 700 nm)](http://www.imageval.com/scene-database-2-400-700-nm/)
 * [2009 Stanford Fruit, Vegetables, Books, Calibration Targets (380 – 1068 nm)](http://www.imageval.com/scene-database-3-380-1080-nm/)
 
