@@ -30,6 +30,10 @@ To download
 
 ## High dynamic range scenes
 
+Still to be curated
+[2004 HDR Multispectral Images (400-700 nm): Backlight person, Person in Shadow, Stanford Memorial Church Interior](http://52.32.77.154/repository/isetbio///resources/scenes/hdr/)
+[2004 HDR Linear RGB data](http://scarlet.stanford.edu/~brian/hdr/hdr.html)
+
 ## Testing stimuli
 
 We precomputed a range of stimuli that are used for simple testing protocols.  These stimuli are useful when you are developing code and want to create some intuitions about how you the algorithm is working and whether the code makes sense.
