@@ -9,13 +9,21 @@ To upload to the site requires permission.  Please contact one of us if you thin
 
 ## Multispectral and hyperspectral natural Scenes
 
-We use hyperspectral to refer to data that were captured by a series of narrowband sensors across the wavelength dimension. We have data from the group at Manchester and the group at Stanford here.
+We use **hyperspectral** to refer to data that were captured by a series of narrowband sensors across the wavelength dimension. We have data from the group at Manchester and the group at Stanford here.
 
 * [Manchester 2002 data](http://www.imageval.com/2002-manchester-database/)
 * [Manchester 2004 data](http://www.imageval.com/manchester-2004-database/)
+* [Stanford faces 2012](http://www.imageval.com/scene-database-4-faces-1-meter/)
+* [Stanford Faces Low Resolution](http://www.imageval.com/scene-database-4-faces-3-meters/)
+* [Stanford Landscape 2012](http://www.imageval.com/scene-database-4-landscape-scenes/)
+* [Stanford Fruit and Vegetables](http://www.imageval.com/scene-database-4-fruit-and-vegetables/)
 
-We use multiband to refer to data that were captured by a series of broadband sensors and then converted to the wavelength representation, typically by using linear models.  We have data from the Stanford group here.
+We use **multispectral** to refer to data that were captured by a series of broadband sensors and then converted to the wavelength representation, typically by using linear models.
 
+* [Stanford 2004 data](http://www.imageval.com/scene-database-1-400-700-nm/)
+* [Stanford 2008 data](http://www.imageval.com/scene-database-2-400-700-nm/)
+* [Stanford 2009 data](http://www.imageval.com/scene-database-2-400-700-nm/)
+* [Stanford 2009 Multispectral](http://www.imageval.com/scene-database-3-380-1080-nm/)
 
 
 Offer a general link to the other database scenes the NC put in there.
@@ -37,5 +45,4 @@ We precomputed a range of stimuli that are used for simple testing protocols.  T
 
 
 See the validation page.
-
 
