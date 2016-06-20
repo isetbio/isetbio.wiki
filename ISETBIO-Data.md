@@ -1,13 +1,16 @@
-We maintain two types of data in the repository.  One set of data comprise files that we use to test the integrity of the code.  These are in a directory called validation.
+There are several types of data in the repository.  
 
-The data we focus on here are used for scientific analysis and testing.  We call these resources, and we describe the organization and content of the data here.
+The files of general interest are those used to experiment with the main ISETBIO code. We store these in the resources path, and we describe the organization and content of the data here.
 
-The repository is open so that anyone can download data from the site.
+There is another collection of files that we use for software validation (unit testing).  Those are described in the validation web page and are in the validation path on the server.
 
+Please contact one of us if you think you would like us to add to specific files to the repository. 
 
-To upload to the site requires permission.  Please contact one of us if you think you have something you would like to add to the repository.
+## Downloading data
 
-## Natural scene spectral radiance
+The repository is open so that anyone can download data from the site.  We use the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox) client software to download files from the repository.  While that is an independent repository right now, we are considering placing RemoteDataToolbox within ISETBIO as a submodule.  For now, please download the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox) and put it on your Matlab path.
+
+## Natural scene spectral radiance data
 
 We have created ISETBIO spectral radiance scenes of different natural scenes, people, and targets.  These were captured using different instruments over different wavelength regions.  These scene data can be downloaded from the server using the RemoteDataToolbox functions.
 
@@ -26,8 +29,6 @@ We have created ISETBIO spectral radiance scenes of different natural scenes, pe
 * [2008 Stanford Faces (400 – 700 nm)](http://www.imageval.com/scene-database-2-400-700-nm/)
 * [2009 Stanford Fruit, Vegetables, Books, Color Targets (380 – 1068 nm)](http://www.imageval.com/scene-database-3-380-1080-nm/)
 
-To download 
-
 ## High dynamic range scenes
 
 We have placed HDR data collected by Feng Xiao and Jeff DiCarlo (Stanford) on the Maven server. 
@@ -42,7 +43,7 @@ We have these data, but they remain to be curated and uploaded.
 
 * 2004 HDR Multispectral Images (400-700 nm): Backlight person, Person in Shadow, Stanford Memorial Church Interior (To be curated)
 
-## Testing stimuli
+## Test stimuli
 
 We precomputed a range of stimuli that are used for simple testing protocols.  These stimuli are useful when you are developing code and want to create some intuitions about how you the algorithm is working and whether the code makes sense.
 
