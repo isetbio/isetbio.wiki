@@ -10,6 +10,8 @@ Please contact one of us if you think you would like us to add to specific files
 
 The repository is open so that anyone can download data from the site.  We use the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox) client software to download files from the repository.  While that is an independent repository right now, we are considering placing RemoteDataToolbox within ISETBIO as a submodule.  For now, please download the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox) and put it on your Matlab path.
 
+Examples showing how to use the RemodataToolbox to download ISETBIO data are described on [its Wiki Page](https://github.com/isetbio/RemoteDataToolbox/wiki).
+
 ## Natural scene spectral radiance data
 
 We have created ISETBIO spectral radiance scenes of different natural scenes, people, and targets.  These were captured using different instruments over different wavelength regions.  These scene data can be downloaded from the server using the RemoteDataToolbox functions.
