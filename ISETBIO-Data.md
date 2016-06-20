@@ -57,5 +57,4 @@ We precomputed a range of stimuli that are used for simple testing protocols.  T
 
 ## Validation files
 
-
-See the validation page.
+See the [validation page](https://github.com/isetbio/isetbio/wiki/ISETBIO%20Validation).
