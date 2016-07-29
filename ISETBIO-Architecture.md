@@ -19,7 +19,8 @@ The **bipolar cells** transform the photocurrent signal from the cone mosaic to 
 ### Retinal ganglion cells
 There are several **retinal ganglion cell** models, including linear, LNP, and a coupled-GLM.  These convert the bipolar current into ganglion cell spikes. The parameters of the RGC mosaics can be selected to match different eccentricities and different ganglion cells classes. 
 
-Finally, there are routines to perform **computational observer** calculations.  These are computations that are used mainly to predict nearly optimal discrimination between different stimulus classes.  For example, we use support vector machines and other classifiers to assess how much information is present in the simulated biological signals at different points in the visual pathway.
+### Computational observer
+Finally, there are routines that are used mainly to predict nearly optimal discrimination between different stimulus classes.  For example, we use support vector machines and other classifiers to assess how much information is present in the simulated biological signals at different points in the visual pathway.
 
 #####[Architecture vision](ISETBIO Architecture Vision) - Where we might go in the near term
 #####[Object documentation, 2014-15](ISETBIO Internals) - An initial stab at data structure documentation
