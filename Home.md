@@ -20,12 +20,22 @@ The current scope of the project begins with specifications of the scene, optics
 
 For more information, see [Tutorials](ISETBIO Tutorials) and [Architecture](ISETBIO Architecture)
 
-## Projects using ISETBIO
+## Satellite ISETBIO repositories
 
 * [Brainard Lab Illumination Discrimination Calculations](https://github.com/isetbio/BLIlluminationDiscriminationCalcs)
 * [Brainard Lab Hyperspectal Image Computations](https://github.com/isetbio/BLHyperspectralImageComputations)
 * [Brainard Figure Code](https://github.com/DavidBrainard/BrainardFigListings/)
 * [Brainard/Stockman Book Figure Code](https://github.com/DavidBrainard/ColorBookListings/)
+* [Chichilnisky RGC Experiments](https://github.com/isetbio/EJLExperimentalRGC)
+* [Wandell Lab Letter Classification](https://github.com/isetbio/WLletterClass)
+* [Wandell Lab Vernier Acuity](https://github.com/isetbio/WLVernierAcuity)
+* [Winawer Lab Gabor Analyses](https://github.com/isetbio/JWLOrientedGabor)
+
+## Utility repositories
+
+* [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox)
+* [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox)
+* [Jupyter Notebooks](https://github.com/isetbio/jupyter-hub-oauth-isetbio)
 
 ## Related links
 
