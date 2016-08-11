@@ -1,4 +1,7 @@
-``At this point in the development cycles, we spend more time writing scripts to validate our code than we spend creating new code.  The purpose of the testing is to (a) make sure that our physical calculations are correct, and (b) to provide tools that make sure any future additions or changes to the code do not introduce errors or (even worse) inaccuracies in existing calculations.
+
+Shorten -
+
+At this point in the development cycles, we spend more time writing scripts to validate our code than we spend creating new code.  The purpose of the testing is to (a) make sure that our physical calculations are correct, and (b) to provide tools that make sure any future additions or changes to the code do not introduce errors or (even worse) inaccuracies in existing calculations.
 
 The ISETBIO validation scripts check the results of certain calculations against first principles (e.g., diffraction), against other code that performs the same calculations  (Psychophysics Toolbox), and against stored data that records what the scripts produced at the time they were written.
 
@@ -15,6 +18,8 @@ Although this is not fast in an absolute sense (it will take some time to run th
 Finally, a very few people may want to examine every bit of the validation code and data.  For these people, there is a ValidateAllFull, which provides more detailed output.  The full dataset is too large to be included with the distribution.  We are working on putting it somewhere that is easily accessible, but for now you will need to write to us (cottaris@sas.upenn.edu or brainard@psych.upenn.edu) to get a copy.  We are very interested to hear about cases where the validation scripts fail, since they work on our machines.
 
 ##  [Configuration](Installation and Configuration for Validation)
+
+Pull in material from the link, and get rid of that page.
 
 1. Install the [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox)
 2. Run
