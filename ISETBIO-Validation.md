@@ -4,16 +4,11 @@ The purpose of our validation code is to (a) make sure that our physical calcula
 
 ## Configuration
 
-To run UnitTest-based validations, users need to:
-* clone the UnitTestToolbox repository, located at https://github.com/isetbio/UnitTestToolbox.git
-* make sure that the UnitTestToolbox location is added to Matlab's path.
+To run UnitTest-based validations
 
-Before running any UnitTest-based validations, users need to execute the `ieSetIsetbioPreferencesTemplate().m` file, which is found in the `$isetbioRootPath` directory. Typically, this file needs to be executed only once.
-
-Pull in material from the link, and get rid of that page.
-
-1. Install the [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox)
-2. Run
+* Clone the [UnitTestToolbox repository](https://github.com/isetbio/UnitTestToolbox.git)
+* Make sure the UnitTestToolbox location is added to your Matlab path
+* Execute `ieSetIsetbioPreferencesTemplate().m` file, which is found in the `$isetbioRootPath` directory. Typically, this file needs to be executed only once.
 
 For more information see the [Validation Page](Installation and Configuration for Validation)
 
