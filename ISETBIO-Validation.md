@@ -25,8 +25,8 @@ One at a time
 
 All the validations
 
-   `ieValidateFullOne`
-   `ieValidateFullAll`
+    ieValidateFullOne
+    ieValidateFullAll
 
 ##  [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki)
 Test stimuli for validation are stored on the Amazon machine that we communicate with using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki).
