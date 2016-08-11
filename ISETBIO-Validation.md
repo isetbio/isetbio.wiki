@@ -20,8 +20,8 @@ Finally, a very few people may want to examine every bit of the validation code 
 
 One at a time
 
-   `ieValidateFastOne`
-   `ieValidateFullOne`
+    ieValidateFastOne
+    ieValidateFullOne
 
 All the validations
 
