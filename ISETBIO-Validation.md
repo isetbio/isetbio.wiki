@@ -16,6 +16,16 @@ Finally, a very few people may want to examine every bit of the validation code 
 
 ##  [Installation/configuration for validation](Installation and Configuration for Validation)
 
+## Running the validation tests
+
+One at a time
+    ieValidateFastOne
+    ieValidateFullOne
+
+All the validations
+     ieValidateFullOne
+     ieValidateFullAll
+
 ##  [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki)
 Test stimuli for validation are stored on the Amazon machine that we communicate with using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki).
 
