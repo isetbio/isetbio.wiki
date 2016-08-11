@@ -6,7 +6,7 @@
    * Optics
    * Cone mosaic
    * Bipolar
-   * RGC 
+   * [Retinal Ganglion Cell Models](Retinal-ganglion-cells)
 * [Tutorial scripts](Tutorials)
 * [ISETBIO Data](ISETBIO Data) 
 * [Validation](ISETBIO Validation) 
