@@ -1,4 +1,4 @@
-At this point in the development cycles, we spend more time writing scripts to validate our code than we spend creating new code.  The purpose of the testing is to (a) make sure that our physical calculations are correct, and (b) to provide tools that make sure any future additions or changes to the code do not introduce errors or (even worse) inaccuracies in existing calculations.
+``At this point in the development cycles, we spend more time writing scripts to validate our code than we spend creating new code.  The purpose of the testing is to (a) make sure that our physical calculations are correct, and (b) to provide tools that make sure any future additions or changes to the code do not introduce errors or (even worse) inaccuracies in existing calculations.
 
 The ISETBIO validation scripts check the results of certain calculations against first principles (e.g., diffraction), against other code that performs the same calculations  (Psychophysics Toolbox), and against stored data that records what the scripts produced at the time they were written.
 
@@ -20,13 +20,13 @@ Finally, a very few people may want to examine every bit of the validation code 
 
 One at a time
 
-   ieValidateFastOne
-   ieValidateFullOne
+   `ieValidateFastOne`
+   `ieValidateFullOne`
 
 All the validations
 
-   ieValidateFullOne
-   ieValidateFullAll
+   `ieValidateFullOne`
+   `ieValidateFullAll`
 
 ##  [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki)
 Test stimuli for validation are stored on the Amazon machine that we communicate with using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki).
