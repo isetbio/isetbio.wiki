@@ -14,7 +14,11 @@ Although this is not fast in an absolute sense (it will take some time to run th
 
 Finally, a very few people may want to examine every bit of the validation code and data.  For these people, there is a ValidateAllFull, which provides more detailed output.  The full dataset is too large to be included with the distribution.  We are working on putting it somewhere that is easily accessible, but for now you will need to write to us (cottaris@sas.upenn.edu or brainard@psych.upenn.edu) to get a copy.  We are very interested to hear about cases where the validation scripts fail, since they work on our machines.
 
-##  [Installation/configuration for validation](Installation and Configuration for Validation)
+##  [Configuration](Installation and Configuration for Validation)
+
+Install the Unit Test Toolbox
+Run
+    ieSetXXXXX
 
 ## Running the validation tests
 
