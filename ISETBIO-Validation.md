@@ -35,11 +35,10 @@ Finally, a very few people may want to examine every bit of the validation code 
 
 The full dataset is too large to be included with the distribution and are stored on the Remote Data site.
 
-
 ##  [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki)
 Test stimuli for validation are stored on the Amazon machine that we communicate with using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki).
 
-To read about the validation stimuli and how they were computed visit the [ISETBIO data page](validation stimuli).
+To read about the validation stimuli and how they were computed visit the [ISETBIO data page](ISETBIO-data).
 
 ##  [Validation script listings](ValidationResults)
 
