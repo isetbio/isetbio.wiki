@@ -16,8 +16,8 @@ Finally, a very few people may want to examine every bit of the validation code 
 
 ##  [Configuration](Installation and Configuration for Validation)
 
-Install the Unit Test Toolbox
-Run
+1. Install the [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox)
+2. Run
 
     ieSetXXXXX
 
