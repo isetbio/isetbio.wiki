@@ -4,7 +4,7 @@
 * [Architecture](ISETBIO Architecture)
    * Scenes
    * Optics
-   * Cone mosaic
+   * [Cone mosaic](Cone-mosaic)
    * Bipolar
    * [RGC Models](Retinal-ganglion-cells)
 * [Tutorial scripts](Tutorials)
