@@ -13,7 +13,7 @@ The user may choose from several computational models:
 All of the computational models produce a linear response, and the LNP and GLM generate spikes over a number of trials as output. The outputs can be used for a computational observer to discriminate between stimuli, and in the near future will feed into models of the LGN and V1.
 
 Properties of the ir object:
-name:      animal, ir; example: 'macaqu* e ir'
+* name:      animal, ir; example: 'macaque ir'
 * row:       N Stimulus row samples
 * col:       N Stimulus col samples
 * spacing:   Stimulus input spacing (um)
@@ -27,7 +27,7 @@ name:      animal, ir; example: 'macaqu* e ir'
 
 Properties of the rgc object:
 
-* cellLocation;
+* cellLocation: spatial position of each RF in micrometers
 * sRFcenter: spatial RF of the center on the receptor grid
 * sRFsurround: spatial RF of the surround
 * tCenter: temporal impulse response of the center
