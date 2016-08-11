@@ -20,3 +20,5 @@ Finally, a very few people may want to examine every bit of the validation code 
 
 ##  [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki)
 Test stimuli for validation are stored on the Amazon machine that we communicate with using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki).
+
+The validation stimuli and how the were computed and stored are described on [this page](validation stimuli).
