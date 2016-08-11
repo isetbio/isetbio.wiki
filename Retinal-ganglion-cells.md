@@ -4,9 +4,9 @@ Retinal ganglion cells are represented using the ir (inner retina) and rgcMosaic
 The rgcMosaic object takes a bipolar object as input, and constructs a mosaic of the appropriate diameter, with individual spatial receptive fields sized appropriately according to the eccentricity of the bipolar mosaic. 
 The user may choose from several computational models:
 
-* The linear model: see  Chichilnisky and Kalmar, "Functional asymmetries in ON and OFF ganglion cells of primate retina." The Journal of Neuroscience 22.7 (2002).
+* [The linear model](LinearRGC): see  Chichilnisky and Kalmar, "Functional asymmetries in ON and OFF ganglion cells of primate retina." The Journal of Neuroscience 22.7 (2002).
 
-* The linear-nonlinear-poisson (LNP) model: see Pillow, Paninski, Uzzell, Simoncelli & Chichilnisky, J. Neurosci (2005).
+* [The linear-nonlinear-Poisson (LNP) model](LNP): see Pillow, Paninski, Uzzell, Simoncelli & Chichilnisky, J. Neurosci (2005).
 
 * [The coupled generalized linear model (GLM)](GLM): see Pillow, Shlens, Paninski, Sher, Litke, Chichilnisky & Simoncelli, "Spatio-temporal correlations and visual signaling in a complete neuronal population." Nature 454.7207 (2008).
 
