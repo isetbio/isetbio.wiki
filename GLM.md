@@ -1,0 +1,1 @@
+##The coupled generalized linear model (GLM)
