@@ -14,7 +14,13 @@ Examples showing how to use the RemodataToolbox to download ISETBIO data are des
 
 ## Test stimuli
 
-We precomputed a range of stimuli that are used for simple testing protocols.  These stimuli are useful when you are developing code and want to create some intuitions about how you the algorithm is working and whether the code makes sense.
+A range of stimuli are precomputed to help develop code and create some intuitions about how the algorithm is working. These are not validation data (see below); they are simple stimuli that we find useful for code development and testing to save you time when you evaluate new algorithms.  These include very simple stimuli to full, high-dynamic, spectral radiance data of natural scenes.
+
+* [Radiance]()
+* [Irradiance]()
+* [Eye movement]()
+* [Outer segment]()
+* [RGC test data](RGC-test-data)
 
 ## Natural scene spectral radiance data
 
