@@ -12,6 +12,10 @@ The repository is open so that anyone can download data from the site.  We use t
 
 Examples showing how to use the RemodataToolbox to download ISETBIO data are described on [its Wiki Page](https://github.com/isetbio/RemoteDataToolbox/wiki).
 
+## Test stimuli
+
+We precomputed a range of stimuli that are used for simple testing protocols.  These stimuli are useful when you are developing code and want to create some intuitions about how you the algorithm is working and whether the code makes sense.
+
 ## Natural scene spectral radiance data
 
 We have created ISETBIO spectral radiance scenes of different natural scenes, people, and targets.  These were captured using different instruments over different wavelength regions.  These scene data can be downloaded from the server using the RemoteDataToolbox functions.
@@ -44,18 +48,6 @@ Here is a page showing [thumbnails of the images and statistical summaries](http
 We have these data, but they remain to be curated and uploaded.
 
 * 2004 HDR Multispectral Images (400-700 nm): Backlight person, Person in Shadow, Stanford Memorial Church Interior (To be curated)
-
-## Test stimuli
-
-We precomputed a range of stimuli that are used for simple testing protocols.  These stimuli are useful when you are developing code and want to create some intuitions about how you the algorithm is working and whether the code makes sense.
-
-* Moving bars
-* Large field gratings
-* White noise
-* Gabor patches
-* Intensity ramp
-* Resolution targets (E)
-* Natural scene examples with eye movements
 
 ## Validation files
 
