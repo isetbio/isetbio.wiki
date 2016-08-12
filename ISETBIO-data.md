@@ -16,11 +16,11 @@ Examples showing how to use the RemodataToolbox to download ISETBIO data are des
 
 A range of stimuli are precomputed to help develop code and create some intuitions about how the algorithm is working. These are not validation data (see below); they are simple stimuli that we find useful for code development and testing to save you time when you evaluate new algorithms.  These include very simple stimuli to full, high-dynamic, spectral radiance data of natural scenes.
 
-* [Radiance]()
-* [Irradiance]()
-* [Eye movement]()
-* [Outer segment]()
-* [RGC test data](RGC-test-data)
+Our aspirations are to have standard stimuli precomputed for these purposes:
+
+* [Irradiance data to test absorptions]()
+* [Dynamic absorption data to test outer segment]()
+* [Dynamic cone mosaic responses to test RGC](RGC-test-data)
 
 ## Natural scene spectral radiance data
 
