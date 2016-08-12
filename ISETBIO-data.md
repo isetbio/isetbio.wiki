@@ -12,7 +12,7 @@ The repository is open so that anyone can download data from the site.  We use t
 
 Examples showing how to use the RemodataToolbox to download ISETBIO data are described on [its Wiki Page](https://github.com/isetbio/RemoteDataToolbox/wiki).
 
-## Test stimuli
+## Simple test data
 
 A range of stimuli are precomputed to help develop code and create some intuitions about how the algorithm is working. These are not validation data (see below); they are simple stimuli that we find useful for code development and testing to save you time when you evaluate new algorithms.  These include very simple stimuli to full, high-dynamic, spectral radiance data of natural scenes.
 
