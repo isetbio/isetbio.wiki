@@ -55,6 +55,6 @@ We have these data, but they remain to be curated and uploaded.
 
 * 2004 HDR Multispectral Images (400-700 nm): Backlight person, Person in Shadow, Stanford Memorial Church Interior (To be curated)
 
-## Validation files
+## Validation data
 
 See the [validation page](https://github.com/isetbio/isetbio/wiki/ISETBIO%20Validation).
