@@ -38,6 +38,8 @@ See t_rgcRingsRays.m.
 
 A vernier stimulus with simulated eye movements.
 
+Left: an optical image of the vernier stimulus. Right: the average PSTH for the RGC mosaic.
+
 <img src="images/rgc_vernier_image.png" width="500" align=center>
 
 ##Resolution targets ('g') 
