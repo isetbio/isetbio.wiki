@@ -1,18 +1,18 @@
-##Simple test stimuli for testing RGC models.
+Simple test stimuli for testing RGC models.
 
-###Moving bar 
+##Moving bar 
 
 <img src="images/barMovie.gif" width="500" align=center>
 
 Each position in the image represents an RGC, and the spiking activity of the RGCs shows the bar sweeping from left to right.
 
-###Drifting Gabor
+##Drifting Gabor
 
 <img src="images/gaborMovie.gif" width="500" align=center>
 
 The PSTH of the RGC mosaic shows the Gabor drifting in phase.
 
-###Rings and rays with eye movements
+##Rings and rays with eye movements
 
 <img src="images/rgc_rings_rays_image.png" width="500" align=center>
 
@@ -22,7 +22,7 @@ The rings and rays stimulus optical image (left) and the average PSTH for the RG
 
 The PSTH of the RGC mosaic in response to the rings and rays stimulus with eye movements.
 
-###Resolution targets ('g') with eye movements
+##Resolution targets ('g') with eye movements
 
 <img src="images/rgc_letter_image.png" width="500" align=center>
 
