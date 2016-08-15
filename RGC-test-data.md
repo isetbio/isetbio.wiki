@@ -2,19 +2,19 @@
 
 * Moving bar - 50 ms of uniform field, a moving white bar, 50 ms of uniform field.
 
-<img src="images/barMovie.gif" width="300" align="center">
+<img src="images/barMovie.gif" width="500" align=center>
 
 Each position in the image represents an RGC, and the spiking activity of the RGCs shows the bar sweeping from left to right.
 
 * Drifting Gabor - 50 ms of uniform field, a drifting Gabor, 50 ms of uniform field.
 
-<img src="images/gaborMovie.gif" width="500" align="center">
+<img src="images/gaborMovie.gif" width="500" align=center>
 
 The PSTH of the RGC mosaic shows the Gabor drifting in phase.
 
 * Rings and rays with eye movements - the radiating rings-rays stimulus from isetbio with eye movements.
 
-<img src="images/ringsRaysMovie.gif" width="500" align="center">
+<img src="images/ringsRaysMovie.gif" width="500" align=center>
 
 The PSTH of the RGC mosaic in response to the rings and rays stimulus with eye movements.
 
