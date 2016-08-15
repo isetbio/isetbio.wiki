@@ -5,7 +5,7 @@
    * Scenes
    * Optics
    * [Cone mosaic](Cone-mosaic)
-   * Bipolar
+   * [Bipolar](bipolar)
    * [RGC Models](Retinal-ganglion-cells)
 * [Tutorial scripts](Tutorials)
 * [ISETBIO Data](ISETBIO Data) 
