@@ -2,9 +2,7 @@ Simple test stimuli for testing RGC models.
 
 * Moving bar - 50 ms of uniform field, a moving white bar, 50 ms of uniform field.
 
-![RGC PSTH in response to a moving bar.](images/barMovie.gif)
-
-<img src="images/barMovie.gif" width="100">
+<img src="images/barMovie.gif" width="300">
 
 Each position in the image represents an RGC, and the spiking activity of the RGCs shows the bar sweeping from left to right.
 
