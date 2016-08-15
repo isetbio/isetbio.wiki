@@ -22,6 +22,8 @@ The PSTH of the RGC mosaic in response to the rings and rays stimulus with eye m
 
 <img src="images/rgc_letter_image.png" width="500" align=center>
 
+Left: an optical image of the letter 'g' stimulus. Right: the average PSTH for the RGC mosaic.
+
 * Large field gratings
 * White noise
 * Gabor patches
