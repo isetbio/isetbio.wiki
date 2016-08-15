@@ -4,6 +4,8 @@ Simple test stimuli for testing RGC models.
 
 ![RGC PSTH in response to a moving bar.](images/barMovie.gif)
 
+<img src="images/barMovie.gif" width="22">
+
 Each position in the image represents an RGC, and the spiking activity of the RGCs shows the bar sweeping from left to right.
 
 * Drifting Gabor - 50 ms of uniform field, a drifting Gabor, 50 ms of uniform field.
