@@ -20,9 +20,9 @@ The PSTH of the RGC mosaic shows the Gabor drifting in phase.
 
 See t_rgcGabor.m.
 
-##Rings and rays with eye movements
+##Rings and rays 
 
-The radiating rings and rays stimulus is presented, with simulated eye movements.
+The radiating rings and rays stimulus with simulated eye movements.
 
 <img src="images/rgc_rings_rays_image.png" width="500" align=center>
 
@@ -34,7 +34,13 @@ The PSTH of the RGC mosaic in response to the rings and rays stimulus with eye m
 
 See t_rgcRingsRays.m.
 
-##Resolution targets ('g') with eye movements
+##Vernier acuity
+
+A vernier stimulus with simulated eye movements.
+
+<img src="images/rgc_vernier_image.png" width="500" align=center>
+
+##Resolution targets ('g') 
 
 The letter 'g' is presented with simulated eye movements.
 
