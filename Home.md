@@ -3,13 +3,6 @@ The Image System Engineering Toolbox for Biology (ISETBIO) is a Matlab toolbox d
 
 ## Documentation
 
-* [Installation](ISETBIO Installation)
-* [Getting Started](Getting Started) 
-* [Architecture](ISETBIO Architecture) 
-* [Tutorial script listings](Tutorials)
-* [Validation](ISETBIO Validation) 
-* [For Developers](Developer Information) 
-
 There are many specific computations and facts that have been learned by vision scientists and engineers.  Implementing these computations verifiably and sharing the computations (as well as underlying data) can be complex and time consuming.  ISETBIO is our effort to provide implementations of these computations in a convenient and extensible format. We hope that many scientists and engineers will build upon the vision science knowledge captured in this code to develop new biological insights and implement new theoretical ideas. We hope ISETBIO can be a foundation to enable investigators to build the next generation of vision science calculations.  
 
 We further hope that this integrated set of functions will help specialists in different areas work together. Specialists working on one part of the system - say the optics - can contribute code that can be used by people who are expert in a different part of the system - say the retina.  By making the best practices from each of the distinct disciplines within vision science available in a common framework, we believe that all vision scientists will be able to better see The Big Picture. 
