@@ -19,7 +19,7 @@ There is a window that enables you to visualize many of the cone mosaic properti
 
     cmosaic.window;
 
-## Cone mosaic objects
+## Objects in the cone mosaic
 
 The coneMosaic includes three different objects that are necessary for computing from the optical image to the pattern of cone absorptions and photocurrent.  These  are
 
@@ -27,36 +27,33 @@ The coneMosaic includes three different objects that are necessary for computing
     cmosaic.macular  - Macular pigment properties
     cmosaic.os       - Holds the outer segment model parameters
 
-## Cone mosaic parameters
+## Settable cone mosaic parameters
 
-The coneMosaic parameters describe data
+In addition to attaching the objects, you can set these parameters of the mosaic
 
-    cmosaic.absorptions - Time series of cone absorptions
-    cmosaic.current
+    cmosaic.center  - (x,y) center position of mosaic (meters)
+    cmosaic.pattern - Pattern of K-LMS cones in the mosaic, where K means empty
+    cmosaic.integrationTime - Is this different from the os.timeStep?
+    cmosaic.patternSampleSize - For rectangular grids this is the same as the pigment width/height.
+    cmosaic.emPositions  - Eye movement positions
+    cmosaic.noiseFlag    - if true, include photon noise.
+    cmosaic.hdl  - The window handle
 
-Cone mosaic properties
+A number of parameters are derived and displayed when you print the coneMosaic object. These parameters are derived from the os, pigment, and macular objects
 
-    cmosaic.height/width
-    cmosaic.pattern
-    cmosaic.center
-    cmosaic.patternSampleSize
-    cmosaic.rows/cols
-    cmosaic.mosaicSize
+    cmosaic.height/width - The size of the mosaic (meters)
+    cmosaic.rows/cols    - 
+    cmosaic.mosaicSize   -
     cmosaic.patternSupport
     cmosaic.fov
     cmosaic.coneLocs
     cmosaic.qe
     cmosaic.spatialDensity
 
-Temporal properties
+Computed variables
 
-    cmosaic.integrationTime - Is this different from the os.timeStep?
-    cmosaic.emPositions     - Eye movement positions
-
-Computational properties
-
-   cmosaic.noiseFlag
-   cmosaic.wave - Tied to the pigment.wave by a listener
+    cmosaic.absorptions - Time series of cone absorptions
+    cmosaic.current     - Time series of the photocurrent
 
 ## Hexagonal sampling
 
