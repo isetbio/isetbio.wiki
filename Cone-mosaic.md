@@ -7,7 +7,7 @@ We create a cone mosaic object using the command
 
 The default cone mosaic object is a rectangular sampling grid.  There is a subclass that produces a hexagonal grid
 
-   cmosaicH = coneMosaicHex;
+    cmosaicH = coneMosaicHex;
 
 which is described more fully in its own separate page.  The hex mosaic is a subclass of the coneMosaic, so these features are applicable to the hex mosaic.
 
