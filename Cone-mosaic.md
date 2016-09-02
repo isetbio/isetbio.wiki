@@ -23,7 +23,7 @@ There is a window that enables you to visualize many of the cone mosaic properti
 
 The coneMosaic includes three different objects that are necessary for computing from the optical image to the pattern of cone absorptions and photocurrent.  These  are
 
-    cmosaic.pigment  - Specifies the properties of the pigment absorptions including the cone aperture size.  We are worried that there is a height/width in the os and a height/width in the coneMosaic.  Eeek.  Is there a listener?
+    cmosaic.pigment  - Properties of the pigment absorptions
     cmosaic.macular  - Macular pigment properties
     cmosaic.os       - Holds the outer segment model parameters
 
@@ -32,12 +32,13 @@ The coneMosaic includes three different objects that are necessary for computing
 In addition to attaching the objects, you can set these parameters of the mosaic
 
     cmosaic.center  - (x,y) center position of mosaic (meters)
-    cmosaic.pattern - Pattern of K-LMS cones in the mosaic, where K means empty
-    cmosaic.integrationTime - Is this different from the os.timeStep?
-    cmosaic.patternSampleSize - For rectangular grids this is the same as the pigment width/height.
-    cmosaic.emPositions  - Eye movement positions
+    cmosaic.pattern - Spatial pattern of K-LMS cones in the mosaic, where K means empty
+    cmosaic.patternSampleSize - For rectangular grids the same as the cone cross-section in pigment (width/height)
+
+    cmosaic.integrationTime   - The time step for the cone absorptions
+    cmosaic.emPositions  - Eye movement positions at os.timeStep
     cmosaic.noiseFlag    - if true, include photon noise.
-    cmosaic.hdl  - The window handle
+    cmosaic.hdl          - The window handle
 
 A number of parameters are derived and displayed when you print the coneMosaic object. These parameters are derived from the os, pigment, and macular objects
 
