@@ -12,7 +12,9 @@ To create a standard version of the human optics, compute the retinal irradiance
 
 ![oi window](https://github.com/isetbio/isetbio/wiki/images/oiWindow1.png)
 
-There are several cases of the shift-invariant optics that are easy to specify.
+The yellowish appearance of the retinal irradiance image arises because the of the standard human lens wavelength transmission function.  The lens density parameter can be set; the image shown here is the standard caucasian, non-smoker's lens transmission function.
+
+Two basic cases of shift-invariant optics are easy to specify.  Many modifications can be specified by fully specifying the wavelength-dependent Zernike polynomials of the optics wavefront function.
 
 ### Diffraction
 
