@@ -5,6 +5,12 @@ We create a cone mosaic object using the command
 
     cmosaic = coneMosaic;
 
+Like the scene and optics structures, the coneMosaic class has its own window.  This is a little different because lilke many of the newer ISETBIO concepts, the coneMosaic is a class.  We visualize the cone mosaic this way
+
+    cmosaic.window;
+
+![cone mosaic](http://github.com/isetbio/isetbio/wiki/images/coneMosaic1.png)   
+
 The default cone mosaic object is a rectangular sampling grid.  There is a subclass that produces a hexagonal grid
 
     cmosaicH = coneMosaicHex;
