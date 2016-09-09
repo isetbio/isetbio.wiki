@@ -4,9 +4,9 @@ Scripts that illustrate how to create and manipulate the [optical image and opti
 
 To create a standard version of the human optics, compute the retinal irradiance and visualize the result, you can do this:
 
-   oi = oiCreate('human');
-   oi = oiCompute(oi,sceneCreate);
-   ieAddObject(oi); oiWindow;
+    oi = oiCreate('human');
+    oi = oiCompute(oi,sceneCreate);
+    ieAddObject(oi); oiWindow;
 
 There are several cases of the shift-invariant optics that are easy to specify.
 
