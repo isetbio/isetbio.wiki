@@ -9,7 +9,7 @@ Like the scene and optics structures, the coneMosaic class has its own window.  
 
     cmosaic.window;
 
-![cone mosaic](http://github.com/isetbio/isetbio/wiki/images/coneMosaic1.png)   
+![cone mosaic](https://github.com/isetbio/isetbio/wiki/images/coneMosaic1.png)   
 
 The default cone mosaic object is a rectangular sampling grid.  There is a subclass that produces a hexagonal grid
 
