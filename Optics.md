@@ -2,6 +2,12 @@ ISETBIO represents the image incident at the retinal surface (the spectral irrad
 
 Scripts that illustrate how to create and manipulate the [optical image and optics are here.](http://imageval.com/wiki/doku.php?id=optics_scripts)  That page, which is part of ISET, includes methods for calculating with more (shift-variant) optical models.  But those ray-trace models are not included in ISETBIO.  
 
+To create a standard version of the human optics, compute the retinal irradiance and visualize the result, you can do this:
+
+   oi = oiCreate('human');
+   oi = oiCompute(oi,sceneCreate);
+   ieAddObject(oi); oiWindow;
+
 There are several cases of the shift-invariant optics that are easy to specify.
 
 ### Diffraction
