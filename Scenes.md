@@ -4,6 +4,12 @@ In ISETBIO, like ISET, the scene is represented as a structure.  The scene struc
 
     scene = sceneCreate;
 
+You can visualize a scene in a specialized scene window that helps with visualization.
+
+    ieAddObject(scene); sceneWindow;
+
+![scene window](https://github.com/isetbio/isetbio/wiki/images/sceneWindow1.png)
+
 A large number of scenes can be created by specifying an argument to the create command, such as
 
     mcc = sceneCreate('checkerboard') (or line, or harmonic, or ...)
