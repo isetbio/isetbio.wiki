@@ -2,7 +2,7 @@ The ISETBIO visual stimulus is described as a spectral radiance image with an as
 
 In ISETBIO, like ISET, the scene is represented as a structure.  The scene structure is created with the command
 
-    scene = sceneCreate;
+    scene = sceneCreate('rings rays');
 
 You can visualize a scene by adding it to the database and then invoking a specialized scene window
 
