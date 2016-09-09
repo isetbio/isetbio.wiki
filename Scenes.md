@@ -4,7 +4,7 @@ In ISETBIO, like ISET, the scene is represented as a structure.  The scene struc
 
     scene = sceneCreate;
 
-You can visualize a scene in a specialized scene window that helps with visualization.
+You can visualize a scene by adding it to the database and then invoking a specialized scene window
 
     ieAddObject(scene); sceneWindow;
 
