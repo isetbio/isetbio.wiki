@@ -8,6 +8,8 @@ To create a standard version of the human optics, compute the retinal irradiance
     oi = oiCompute(oi,sceneCreate);
     ieAddObject(oi); oiWindow;
 
+![oi window](https://github.com/isetbio/isetbio/wiki/images/oiWindow1.png)
+
 There are several cases of the shift-invariant optics that are easy to specify.
 
 ### Diffraction
