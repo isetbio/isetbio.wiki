@@ -66,5 +66,10 @@ Computed variables
 
 There are additional parameters for the hexagonal sampling grid case.  Link to this page for more detail about the hex mosaic.  A few more brief examples here.  But BRIEF!
 
+## Functions
 
+For experimental calculations, particularly computational observer calculations, there are important functions to simplify stimulus construction and classifier design.  Follow the Cone Mosaic Computation link.
+Brief list here:  Eye movement - Single frame and Full frame computation -  Noise - 
 
+There are also many plotting functions.  Follow the Cone Mosaic Plotting link.
+Brief list here.
