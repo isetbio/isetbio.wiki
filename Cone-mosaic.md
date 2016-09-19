@@ -33,7 +33,7 @@ The coneMosaic includes three different objects that are necessary for computing
     cmosaic.macular  - Macular pigment properties
     cmosaic.os       - Holds the outer segment model parameters
 
-## Settable cone mosaic parameters
+## Settable parameters
 
 In addition to attaching the objects, you can set these parameters of the mosaic
 
@@ -62,12 +62,12 @@ Computed variables
     cmosaic.absorptions - Time series of cone absorptions
     cmosaic.current     - Time series of the photocurrent
 
-## Conemosaic Computing
+## Cone mosaic computing
 
 For experimental calculations, particularly computational observer calculations, there are important functions to simplify stimulus construction and classifier design.  Follow the Cone Mosaic Computation link.
 Brief list here:  Eye movement - Single frame and Full frame computation -  Noise - 
 
-## Conemosaic Plotting
+## Cone mosaic plotting
 
 There are also many plotting functions.  Follow the Cone Mosaic Plotting link.
 Brief list here.
