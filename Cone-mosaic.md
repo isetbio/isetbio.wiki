@@ -62,10 +62,12 @@ Computed variables
     cmosaic.absorptions - Time series of cone absorptions
     cmosaic.current     - Time series of the photocurrent
 
-## Functions
+## Conemosaic Computing
 
 For experimental calculations, particularly computational observer calculations, there are important functions to simplify stimulus construction and classifier design.  Follow the Cone Mosaic Computation link.
 Brief list here:  Eye movement - Single frame and Full frame computation -  Noise - 
+
+## Conemosaic Plotting
 
 There are also many plotting functions.  Follow the Cone Mosaic Plotting link.
 Brief list here.
