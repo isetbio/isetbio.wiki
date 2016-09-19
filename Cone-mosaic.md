@@ -15,7 +15,7 @@ The default cone mosaic object is a rectangular sampling grid.  There is a subcl
 
     cmosaicH = coneMosaicHex;
 
-which is described more fully in its own separate page.  The hex mosaic is a subclass of the coneMosaic, so these features are applicable to the hex mosaic.
+The hexagonal representation is described on the Cone Mosaic Hex page.  The hex mosaic is a subclass of the coneMosaic, so the features described here also apply to the hex mosaic.
 
 We compute the responses in the cone mosaic using
 
@@ -61,10 +61,6 @@ Computed variables
 
     cmosaic.absorptions - Time series of cone absorptions
     cmosaic.current     - Time series of the photocurrent
-
-## Hexagonal sampling
-
-There are additional parameters for the hexagonal sampling grid case.  Link to this page for more detail about the hex mosaic.  A few more brief examples here.  But BRIEF!
 
 ## Functions
 
