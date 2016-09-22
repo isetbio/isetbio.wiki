@@ -15,7 +15,7 @@ The default cone mosaic object is a rectangular sampling grid.  There is a subcl
 
     cmosaicH = coneMosaicHex;
 
-The hexagonal representation is described on the Cone Mosaic Hex page.  The hex mosaic is a subclass of the coneMosaic, so the features described here also apply to the hex mosaic.
+The hexagonal representation is described on the [Cone Mosaic Hex] page.  The hex mosaic is a subclass of the coneMosaic, so the features described here also apply to the hex mosaic.
 
 We compute the responses in the cone mosaic using
 
