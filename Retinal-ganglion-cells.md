@@ -9,7 +9,3 @@ The user may choose from several computational models:
 * [The coupled generalized linear model (GLM)](GLM): see Pillow, Shlens, Paninski, Sher, Litke, Chichilnisky & Simoncelli, "Spatio-temporal correlations and visual signaling in a complete neuronal population." Nature 454.7207 (2008).
 
 All of the computational models produce a linear response, and the LNP and GLM generate spikes over a number of trials as output. The outputs can be used for a computational observer to discriminate between stimuli, and in the near future will feed into models of the LGN and V1.
-
-## Retinal models
-
-We have written a script to illustrate the consequences of selecting different OS, Bipolar and RGC modeling assumptions.  The script and notes about our preliminary observations are on the [Retinal model comparison page](Retinal model comparison).
