@@ -10,6 +10,6 @@ The user may choose from several computational models:
 
 All of the computational models produce a linear response, and the LNP and GLM generate spikes over a number of trials as output. The outputs can be used for a computational observer to discriminate between stimuli, and in the near future will feed into models of the LGN and V1.
 
-RGC model choices
+## Retinal models
 
-We have written a script to illustrate the consequences of selecting different OS, Bipolar and RGC modeling assumptions.  The script and notes about our preliminary observations are on the [RGC model comparison page](RGC model comparison).
+We have written a script to illustrate the consequences of selecting different OS, Bipolar and RGC modeling assumptions.  The script and notes about our preliminary observations are on the [Retinal model comparison page](RGC model comparison).
