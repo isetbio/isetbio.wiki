@@ -7,7 +7,7 @@
    * [Cone mosaic](Cone-mosaic)
    * [Bipolar cells](bipolar)
    * [Retinal ganglion cells](Retinal-ganglion-cells)
-   * [Complete retinal models](Retinal-model-comparison)
+   * [Retinal models](Retinal-model-comparison)
 * [Tutorial scripts](Tutorials)
 * [ISETBIO Data](ISETBIO Data) 
 * [Validation](ISETBIO Validation) 
