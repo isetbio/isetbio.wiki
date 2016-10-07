@@ -1,3 +1,5 @@
+We are starting to analyze complete retinal model circuitry.  In a preliminary step, we illustrate the consequences of selecting different OS, Bipolar and RGC modeling assumptions.
+
 The script v_rgcModel runs tests of the eight combinations of os (biophys vs. linear), bipolar (rectified vs. linear) and RGC (coupled and uncoupled).
 
 That script produces various visualizations to the response of a RGC mosaic to a moving bar stimulus.  
