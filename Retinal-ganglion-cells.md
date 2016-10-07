@@ -12,4 +12,4 @@ All of the computational models produce a linear response, and the LNP and GLM g
 
 ## Retinal models
 
-We have written a script to illustrate the consequences of selecting different OS, Bipolar and RGC modeling assumptions.  The script and notes about our preliminary observations are on the [Retinal model comparison page](RGC model comparison).
+We have written a script to illustrate the consequences of selecting different OS, Bipolar and RGC modeling assumptions.  The script and notes about our preliminary observations are on the [Retinal model comparison page](Retinal model comparison).
