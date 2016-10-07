@@ -1,0 +1,11 @@
+The script v_rgcModel runs tests of the eight combinations of os (biophys vs. linear), bipolar (rectified vs. linear) and RGC (coupled and uncoupled).
+
+That script produces various visualizations to the response of a RGC mosaic to a moving bar stimulus.  
+
+We will keep exploring.  Preliminary observations.
+
+* There are large consequences to imposing rectification on the bipolar compute
+* The RGC coupling does not have a big impact on the mean responses to the moving bar; but it may have an impact on the correlations, which have to yet to explore.  So, analyzing the correlations is on our list.
+* The Biophysical and Linear os models differ significantly, particularly at the onset transients.  Some of this is our issue because we aren't sure we got the system perfectly into the equilibrium uniform gray background state. We will add more uniform gray frames at the start of the stimulus to equilibrate the system prior to introducing the moving bar.
+
+JRG and I think we might want to have the option of running the mosaic response to the uniform field and stabilizing the cmosaic.  And then for subsequent tests introduce the stimulus starting with the system in the state at the end of the uniform field.  This might reduce the need to run the uniform field cases all the time.  Not sure that this is right, but we are considering.
