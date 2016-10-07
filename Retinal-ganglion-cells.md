@@ -12,4 +12,4 @@ All of the computational models produce a linear response, and the LNP and GLM g
 
 RGC model choices
 
-We have written a script to illustrate the consequences of selecting different OS, Bipolar and RGC modeling assumptions.  The script and notes about our preliminary observations are on the [RGC model comparison](RGC model comparison page).
+We have written a script to illustrate the consequences of selecting different OS, Bipolar and RGC modeling assumptions.  The script and notes about our preliminary observations are on the [RGC model comparison page](RGC model comparison).
