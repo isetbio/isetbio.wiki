@@ -2,11 +2,12 @@
 * [Installation](ISETBIO Installation) 
 * [Getting Started] (Getting Started)
 * [Architecture](ISETBIO Architecture)
-   * Scenes
-   * Optics
+   * [Scenes](Scenes)
+   * [Optics](Optics)
    * [Cone mosaic](Cone-mosaic)
-   * Bipolar
-   * [RGC Models](Retinal-ganglion-cells)
+   * [Bipolar cells](bipolar)
+   * [Retinal ganglion cells](Retinal-ganglion-cells)
+   * [Retinal models](Retinal-model-comparison)
 * [Tutorial scripts](Tutorials)
 * [ISETBIO Data](ISETBIO Data) 
 * [Validation](ISETBIO Validation) 

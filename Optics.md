@@ -1,0 +1,24 @@
+ISETBIO represents the image incident at the retinal surface (the spectral irradiance image) in a structure that we call the optical image (oi).  The spectral irradiance image is calculated from the scene spectral radiance image using a shift-invariant, wavelength-dependent, optics model. The units of irradiance are photons/sec/nm/m^2. 
+
+Scripts that illustrate how to create and manipulate the [optical image and optics are here.](http://imageval.com/wiki/doku.php?id=optics_scripts)  That page, which is part of ISET, includes methods for calculating with more (shift-variant) optical models.  But those ray-trace models are not included in ISETBIO.  
+
+To create a standard version of the human optics, compute the retinal irradiance and visualize the result, you can do this:
+
+    scene = sceneCreate('rings rays'); 
+    scene = sceneSet(scene,'fov',1);
+    oi = oiCreate('human');
+    oi = oiCompute(oi,scene);
+    ieAddObject(oi); oiWindow;
+
+![oi window](https://github.com/isetbio/isetbio/wiki/images/oiWindow1.png)
+
+The yellowish appearance of the retinal irradiance image arises because the of the standard human lens wavelength transmission function.  The lens density parameter can be set; the image shown here is the standard caucasian, non-smoker's lens transmission function.
+
+Two basic cases of shift-invariant optics are easy to specify.  Many modifications can be specified by fully specifying the wavelength-dependent Zernike polynomials of the optics wavefront function.
+
+### Diffraction
+
+### Human optics
+
+Zernike polynomial Wavefront parameterization of shift invariant
+
