@@ -4,6 +4,8 @@ The script v_rgcModel runs tests of the eight combinations of os (biophys vs. li
 
 That script produces various visualizations to the response of a RGC mosaic to a moving bar stimulus.  
 
+os 0 corresponds to the linear outer segment, and os 1 corresponds to the biophysical outer segment. bipolar 0 corresponds to the linear bipolar mosaic, and bipolar 1 corresponds to the rectified bipolar mosaic.
+
 ![](images/v_rgcModelsLinear.png)
 
 We will keep exploring.  Preliminary observations.
