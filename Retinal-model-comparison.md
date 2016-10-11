@@ -4,7 +4,7 @@ The script v_rgcModel runs tests of the eight combinations of os (biophys vs. li
 
 That script produces various visualizations to the response of a RGC mosaic to a moving bar stimulus.  
 
-![](v_rgcModelsLinear.png)
+![](images/v_rgcModelsLinear.png)
 
 We will keep exploring.  Preliminary observations.
 
