@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Installation](ISETBIO Installation) 
 * [Getting Started] (Getting Started)
-* [Architecture](ISETBIO Architecture)
+* [Data types](ISETBIO Architecture)
    * [Scenes](Scenes)
    * [Optics](Optics)
    * [Cone mosaic](Cone-mosaic)
