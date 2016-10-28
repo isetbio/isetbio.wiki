@@ -39,14 +39,13 @@ In this illustration the eye movement time base is updated faster than the oiSeq
 
 In this illustration the eye movement time base is updated slower than the oiSequence time base
 
-    % SCENARIO  
-    %     eye      |                             |                             |                             |
-    %   movement   |                             |                             |                             |
-    %   sequence   |                             |<-----emStart                |                             |
-    % _____________._____________________________|                emEnd------->|_____________________________|
+
     %              |            |            |            |            |            |          |          |
     %      oi      |            |            |-oiRefresh->|-oiRefresh->|-oiRefresh->|          |          |     
     %   sequence   |            |            |    ********|************|*******     |          |          |       
     % ---------------------------------------------partial-----full-----partial-------------------------------  
     %                                            absorption  absorption absorption
-
+    %     eye      |                             |                             |                             |
+    %   movement   |                             |                             |                             |
+    %   sequence   |                             |<-----emStart                |                             |
+    % _____________._____________________________|                emEnd------->|_____________________________|
