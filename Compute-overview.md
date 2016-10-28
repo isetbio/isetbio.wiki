@@ -12,6 +12,8 @@ Details about each of those computations can be found in the links above.  An ov
 
 ## General strategy
 
+We need to explain .compute and .computeForOISequence. (Maybe we don't need both.)
+
 ## Timing 
 
 The optical image has its time base that is part of the oiSequence structure.  
