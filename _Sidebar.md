@@ -8,7 +8,7 @@
    * [Bipolar cells](bipolar)
    * [Retinal ganglion cells](Retinal-ganglion-cells)
 * [Compute overview](Compute overview)
-   * [Retinal models](Retinal-model-comparison)
+   * [Retina models](Retinal-model-comparison)
 * [Tutorial scripts](Tutorials)
 * [ISETBIO Data](ISETBIO Data) 
 * [Validation](ISETBIO Validation) 
