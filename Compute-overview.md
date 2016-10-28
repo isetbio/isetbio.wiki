@@ -14,7 +14,28 @@ Details about each of those computations can be found in the links above.  An ov
 
 ## Timing 
 
-     
+The optical image has its time base that is part of the oiSequence structure.
+
+The computeForOISequence method in coneMosaic handles the timing relationship between the refresh of the optical image data and the timing of the eye movements. The eye movement sequence time base is always locked to the cone integration time.  
+
+Often, we run the coneMosaic integration time with a 1 ms time base.  The photocurrent smooths everything substantially.  The main reason to keep the time base very short is the biophysical model needs a short delta T.
+
+% SCENARIO
+    %              |----- oiRefreshInterval ----|----- oiRefreshInterval ----|----- oiRefreshInterval ----|
+    %      oi      |                            |                            |                            |
+    %   sequence   |                            |<-----tFrameStart           |                            |
+    % _____________.____________________________|           tFrameEnd------->|____________________________|
+    %     eye      |          |          |          |          |          |          |          |          |
+    %   movement   |          |          |-intTime->|-intTime->|-intTime->|          |          |          |
+    %   sequence   |          |          |          |          |          |          |          |          |
+    % ------------------------------------******xxxx|**********|**********|--------------------------------|
+    %                                       p1   p2     full        full
+    %                   partial absorption_/      \_partial absorption  \_ full absorption
+    %
+
+
+Handling the partial overlap case of eye movements and the oiSequence.     
+
     % SCENARIO  
     %     eye      |                             |                             |                             |
     %   movement   |                             |                             |                             |
