@@ -20,7 +20,7 @@ The computeForOISequence method in coneMosaic handles the timing relationship be
 
 Often, we run the coneMosaic integration time with a 1 ms time base.  The photocurrent smooths everything substantially.  The main reason to keep the time base very short is the biophysical model needs a short delta T.
 
-% SCENARIO
+    % SCENARIO
     %              |----- oiRefreshInterval ----|----- oiRefreshInterval ----|----- oiRefreshInterval ----|
     %      oi      |                            |                            |                            |
     %   sequence   |                            |<-----tFrameStart           |                            |
