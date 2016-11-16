@@ -41,7 +41,8 @@ In addition to attaching the objects, you can set these parameters of the mosaic
 
     cmosaic.center  - (x,y) center position of mosaic (meters)
     cmosaic.pattern - Spatial pattern of K-LMS cones in the mosaic, where K means empty
-    cmosaic.patternSampleSize - For rectangular grids the cone cross-section in pigment (width/height). For hex, see note.
+    cmosaic.patternSampleSize - For rectangular grids the cone cross-section in pigment (width/height). 
+    cmosaic.patternSampleSize - For hex case, see the [Cone Mosaic Hex](Cone Mosaic Hex) page
     cmosaic.integrationTime   - The time step for the cone absorptions
     cmosaic.emPositions  - Eye movement positions at os.timeStep
     cmosaic.noiseFlag    - if true, include photon noise.
