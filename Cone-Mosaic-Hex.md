@@ -2,7 +2,7 @@ This page describes simulating the cone mosaic on a random, hexagonal grid with 
 
 (The core algorithms for hex analyses were developed by Nicolas Cottaris.)
 
-## The coneMosaicHex 
+## Overview
 
 The hexagonal cone mosaic is a subclass of the coneMosaic.  You can invoke the hexagonal representation this way.
 
