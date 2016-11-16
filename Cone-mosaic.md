@@ -61,7 +61,7 @@ Computed variables
 
 ### Note on the patternSampleSize variable
 
-For a rectangular cone mosaic (coneMosaic), coneMosaic.pattern is a matrix that denotes the spatial pattern of the cones.The elements of coneMosaic.pattern are separated by a distance equal to the inter-cone separation and that is represented in this variable.  But in a hex mosaic (coneMosaicHex), obj.pattern represents a high resolution sampling pattern in which most elements are null(K) cones.  This oversampling is how we achieve the hexagonal representation. The non-null elements are LMS cones positioned at the nodes of a hex grid. In a coneMosaicHex the patternSampleSize is set to a value that describes the spacing of the high resolution sampling array, not the LMS cone spacing.
+For a rectangular cone mosaic (coneMosaic) the coneMosaic.pattern is a matrix describing the spatial arrangement of the cone types.The elements of coneMosaic.pattern are separated by a distance equal to the inter-cone separation and that is represented in this variable.  The variable is used slightly differently in the [Cone Mosaic Hex](Cone Mosaic Hex).
 
 ## Cone mosaic computing
 
