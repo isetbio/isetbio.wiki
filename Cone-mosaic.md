@@ -39,8 +39,7 @@ In addition to attaching the objects, you can set these parameters of the mosaic
 
     cmosaic.center  - (x,y) center position of mosaic (meters)
     cmosaic.pattern - Spatial pattern of K-LMS cones in the mosaic, where K means empty
-    cmosaic.patternSampleSize - For rectangular grids the same as the cone cross-section in pigment (width/height)
-
+    cmosaic.patternSampleSize - For rectangular grids the same as the cone cross-section in pigment (width/height). In a rect mosaic (instantiated via coneMosaic), obj.pattern is the actual pattern of the cones in the mosaic. Therefore the elements of obj.pattern are separated by a distance equal to the inter-cone separation. In a hex mosaic (instantiated via coneMosaicHex), obj.pattern represents the pattern of a high resolution sampling array, in which most elements are null(K) cones. The non-null elements are LMS cones positioned at the nodes of a hex grid. Therefore, in a coneMosaicHex, the patternSampleSize is set (by the coneMosaicHex class) to a value that corresponds not to actual LMS cone spacing, but to the spacing of the high resolution sampling array. 
     cmosaic.integrationTime   - The time step for the cone absorptions
     cmosaic.emPositions  - Eye movement positions at os.timeStep
     cmosaic.noiseFlag    - if true, include photon noise.
