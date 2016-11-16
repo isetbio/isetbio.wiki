@@ -11,11 +11,15 @@ Like the scene and optics structures, the coneMosaic class has its own window.  
 
 ![cone mosaic](https://github.com/isetbio/isetbio/wiki/images/coneMosaic1.png)   
 
-We compute the responses in the cone mosaic using
+We compute the photon absorption rates in the cone mosaic using
 
     cmosaic.compute(oi);
 
-There is a window that enables you to visualize many of the cone mosaic properties
+We compute the photocurrent from the absorption rates using
+
+    cmosaic.computeCurrent;
+
+There is a window that enables you to visualize the cone mosaic properties and responses
 
     cmosaic.window;
 
