@@ -66,7 +66,7 @@ Computed variables
 
 ### Note on the patternSampleSize variable
 
-For a rectangular cone mosaic (coneMosaic) the coneMosaic.pattern is a matrix describing the spatial arrangement of the cone types.The elements of coneMosaic.pattern are separated by a distance equal to the inter-cone separation and that is represented in this variable.  The variable is used slightly differently in the [Cone Mosaic Hex](Cone Mosaic Hex).
+For a rectangular cone mosaic (coneMosaic) the coneMosaic.pattern is a matrix describing the spatial arrangement of the cone types.The elements of coneMosaic.pattern are separated by a distance equal to the inter-cone separation and that is represented in the pigment variable.  The idea is slightly differently for the hex mosaic.  See the discussion in the [Cone Mosaic Hex](Cone Mosaic Hex).
 
 ## Cone mosaic computing
 
