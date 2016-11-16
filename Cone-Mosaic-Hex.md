@@ -21,6 +21,7 @@ Andy you can bring up the hexagonal window this way.
 
 ## The idea
 
+The coneMosaicHex.pattern represents a high resolution sampling pattern in which most elements are null(K) cones.  This oversampling is how we achieve the hexagonal representation. The non-null elements are LMS cones positioned at the nodes of a hex grid. In a coneMosaicHex the patternSampleSize is set to a value that describes the spacing of the high resolution sampling array, not the LMS cone spacing.
 
 ## Parameters
 
