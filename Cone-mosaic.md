@@ -11,18 +11,7 @@ Like the scene and optics structures, the coneMosaic class has its own window.  
 
 ![cone mosaic](https://github.com/isetbio/isetbio/wiki/images/coneMosaic1.png)   
 
-The default cone mosaic object is a rectangular sampling grid.  There is a subclass that produces a hexagonal grid
-
-    resamplingFactor = 6; varyingDensity = false;
-    cMosaicHex = coneMosaicHex(resamplingFactor, varyingDensity, ...  % Required
-                             'name', 'the hex mosaic', ...
-                             'size', [32 32], ...
-                             'noiseFlag', 0,  ...
-                             'spatialDensity', [0 0.6 0.3 0.1]);
-    cMosaicHex.window;
-    
-
-The hexagonal representation is described on the [Cone Mosaic Hex](Cone Mosaic Hex) page.  The hex mosaic is a subclass of the coneMosaic, so the features described here also apply to the hex mosaic.
+The default cone mosaic object is a rectangular sampling grid.  There is a subclass that produces a hexagonal grid. The hexagonal representation is described on the [Cone Mosaic Hex](Cone Mosaic Hex) page.  The hex mosaic is a subclass of the coneMosaic, so the features described here also apply to the hex mosaic.
 
 We compute the responses in the cone mosaic using
 
