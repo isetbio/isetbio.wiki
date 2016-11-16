@@ -39,7 +39,7 @@ In addition to attaching the objects, you can set these parameters of the mosaic
 
     cmosaic.center  - (x,y) center position of mosaic (meters)
     cmosaic.pattern - Spatial pattern of K-LMS cones in the mosaic, where K means empty
-    cmosaic.patternSampleSize - For rectangular grids the same as the cone cross-section in pigment (width/height). In a rect mosaic (instantiated via coneMosaic), obj.pattern is the actual pattern of the cones in the mosaic. Therefore the elements of obj.pattern are separated by a distance equal to the inter-cone separation. In a hex mosaic (instantiated via coneMosaicHex), obj.pattern represents the pattern of a high resolution sampling array, in which most elements are null(K) cones. The non-null elements are LMS cones positioned at the nodes of a hex grid. Therefore, in a coneMosaicHex, the patternSampleSize is set (by the coneMosaicHex class) to a value that corresponds not to actual LMS cone spacing, but to the spacing of the high resolution sampling array. 
+    cmosaic.patternSampleSize - For rectangular grids the cone cross-section in pigment (width/height). For hex, see note.
     cmosaic.integrationTime   - The time step for the cone absorptions
     cmosaic.emPositions  - Eye movement positions at os.timeStep
     cmosaic.noiseFlag    - if true, include photon noise.
@@ -60,6 +60,10 @@ Computed variables
 
     cmosaic.absorptions - Time series of cone absorptions
     cmosaic.current     - Time series of the photocurrent
+
+### Note on the patternSampleSize variable
+
+For a rectangular cone mosaic (coneMosaic), coneMosaic.pattern is a matrix that denotes the spatial pattern of the cones.The elements of coneMosaic.pattern are separated by a distance equal to the inter-cone separation and that is represented in this variable.  But in a hex mosaic (coneMosaicHex), obj.pattern represents a high resolution sampling pattern in which most elements are null(K) cones.  This oversampling is how we achieve the hexagonal representation. The non-null elements are LMS cones positioned at the nodes of a hex grid. In a coneMosaicHex the patternSampleSize is set to a value that describes the spacing of the high resolution sampling array, not the LMS cone spacing.
 
 ## Cone mosaic computing
 
