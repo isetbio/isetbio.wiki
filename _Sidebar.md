@@ -11,6 +11,6 @@
    * [Retina model comparisons](Retinal-model-comparison)
 * [Tutorial scripts](Tutorials)
 * [ISETBIO Data](ISETBIO Data) 
-* [Videos](https://github.com/isetbio/isetbio/wiki/Videos)
+* [ISETBIO Videos](Videos)
 * [Validation](ISETBIO Validation) 
 * [For Developers](Developer Information) 
