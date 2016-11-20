@@ -70,12 +70,14 @@ For a rectangular cone mosaic (coneMosaic) the coneMosaic.pattern is a matrix de
 
 ## Cone mosaic computing
 
-[Cone mosaic computing]
+[Cone mosaic computing](Cone Mosaic Computing)
 
 For experimental calculations, particularly computational observer calculations, there are important functions to simplify stimulus construction and classifier design.  Follow the Cone Mosaic Computation link.
 Brief list here:  Eye movement - Single frame and Full frame computation -  Noise - 
 
 ## Cone mosaic plotting
+
+[Cone mosaic plotting](Cone Mosaic plotting)
 
 There are also many plotting functions.  Follow the Cone Mosaic Plotting link.
 Brief list here.
