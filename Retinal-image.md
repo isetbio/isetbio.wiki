@@ -24,4 +24,4 @@ Zernike polynomial Wavefront parameterization of shift invariant
 
 ### Optical Image Sequences
 
-[Optical image sequences](OI Sequences)
+[Retinal image sequences](OI Sequences)
