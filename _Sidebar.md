@@ -3,7 +3,7 @@
 * [Getting Started] (Getting Started)
 * [Data types](ISETBIO Architecture)
    * [Scenes](Scenes)
-   * [Retinal image](Optics)
+   * [Retinal image](Retinal image)
    * [Cone mosaic](Cone-mosaic)
    * [Bipolar cells](bipolar)
    * [Retinal ganglion cells](Retinal-ganglion-cells)
