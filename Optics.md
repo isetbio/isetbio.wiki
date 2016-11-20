@@ -22,3 +22,6 @@ Two basic cases of shift-invariant optics are easy to specify.  Many modificatio
 
 Zernike polynomial Wavefront parameterization of shift invariant
 
+### Optical Image Sequences
+
+[Optical image sequences](OI Sequences)
