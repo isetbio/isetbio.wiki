@@ -1,5 +1,9 @@
 
-## Glam shots
-[Cone Mosaic - Absorptions in response to a stimulus](https://www.youtube.com/playlist?list=PLbHAcQ5FI8eXZjqOrALuhb0YOL9PgFrIs).  Produced by NC.  Description here.
+## Overview - ISETBIO Video Tutorials
 
-[Test video](https://youtu.be/jizFbXchRbQ)
+## ISETBIO - For Gear Heads
+
+## Glam shots
+
+[Cone Mosaic - Absorptions in response to a stimulus](https://youtu.be/FJAG6QRjpOY).  Created by Nicolas Cottaris. A visualization of the hexagonal cone lattice and the rate of absorptions in response to a harmonic stimulus.  The video zooms in as the stimulus plays.
+
