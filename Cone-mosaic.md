@@ -13,7 +13,7 @@ We compute the photocurrent from the absorption rates using
 
     cmosaic.computeCurrent;
 
-Like the scene and optics structures, the coneMosaic class has its own window.  This is a little different because lilke many of the newer ISETBIO concepts, the coneMosaic is a class.  We visualize the cone mosaic this way
+The coneMosaic class has its own window.  This is a little different because like all of the newer ISETBIO concepts, the coneMosaic is a class.  We visualize the cone mosaic this way
 
     cmosaic.window;
 
