@@ -1,4 +1,6 @@
-% Plot type can be chosen from
+Plot type can be chosen from
+
+`
 %   'cone mosaic'          - Color image of the cone arrangement
 %   'cone fundamentals'    - Cone pigment without macular or lens
 %   'cone spectral qe'     - Cone pigment and macular
@@ -25,3 +27,5 @@
 %
 % When you present 'os ' or 'outersegment ' then we pass the arguments
 % along to os.plot()
+`
+
