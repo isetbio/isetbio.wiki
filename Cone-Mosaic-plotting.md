@@ -1,4 +1,6 @@
-Type `doc coneMosaic.plot` for the most recent list.  You can invoke outersegment plotting from the cone mosaic using the synatix 'os' as part of your call, say cMosaic.plot('os linear filters').  In that case the `cmosaic.os.plot` routine is called.
+Use `doc coneMosaic.plot` for the most recent list.  
+
+You can invoke outerSegment plotting from the cone mosaic using the syntax cMosaic.plot('os linear filters').  In that case the `cmosaic.os.plot` routine is called.
 
 
     %   'cone mosaic'          - Color image of the cone arrangement
