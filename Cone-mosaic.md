@@ -31,7 +31,7 @@ The [Cone mosaic parameters](Cone Mosaic parameters) include three different obj
     cmosaic.macular  - Macular pigment properties
     cmosaic.os       - Holds the outer segment model parameters
 
-We discuss these objects and the cone mosaic parameters in a separate page.
+We discuss these objects and the [Cone mosaic parameters in a separate page](Cone Mosaic parameters) .
 
 ## Cone mosaic computing
 
