@@ -3,17 +3,11 @@ The cone mosaic object converts the optical image irradiance into the cone absor
 
 We create a cone mosaic object using the command
 
-    cmosaic = coneMosaic;
+    cmosaic = coneMosaic;   - Create cone mosaic.  Many parameters can be set.
+    cmosaic.compute(oi);    - Compute the absorptions from the optical image, oi
+    cmosaic.computeCurrent; - Compute the photocurrent using the attached outerSegment model
 
-We compute the photon absorption rates in the cone mosaic using
-
-    cmosaic.compute(oi);
-
-We compute the photocurrent from the absorption rates using
-
-    cmosaic.computeCurrent;
-
-The coneMosaic class has its own window.  This is a little different because like all of the newer ISETBIO concepts, the coneMosaic is a class.
+The coneMosaic class has an interactive window. This window differs from sceneWindow and oiWindow because like all of the newer ISETBIO concepts, the coneMosaic is a class.
 
     cmosaic.window;
 
