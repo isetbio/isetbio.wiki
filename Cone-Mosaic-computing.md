@@ -9,7 +9,10 @@ The cone absorptions transform the retinal irradiance, as represented by the opt
 #### Minor aside
 We are debating whether to refer to absorptions and isomerizations separately.  Absorptions mean a photon that has been absorbed by a photopigment molecule.  An isomerization means that the absorption further led to the photochemical cascade that produces photocurrent. For now, we use only the word absorption, and we treat the failures to initiate the cascade as a scale parameter that should be part of the photogpiment quantum efficiency.  If this is a big deal to you, please consider the priorities in your life more closely.
 
-## Linear Model
+## Computing photocurrent
 
-## Biophysical Model
+### Biophysical Model
+
+### Linear Model
+
 
