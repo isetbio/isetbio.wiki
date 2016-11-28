@@ -5,9 +5,10 @@ Plot type can be chosen from
     %   'cone spectral qe'     - Cone pigment and macular
 
 Pigments
-    %   'macular transmittance'- Graph
-    %   'macular absorptance'  - Graph
-    %   'eye spectral qe'      - Cone pigment with macular and lens
+
+     %   'macular transmittance'- Graph
+     %   'macular absorptance'  - Graph
+     %   'eye spectral qe'      - Cone pigment with macular and lens
 
 Absorptions
     %   'mean absorptions'     - Image of the mean absorptions
