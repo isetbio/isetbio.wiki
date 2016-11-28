@@ -1,21 +1,15 @@
-This page describes simulating the cone mosaic on a random, hexagonal grid with space-varying density. We are embedding these hexagonal sampling methods within a subclass of the general coneMosaic class.
-
-(The core algorithms for hex analyses were developed by Nicolas Cottaris.)
-
-## Overview
-
-The hexagonal cone mosaic is a subclass of the coneMosaic.  You can invoke the hexagonal representation this way.
+The hexagonal cone mosaic is a subclass of the coneMosaic.  To create a hexagonal cone mosaic use
 
     resamplingFactor = 6; varyingDensity = false;
-    cMosaicHex = coneMosaicHex(resamplingFactor, varyingDensity, ...  % Required
+    cmosaic = coneMosaicHex(resamplingFactor, varyingDensity, ...  % Required
                              'name', 'the hex mosaic', ...
                              'size', [32 32], ...
                              'noiseFlag', 0,  ...
                              'spatialDensity', [0 0.6 0.3 0.1]);
 
-Andy you can bring up the hexagonal window this way.    
+The base class routines should generally work the same
 
-    cMosaicHex.window;
+    cmosaic.window;
     
 ![cone hex mosaic](https://github.com/isetbio/isetbio/wiki/images/ConeMosaicHex1.png)   
 
