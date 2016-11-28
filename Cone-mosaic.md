@@ -28,20 +28,22 @@ The [Cone mosaic parameters](Cone Mosaic parameters) include three different obj
 
 We discuss these objects and the [Cone mosaic parameters in a separate page](Cone Mosaic parameters) .
 
-## Cone mosaic computing
-
-[Cone mosaic computing](Cone Mosaic Computing)
-
-There are many ways to compute absorptions and photocurrent using the cone mosaic class. There are also methods for assessing the information contained in the absorption and current using SVM classifiers. This includes methods for simulating eye movements, turning on and off different types of hoise
-
-    cmosaic.emGenSequence()
-    cmosaic.noiseFlag      - Control photon noise
-    cmosaic.os.noiseFlag   - Control photocurrent noise
-
-Computational scripts in different repositories also illustrate how to perform various types of dimensionality reduction prior to computing with the SVM based on absorption and current signals
-
 ## Cone mosaic plotting
 
 [Cone mosaic plotting](Cone Mosaic plotting)
 
 There is a growing list of plotting functions.  Type 'doc coneMosaic.plot'
+
+## Cone mosaic computing
+
+There is a page that is a summary of [cone mosaic computing methods](Cone Mosaic Computing).  Of course, nearly every ISETBIO project will describe a different way to compute and analyze absorptions and photocurrents. 
+
+Perhaps most importantly - and it is hard for us to choose here - there are many methods for setting up the eye movements, pigment properties, cone apertures and spacing, controlling the noise properties, and assessing the information contained in the absorption and current.  Some of the more salient parameters and functions are these.
+
+    cmosaic.emGenSequence()
+    cmosaic.noiseFlag      - Control photon noise
+    cmosaic.os.noiseFlag   - Control photocurrent noise
+
+The specialized computational scripts are mainly in distinct repositories that use the ISETBIO code.  These scripts illustrate how to perform various types of dimensionality reduction prior to computing with the SVM based on absorption and current signals. The [cone mosaic computing methods page](Cone Mosaic Computing) contains some introductory examples and links to other pages.
+
+
