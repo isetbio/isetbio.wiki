@@ -25,7 +25,7 @@ The default cone mosaic object is a rectangular sampling grid.  There is a subcl
 
 ## Cone mosaic objects and parameters
 
-The coneMosaic includes three different objects that are necessary for computing from the optical image to the pattern of cone absorptions and photocurrent.
+The [Cone mosaic parameters](Cone Mosaic parameters) include three different objects that are necessary for computing from the optical image to the pattern of cone absorptions and photocurrent.
 
     cmosaic.pigment  - Properties of the pigment absorptions
     cmosaic.macular  - Macular pigment properties
