@@ -5,12 +5,6 @@ We create a cone mosaic object using the command
 
     cmosaic = coneMosaic;
 
-Like the scene and optics structures, the coneMosaic class has its own window.  This is a little different because lilke many of the newer ISETBIO concepts, the coneMosaic is a class.  We visualize the cone mosaic this way
-
-    cmosaic.window;
-
-![cone mosaic](https://github.com/isetbio/isetbio/wiki/images/coneMosaic1.png)   
-
 We compute the photon absorption rates in the cone mosaic using
 
     cmosaic.compute(oi);
@@ -19,9 +13,11 @@ We compute the photocurrent from the absorption rates using
 
     cmosaic.computeCurrent;
 
-There is a window that enables you to visualize the cone mosaic properties and responses
+Like the scene and optics structures, the coneMosaic class has its own window.  This is a little different because lilke many of the newer ISETBIO concepts, the coneMosaic is a class.  We visualize the cone mosaic this way
 
     cmosaic.window;
+
+![cone mosaic](https://github.com/isetbio/isetbio/wiki/images/coneMosaic1.png)   
 
 ## Hexagonal cone mosaics
 
