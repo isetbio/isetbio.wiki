@@ -23,13 +23,15 @@ The coneMosaic class has its own window.  This is a little different because lik
 
 The default cone mosaic object is a rectangular sampling grid.  There is a subclass that produces a hexagonal grid. The hexagonal representation is described on the [Cone Mosaic Hex](Cone Mosaic Hex) page.  The hex mosaic is a subclass of the coneMosaic, so the features described here also apply to the hex mosaic.
 
-## Objects in the cone mosaic
+## Cone mosaic objects and parameters
 
-The coneMosaic includes three different objects that are necessary for computing from the optical image to the pattern of cone absorptions and photocurrent.  These  are
+The coneMosaic includes three different objects that are necessary for computing from the optical image to the pattern of cone absorptions and photocurrent.
 
     cmosaic.pigment  - Properties of the pigment absorptions
     cmosaic.macular  - Macular pigment properties
     cmosaic.os       - Holds the outer segment model parameters
+
+We discuss these objects and the cone mosaic parameters in a separate page.
 
 ## Settable parameters
 
