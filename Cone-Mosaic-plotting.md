@@ -1,6 +1,6 @@
 Use `doc coneMosaic.plot` for the most recent list.  
 
-You can invoke outerSegment plotting from the cone mosaic using the syntax cMosaic.plot('os <parameter>').  In that case the `cmosaic.os.plot` routine is called.
+You can invoke outerSegment plotting from the cone mosaic using the syntax cMosaic.plot('os plot type').  In that case the `cmosaic.os.plot` routine is called.
 
 
     %   'cone mosaic'          - Color image of the cone arrangement
