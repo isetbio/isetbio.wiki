@@ -1,15 +1,16 @@
 
 The cone mosaic object converts the optical image irradiance into the cone absorptions and photocurrent.  First, we introduce the critical functions and then we provide more detail below and in links.
 
-We create a cone mosaic object using the command
+The main top-level coneMosaic object commands are
 
     cmosaic = coneMosaic;   - Create cone mosaic.  Many parameters can be set.
     cmosaic.compute(oi);    - Compute the absorptions from the optical image, oi
     cmosaic.computeCurrent; - Compute the photocurrent using the attached outerSegment model
 
-The coneMosaic class has an interactive window. This window differs from sceneWindow and oiWindow because like all of the newer ISETBIO concepts, the coneMosaic is a class.
+The coneMosaic class has an interactive window. This window differs from sceneWindow and oiWindow because like all of the newer ISETBIO concepts, the coneMosaic is a class.  Also, there is a growing number of plotting methods.
 
-    cmosaic.window;
+    cmosaic.window;   - Brings up the interactive window to view absorptions and current
+    cmosaic.plot();   - Plotting methods
 
 ![cone mosaic](https://github.com/isetbio/isetbio/wiki/images/coneMosaic1.png)   
 
