@@ -1,6 +1,20 @@
-The cone mosaic class incorporates the parameters and methods for transforming the optical image (retinal irradiance) into cone absorptions and cone photocurrent.
+The cone mosaic class incorporates the parameters and methods for transforming the optical image (retinal irradiance) into cone absorptions and cone photocurrent.  A simple example of computing a snapshot is this:
 
-The class is organized to allow you to compute a single snapshot, or a time series of absorptions and current.  There are two methods for producing the time series.  A first method relies on simulating a series of eye movements using the emCreate structure. A second method relies on simulating a time varying stimulus representation through the @oiSequence class.   You can use the two methods (eye movements and @oiSequence) in combination.
+    % Snapshot at a 50 ms integration time, no eye movements
+    scene = sceneCreate('radial lines');
+    fov = 0.5; scene = sceneSet(scene,'fov',fov);
+    oi = oiCreate('human');  oi = oiCompute(oi,scene);
+    cmosaic = coneMosaic; cmosaic.setSizeToFOV(fov); cmosaic.compute(oi);
+    cmosaic.window;
+
+You can also compute a time series of absorptions and current.  There are two methods for producing the time series.  A first method relies on simulating a series of eye movements using the emCreate structure. 
+
+    % Eye movements at a 1 ms time base
+    cmosaic.integrationTime = 1e-3; cmosaic.emGenSequence(100); 
+    cmosaic.compute(oi);
+    cmosaic.window;
+
+A second method relies on simulating a time varying stimulus representation through the @oiSequence class.   You can use the two methods (eye movements and @oiSequence) in combination.
 
 ## Computing absorptions
 
