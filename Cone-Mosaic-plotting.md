@@ -1,4 +1,4 @@
-Plot type can be chosen from
+Type `doc coneMosaic.plot` for the most recent.
 
     %   'cone mosaic'          - Color image of the cone arrangement
     %   'cone fundamentals'    - Cone pigment without macular or lens
