@@ -33,8 +33,6 @@ The [Cone mosaic parameters](Cone Mosaic parameters) include three different obj
 
 We discuss these objects and the cone mosaic parameters in a separate page.
 
-
-
 ## Cone mosaic computing
 
 [Cone mosaic computing](Cone Mosaic Computing)
