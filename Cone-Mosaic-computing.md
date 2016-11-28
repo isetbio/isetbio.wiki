@@ -7,6 +7,7 @@ The cone mosaic class incorporates the parameters and methods for transforming t
     cmosaic = coneMosaic; cmosaic.setSizeToFOV(fov); cmosaic.compute(oi);
     cmosaic.window;
 
+### Eye movements
 You can also compute a time series of absorptions and current.  There are two methods for producing the time series.  A first method relies on simulating a series of eye movements using the emCreate structure. 
 
     % Eye movements at a 1 ms time base
@@ -15,6 +16,21 @@ You can also compute a time series of absorptions and current.  There are two me
     cmosaic.window;
 
 A second method relies on simulating a time varying stimulus representation through the @oiSequence class.   You can use the two methods (eye movements and @oiSequence) in combination.
+
+### OI sequence
+
+    for ii=2:-1:1
+      tParms(ii) = harmonicP;
+      tParms(ii).freq = 4; 
+      tParms(ii).GaborFlag = 0.2;
+      tParms(ii).row = 128; tParms(ii).col = 128;
+    end
+    tParms(2).contrast = 1; tParms(1).contrast = 0; 
+    sParms.fov = .5;
+    weights = fspecial('gaussian',[1 100],20); weights = weights/max(weights);
+    oisHarmonic = oisCreate('harmonic','blend',weights,'tparams',tParms,'sparams',sParms);
+    oisHarmonic.visualize;
+
 
 ## Computing absorptions
 
