@@ -1,5 +1,5 @@
 
-The cone mosaic object converts the optical image irradiance into the cone absorptions and photocurrent.  We introduce the critical functions here at the beginning and provide more detail below.
+The cone mosaic object converts the optical image irradiance into the cone absorptions and photocurrent.  We introduce the critical functions and provide more detail below and in links.
 
 We create a cone mosaic object using the command
 
