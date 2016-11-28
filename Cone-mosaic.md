@@ -16,7 +16,7 @@ The coneMosaic class has an interactive window. This window differs from sceneWi
 
 ## Hexagonal cone mosaics
 
-The default cone mosaic object is a rectangular sampling grid.  There is a subclass that produces a hexagonal grid. The hexagonal representation is described on the [Cone Mosaic Hex](Cone Mosaic Hex) page.  The hex mosaic is a subclass of the coneMosaic, so the features described here also apply to the hex mosaic.
+A subclass that produces a hexagonal grid, rather than the default rectangular grid. The hexagonal representation is described on the [Cone Mosaic Hex](Cone Mosaic Hex) page.  The hex mosaic is a subclass of the coneMosaic, so the methods described here also apply to the hex mosaic.
 
 ## Cone mosaic objects and parameters
 
@@ -32,12 +32,16 @@ We discuss these objects and the [Cone mosaic parameters in a separate page](Con
 
 [Cone mosaic computing](Cone Mosaic Computing)
 
-For experimental calculations, particularly computational observer calculations, there are important functions to simplify stimulus construction and classifier design.  Follow the Cone Mosaic Computation link.
-Brief list here:  Eye movement - Single frame and Full frame computation -  Noise - 
+There are many ways to compute absorptions and photocurrent using the cone mosaic class. There are also methods for assessing the information contained in the absorption and current using SVM classifiers. This includes methods for simulating eye movements, turning on and off different types of hoise
+
+    cmosaic.emGenSequence()
+    cmosaic.noiseFlag      - Control photon noise
+    cmosaic.os.noiseFlag   - Control photocurrent noise
+
+Computational scripts in different repositories also illustrate how to perform various types of dimensionality reduction prior to computing with the SVM based on absorption and current signals
 
 ## Cone mosaic plotting
 
 [Cone mosaic plotting](Cone Mosaic plotting)
 
-There are also many plotting functions.  Follow the Cone Mosaic Plotting link.
-Brief list here.
+There is a growing list of plotting functions.  Type 'doc coneMosaic.plot'
