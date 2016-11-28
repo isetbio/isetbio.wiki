@@ -15,9 +15,9 @@ You can also compute a time series of absorptions and current.  There are two me
     cmosaic.compute(oi);
     cmosaic.window;
 
-A second method relies on simulating a time varying stimulus representation through the @oiSequence class.   You can use the two methods (eye movements and @oiSequence) in combination.
-
 ### OI sequence
+
+A second method relies on simulating a time varying stimulus representation through the @oiSequence class.   You can use the two methods (eye movements and @oiSequence) in combination.
 
     for ii=2:-1:1
       tParms(ii) = harmonicP;
