@@ -9,7 +9,7 @@ To create a hexagonal cone mosaic use
                              'noiseFlag', 0,  ...
                              'spatialDensity', [0 0.6 0.3 0.1]);
 
-The base class routines should generally work the same.
+The base class routines should generally work the same.  We will be shocked, shocked I tell you, to discover that there might be bugs.
 
     cmosaic.window;
     
