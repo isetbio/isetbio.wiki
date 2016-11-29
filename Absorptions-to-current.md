@@ -25,9 +25,9 @@ These functions are implemented as part of the @osBioPhys subclass of the outerS
 
 ### Exploring the model
 
-The scripts v_os* illustrate and test various properties of the photocurrent calculation.
+The script v_cmCurrentImpulse and several v_os* scripts illustrate and test properties of the photocurrent calculation.
 
-The parameters for the periphery and fovea appear to differ (see t_osLinearize).
+The model parameters for the periphery and fovea differ (see t_osLinearize).  Responses in the periphery are a bit faster, according to the data and hence the model parameters.
 
 ### Old text to remove
 
