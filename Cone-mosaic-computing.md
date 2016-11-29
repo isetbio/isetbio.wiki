@@ -8,7 +8,7 @@ The cone mosaic class incorporates the parameters and methods for transforming t
     cmosaic.window;
 
 ### Eye movements
-You can also compute a time series of absorptions and current.  There are two methods for producing the time series.  A first method relies on simulating a series of eye movements using the emCreate structure. 
+There are two methods to compute a time series of absorptions and current. A first method relies on simulating a series of eye movements using the emCreate structure. 
 
     % Eye movements at a 1 ms time base
     cmosaic.integrationTime = 1e-3; cmosaic.emGenSequence(100); 
@@ -35,7 +35,7 @@ A second method relies on simulating a time varying stimulus representation thro
 
 The cone absorptions transform the retinal irradiance, as represented by the optical image methods.  These are computed in a single function coneMosaic.compute(oi).  The computation is straightforward and matches the values obtained from several other methods, including ISET and the PsychToolbox (see v_Colorimetry, v_XXX).
 
-### Controlling noise
+### Controlling absorption noise
 
 Describe coneMosaic.noiseFlag .... which is still under discussion.
 
