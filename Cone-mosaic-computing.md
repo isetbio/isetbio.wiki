@@ -46,6 +46,8 @@ We are debating whether to refer to absorptions and isomerizations separately.  
 
 The conversion from absorptions to photocurrent is managed by two types of calculations described here. 
 
+#### Controlling photocurent noise
+
 ### Biophysical Model (@osBioPhys)
 
 The core calculation converting absorptions to current is based on  [a biophysical model](Absorptions to current) developed in the Rieke lab. That model predicts the dynamics of the photocurrent response to light and documents the light adaptation present at the level of the photoreceptors.  The general model was fit to achromatic natural scene data with simulated eye movements.
@@ -58,4 +60,3 @@ The linear model is a local simulation derived from the osBioPhys model.  Given 
 
 The impulse response functions are stored in osLinear.lmsConeFilter.
 
-#### Controlling photocurent noise
