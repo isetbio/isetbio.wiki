@@ -1,4 +1,4 @@
-The outerSegment includes methods to convert the cone absorptions into cone photocurrent.  The methods implemented in the  osBioPhys subclass of outerSegment are based on a model developed by the Rieke Lab (http://isetbio.org/cones/adaptation%20model%20-%20rieke.pdf) for primate cones.
+The outerSegment includes methods to convert the cone absorptions into cone photocurrent.  The methods implemented in the  osBioPhys subclass of outerSegment are based on [a model developed by the Rieke Lab](http://isetbio.org/cones/adaptation%20model%20-%20rieke.pdf) for primate cones.
 
 ## Model Architecture
 The model is defined by a set of differential equations that capture different stages in the photoreceptor signal cascade.
