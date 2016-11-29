@@ -35,11 +35,11 @@ A second method relies on simulating a time varying stimulus representation thro
 
 The cone absorptions transform the retinal irradiance, as represented by the optical image methods.  These are computed in a single function coneMosaic.compute(oi).  The computation is straightforward and matches the values obtained from several other methods, including ISET and the PsychToolbox (see v_Colorimetry, v_XXX).
 
-### Controlling absorption noise
+#### Controlling absorption noise
 
 Describe coneMosaic.noiseFlag .... which is still under discussion.
 
-### Minor aside
+#### Minor aside
 We are debating whether to refer to absorptions and isomerizations separately.  Absorptions mean a photon that has been absorbed by a photopigment molecule.  An isomerization means that the absorption further led to the photochemical cascade that produces photocurrent. For now, we use only the word absorption, and we treat the failures to initiate the cascade as a scale parameter that should be part of the photogpiment quantum efficiency.  If this is a big deal to you, please consider the priorities in your life more closely.
 
 ## Computing photocurrent
@@ -58,4 +58,4 @@ The linear model is a local simulation derived from the osBioPhys model.  Given 
 
 The impulse response functions are stored in osLinear.lmsConeFilter.
 
-### Controlling photocurent noise
+#### Controlling photocurent noise
