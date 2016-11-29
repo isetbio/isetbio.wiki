@@ -16,7 +16,9 @@ The implementation uses three main functions
 
 These functions are implemented as part of the @osBioPhys subclass of the outerSegment class.
 
-The osAdaptSteadyState function computes response for a steady inputs stimulus. This function returns all intermediate state (PDE, cGMP, etc.) together with the adapted outer segment membrane currents. The osAdaptTemporal function computes the temporal response for a time varying absorption rate by iteratively updates the discretized differential equations (numerical solution).  osAddNoise does what its name suggests.
+The osAdaptSteadyState function computes response for a steady inputs stimulus. This function returns all intermediate state (PDE, cGMP, etc.) together with the adapted outer segment membrane currents. 
+The osAdaptTemporal function computes the temporal response for a time varying absorption rate by iteratively updates the discretized differential equations (numerical solution).  
+osAddNoise does what its name suggests.
 
 ### Properties
 
