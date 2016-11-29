@@ -1,11 +1,10 @@
-## Cone Adaptation
-This document describe current model for the outer segment membrane currents of primate cones.
+The outerSegment includes methods to convert the cone absorptions into cone photocurrent.  The methods implemented in the  osBioPhys subclass of outerSegment are based on a model developed by the Rieke Lab (http://isetbio.org/cones/adaptation%20model%20-%20rieke.pdf) for primate cones.
 
-### Model Architecture
-The model can be mathematically characterized by a set of differential equations.
+## Model Architecture
+The model is defined by a set of differential equations that capture different stages in the photoreceptor signal cascade.
 <p align="center"><img src="http://isetbio.github.io/isetbio/cones/differential%20equations.png"> </p>
 
-The detailed explanation for each equation and the default values for the parameters can be found [here](http://isetbio.github.io/isetbio/cones/adaptation%20model%20-%20rieke.pdf).
+The detailed explanation for each equation and the default values for the parameters can be found [in the main citation](http://isetbio.github.io/isetbio/cones/adaptation%20model%20-%20rieke.pdf).
 
 ### ISETBIO Implementation
 In ISETBIO, the main entry for this physiological differential equation based cone adaptation model is [riekeAdapt](https://github.com/isetbio/isetbio/blob/rieke/cones/riekeAdapt.m). It depends on three important functions: 
