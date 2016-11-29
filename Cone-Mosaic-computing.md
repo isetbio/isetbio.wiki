@@ -41,7 +41,7 @@ We are debating whether to refer to absorptions and isomerizations separately.  
 
 ## Computing photocurrent
 
-The conversion from absorptions to photocurrent is managed by two types of calculations; both of these calculations rest on the properties of [a biophysical model of this process](Cone-Adaptation) developed in the Rieke lab.  
+The conversion from absorptions to photocurrent is managed by two types of calculations; both of these calculations rest on the properties of [a biophysical model of this process](Absorptions to current) developed in the Rieke lab. That model incorporates the dynamics of the photocurrent response to light and documents the light adaptation present at the level of the photoreceptors.
 
 ### Biophysical Model
 
