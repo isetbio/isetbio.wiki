@@ -51,4 +51,7 @@ The model parameters differ depending on eccentricity.
 
 ### Linear Model (@osLinear)
 
-The linear model is a local simulation derived from the osBioPhys model.  Given a steady background level, we calculate the impulse response to a small perturbation of the photon rate.  This defines the temporal impulse response function of the linear model.  Three impulse response functions are defined for the different cone classes because each is experiencing its own background rate.
+The linear model is a local simulation derived from the osBioPhys model.  Given a steady background level, we calculate the impulse response to a small perturbation of the photon rate.  This defines the temporal impulse response function of the linear model.  Three impulse response functions are defined for the different cone classes because each is experiencing its own background rate.  The photocurrent during an experiment is then calculated by the cone-by-cone convolution of the absorption rate with this impulse response function.
+
+The impulse response functions are stored in osLinear.lmsConeFilter.
+
