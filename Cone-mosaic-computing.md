@@ -58,3 +58,4 @@ The linear model is a local simulation derived from the osBioPhys model.  Given 
 
 The impulse response functions are stored in osLinear.lmsConeFilter.
 
+### Controlling photocurent noise
