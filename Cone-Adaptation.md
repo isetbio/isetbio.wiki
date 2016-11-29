@@ -10,7 +10,7 @@ The detailed explanation for each equation and the default values for the parame
 
 The implementation uses three main functions
 
-    osAdaptSteadyState - Estimates the steady-state current level from background absorption rate
+    osAdaptSteadyState - Estimate steady-state current from background absorption rate
     osAdaptTemporal    - Calculate time varying current response from photon rate 
     osAddNoise         - Add noise to the current
 
