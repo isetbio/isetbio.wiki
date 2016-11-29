@@ -11,7 +11,7 @@ The detailed explanation for each equation and the default values for the parame
 The implementation uses three main functions
 
     osAdaptSteadyState - Estimate steady-state current from background absorption rate
-    osAdaptTemporal    - Calculate time varying current response from photon rate 
+    osAdaptTemporal    - Calculate time varying current from time varying absorption
     osAddNoise         - Add noise to the current
 
 These functions are implemented as part of the @osBioPhys subclass of the outerSegment class.
