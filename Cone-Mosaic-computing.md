@@ -41,10 +41,14 @@ We are debating whether to refer to absorptions and isomerizations separately.  
 
 ## Computing photocurrent
 
-The conversion from absorptions to photocurrent is managed by two types of calculations; both of these calculations rest on the properties of [a biophysical model of this process](Absorptions to current) developed in the Rieke lab. That model incorporates the dynamics of the photocurrent response to light and documents the light adaptation present at the level of the photoreceptors.
+The conversion from absorptions to photocurrent is managed by two types of calculations described here. 
 
-### Biophysical Model
+### Biophysical Model (@osBioPhys)
 
-### Linear Model
+The core calculation converting absorptions to current is based on  [a biophysical model](Absorptions to current) developed in the Rieke lab. That model predicts the dynamics of the photocurrent response to light and documents the light adaptation present at the level of the photoreceptors.  The general model was fit to achromatic natural scene data with simulated eye movements.
 
+The model parameters differ depending on eccentricity.
 
+### Linear Model (@osLinear)
+
+The linear model is a local simulation derived from the osBioPhys model.  Given a steady background level, we calculate the impulse response to a small perturbation of the photon rate.  This defines the temporal impulse response function of the linear model.  Three impulse response functions are defined for the different cone classes because each is experiencing its own background rate.
