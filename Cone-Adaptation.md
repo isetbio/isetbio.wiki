@@ -15,10 +15,10 @@ The implementation uses three main functions
     osAddNoise         - Add noise to the current
 
 These functions are implemented as part of the @osBioPhys subclass of the outerSegment class.
-* [osAdaptSteadyState](osAdaptSteadyState.m) computes response for a steady inputs stimulus. This function returns all intermediate state (PDE, cGMP, etc.) values together with the adapted outer segment membrane currents.
-
-The osAdaptTemporal function computes the temporal response for a time varying absorption rate by iteratively updates the discretized differential equations (numerical solution).  
-osAddNoise does what its name suggests.
+* [osAdaptSteadyState](https://github.com/isetbio/isetbio/blob/af50f8b79dc856a39314d3d8f48cec795fb22804/isettools/outersegment/%40osBioPhys/osAdaptSteadyState.m) computes response for a steady inputs stimulus. This function returns all intermediate state (PDE, cGMP, etc.) values together with the adapted outer segment membrane currents.
+* [osAdaptTemporal](https://github.com/isetbio/isetbio/blob/9d4f9ce53857fff07d00fca94c0278fb5b6b6457/isettools/outersegment/%40osBioPhys/osAdaptTemporal.m) computes the temporal response for a time varying absorption rate by iteratively updates the discretized differential equations (numerical solution).  
+* [osAddNoise](https://isetbio/isettools/outersegment/util/osAddNoise.m)
+(https://github.com/isetbio/isetbio/blob/af50f8b79dc856a39314d3d8f48cec795fb22804/isettools/outersegment/util/osAddNoise.m) does what its name suggests.
 
 ### Properties
 
