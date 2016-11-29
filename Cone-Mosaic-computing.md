@@ -1,6 +1,6 @@
 The cone mosaic class incorporates the parameters and methods for transforming the optical image (retinal irradiance) into cone absorptions and cone photocurrent.  A simple example of computing a snapshot is this:
 
-    % Snapshot at a 50 ms integration time, no eye movements
+    % Snapshot with a 50 ms integration time, no eye movements
     scene = sceneCreate('radial lines');
     fov = 0.5; scene = sceneSet(scene,'fov',fov);
     oi = oiCreate('human');  oi = oiCompute(oi,scene);
