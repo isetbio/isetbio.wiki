@@ -1,7 +1,11 @@
-The outerSegment includes methods to convert the cone absorptions into cone photocurrent.  The methods implemented in the  osBioPhys subclass of outerSegment are based on [a model developed by the Rieke Lab](http://isetbio.org/cones/adaptation%20model%20-%20rieke.pdf) for primate cones.
+The @outerSegment class includes methods that convert cone absorptions (R*) to photocurrent (pA).  The method main method is implemented in the  @osBioPhys subclass of @outerSegment, and it is [a model developed by the Rieke Lab](http://isetbio.org/cones/adaptation%20model%20-%20rieke.pdf) for primate cones.
+
+In addition to characterizing the dynamics of the response, the method models light adaptation present at the level of the photoreceptors. Hence, some references to this model in our documents also refer to it as a 'Cone adaptation' model.
+
+Finally, this model is used by the @osLinear class, as well.  That class is implemented for conditions in which the background is relatively steady and stimuli are modest perturbations around the background (many psychophysical and physiological experiments have this character).  We derive the linear impulse response functions that convert absorptions to photocurrent on the steady background by a quick computation using this model.  That is why the @osLinear model varies with the background level.
 
 ## Model Architecture
-The model is defined by a set of differential equations that capture different stages in the photoreceptor signal cascade.
+The Rieke lab model is defined by a set of differential equations that capture different stages in the photoreceptor signal cascade.
 <p align="center"><img src="http://isetbio.github.io/isetbio/cones/differential%20equations.png"> </p>
 
 The detailed explanation for each equation and the default values for the parameters can be found [in the main citation](http://isetbio.github.io/isetbio/cones/adaptation%20model%20-%20rieke.pdf).
