@@ -16,9 +16,13 @@ The yellowish appearance of the retinal irradiance image arises because the of t
 
 ## Optical image (retinal irradiance) parameters
 
-Overview of optics model here.
+Overview of optics models here.  Parameters page link.
 
 Two basic cases of shift-invariant optics are easy to specify.  Many modifications can be specified by fully specifying the wavelength-dependent Zernike polynomials of the optics wavefront function.
+
+## Optical image computing
+
+Description of oiCompute and link to compute page.
 
 ### Diffraction
 
