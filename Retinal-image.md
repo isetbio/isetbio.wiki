@@ -14,7 +14,7 @@ To create a standard version of the human optics, compute the retinal irradiance
 
 The yellowish appearance of the retinal irradiance image arises because the of the standard human lens wavelength transmission function.  The lens density parameter can be set; the image shown here is the standard caucasian, non-smoker's lens transmission function.
 
-## Optical image (retinal irradiance) parameters
+## Optical image parameters
 
 Overview of optics models here.  Parameters page link.
 
@@ -37,3 +37,8 @@ Additional pages here for Zernike polynomial Wavefront parameterization of shift
 ### Optical Image Sequences (@oiSequence)
 
 [Retinal image sequences](OI Sequences)
+
+
+#### Minor notes
+
+A.  Maybe we should relabel all this retinal image.  It is only optical image because of ISET.
