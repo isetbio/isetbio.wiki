@@ -4,10 +4,8 @@ Scripts that illustrate how to create and manipulate the [optical image and opti
 
 To create a standard version of the human optics, compute the retinal irradiance and visualize the result, you can do this:
 
-    scene = sceneCreate('rings rays'); 
-    scene = sceneSet(scene,'fov',1);
-    oi = oiCreate('human');
-    oi = oiCompute(oi,scene);
+    scene = sceneCreate('rings rays'); scene = sceneSet(scene,'fov',1);
+    oi = oiCreate('human'); oi = oiCompute(oi,scene);
     ieAddObject(oi); oiWindow;
 
 ![oi window](https://github.com/isetbio/isetbio/wiki/images/oiWindow1.png)
