@@ -1,7 +1,7 @@
 
 The Image System Engineering Toolbox for Biology (ISETBIO) is a Matlab toolbox designed to faciliate, integrate and document vision science calculations. The tools enable you to compute from the scene radiance, through the optics, and into the front end (retina, and ultimately beyond) of biological visual systems. 
 
-## Goals
+### Goals
 
 Vision scientists have established many precise computations and facts that characterize critical steps in vision. Implementing these computations can be complex.  ISETBIO is an open-source implementation the includes many of these computations.  We aim to provide them in a convenient and extensible format, and we hope ISETBIO enables investigators to build upon the vision science knowledge captured in this code to develop new biological insights and theoretical ideas.
 
@@ -10,7 +10,9 @@ We further hope that ISETBIO will help specialists in different subfields use th
 ### Status
 The ISETBIO code base is evolving and being checked by different individuals. We do our best to write validation tests for all of the components. We have confidence in many of the critical routines, which have been independently implemented and produce the same results. Other routines are still being tested.  We have tried to make the differences clear by comments, and we invite you to perform your own tests and to share the results with us.
 
-The current scope of the project begins with specifications of the scene, optics, cone mosaic, retinal encoding, eye movements, and computational classifiers.  Our ambitions go beyond this.  After we get some experience with the current scope, we will decide how much further we can advance the ideas and implementations. 
+We find that not everyone is comfortable with the idea that a calculation that implements our best current understanding can be useful, even if the calculation only applies over a limited stimulus domain and has known imperfections. This project is based on the idea that computational models that are approximately right and exist are preferable to models that are perfect and do not exist. To acknowledge these limitations, we try to specify the domain over which we think the calculations apply and to give some sense of the accuracy of the model over that domain.
+
+The current scope of the project begins with specifications of the scene radiance, optics and retinal irradiance, cone mosaic absorptions and photocurrernt, retinal encoding, eye movements, and computational classifiers.  Our ambitions go beyond this.  After we get some experience with the current scope, we will decide how much further we can advance the ideas and implementations. 
 
 For more information, see [Tutorials](ISETBIO Tutorials) and [Architecture](ISETBIO Architecture)
 
