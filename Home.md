@@ -7,6 +7,7 @@ Vision scientists have established many precise computations and facts that char
 
 We further hope that ISETBIO will help specialists in different subfields use the knowledge developed by other vision science. Specialists working on one part of the system - say optics - can contribute code that can be used by people who are expert in a different part of the system - say the retina.  By placing the knowledge of the vision science fields in a unified computational framework, we believe that all vision scientists will be able to better see The Big Picture. 
 
+### Status
 The ISETBIO code base is evolving and being checked by different individuals. We do our best to write validation tests for all of the components. We have confidence in many of the critical routines, which have been independently implemented and produce the same results. Other routines are still being tested.  We have tried to make the differences clear by comments, and we invite you to perform your own tests and to share the results with us.
 
 The current scope of the project begins with specifications of the scene, optics, cone mosaic, retinal encoding, eye movements, and computational classifiers.  Our ambitions go beyond this.  After we get some experience with the current scope, we will decide how much further we can advance the ideas and implementations. 
