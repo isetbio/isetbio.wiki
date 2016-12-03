@@ -9,13 +9,13 @@ We further hope that ISETBIO will help specialists in different subfields use th
 
 ### Limitations
 
-This project is based on the idea that computational models that are approximately right and exist are preferable to models that are perfect and do not exist. We hope that our colleagues and students become comfortable with the idea that a specific computation that implements our best current understanding is better than no computation. Along with this idea, we is important to specify the domain over which we think the calculations apply and to give some sense of the accuracy of the model over that domain. We try to indicate the stimulus compliance range and precision of computations, as best we can.  
+This project is based on the idea that computational models that are approximately right and exist are preferable to models that are perfect and do not exist. We hope that our colleagues and students become comfortable with the idea that a specific computation that implements our best current understanding is better than no computation. To support this approach, it is important to specify the domain over which the calculations have been checked and to give some sense of the accuracy of the model over that domain. We try to indicate the stimulus compliance range and precision of computations, as best we can, throughout the code and in the documentation.
 
 The ISETBIO code base is evolving and being checked by different individuals. We do our best to write validation tests for all of the components as well as system tests and regression tests. We have confidence in many of the critical routines, which have been independently implemented and produce the same results. Other routines are still being tested.  We have tried to make the differences clear by comments in the code and on this wiki page. We invite you to perform your own tests and to share the results with us.
 
 ### Status
 
-The current scope of the project includes specifications of the scene radiance, optics and retinal irradiance, cone mosaic absorptions and photocurrent, retinal encoding, eye movements, and computational classifiers.  The compliance range and precision of the scene and optics and absorptions are most advanced, and our confidence trails off as we dive into the nervous system. This wiki and the code include efforts to be more precise about this. 
+The current project includes specifications of the scene radiance, optics and retinal irradiance, cone mosaic absorptions and photocurrent, retinal encoding, eye movements, and computational classifiers.  The compliance range and precision of the scene and optics and absorptions are most advanced, and our confidence trails off as we dive into the nervous system. This wiki and the code include efforts to be more precise about this. 
 
 Our ambitions go beyond the current implementation.  After we get some experience with the current scope, we will decide how much further we can advance the ideas. 
 
