@@ -37,16 +37,18 @@ The cone absorptions transform the retinal irradiance (optical image) into absor
 
 #### Controlling absorption noise
 
-The photon noise can be controlled by setting the coneMosaic.noiseFlag = {'random','frozen','none'}.  If you choose frozen, then the noise seed will be '1' by default.  If you want to set 
+The photon noise can be controlled by setting the coneMosaic.noiseFlag = {'random','frozen','none'}.  If you choose frozen, then the noise seed will be '1' by default.  See the script t_coneMosaicAbsorptionNoise.m for examples.
 
-#### Minor aside
+#### Aside
 We are debating whether to refer to absorptions and isomerizations separately.  Absorptions mean a photon that has been absorbed by a photopigment molecule.  An isomerization means that the absorption further led to the photochemical cascade that produces photocurrent. For now, we use only the word absorption, and we treat the failures to initiate the cascade as a scale parameter that should be part of the photogpiment quantum efficiency.  If this is a big deal to you, please consider the priorities in your life more closely.
 
 ## Computing photocurrent
 
 The conversion from absorptions to photocurrent is managed by two types of calculations described here. 
 
-#### Controlling photocurent noise
+#### Controlling photocurrent noise
+
+We control the photocurrent noise model in coneMosaic.os.noiseFlag, which can be {'random','frozen','none'}.
 
 ### Biophysical Model (@osBioPhys)
 
