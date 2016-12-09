@@ -6,3 +6,8 @@ In order to achieve this, the bipolar temporal impulse response (IR) is the resu
 The bipolar object also allows for the simulation of nonlinear subunits within retinal ganglion cell spatial receptive fields.
 
 ![](images/cascade_model.png)
+
+
+Parameter decisions
+
+This page goes into the details of how we chose to implement the default parameters of the bipolar model.  These parameters can be adjusted by the user as thinking evolves.  Our defaults are based on the papers described in the [bipolar reference page](bipolar reference).
