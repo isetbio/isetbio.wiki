@@ -10,6 +10,7 @@
 * [Compute overview](Compute overview)
    * [Retina model comparisons](Retinal-model-comparison)
 * [Tutorial scripts](Tutorials)
+* [Numerical utility functions](Numerical utilities)
 * [ISETBIO Data](ISETBIO Data) 
 * [ISETBIO Videos](Videos)
 * [Validation](ISETBIO Validation) 
