@@ -85,3 +85,4 @@ _This section contains tutorial scripts related to wavefront optics._
 * [ t_wvfZernike ](http://isetbio.github.io/isetbio/tutorialdocs/wavefront/t_wvfZernike/t_wvfZernike.html) -  Representing wavefront aberrations using Zernike polynomials.
 * [ t_displayCreation ](http://isetbio.github.io/isetbio/tutorialdocs/display/t_displayCreation/t_displayCreation.html) -   This tutorial explains how to create an ISET display structure using 
 * [ t_linearFilters ](http://isetbio.github.io/isetbio/tutorialdocs/outersegment/t_linearFilters/t_linearFilters.html) -      Define the time axis for the simulation 
+* [ t_coneMosaicDemosaicResponses ](http://isetbio.github.io/isetbio/tutorialdocs/cones/t_coneMosaicDemosaicResponses/t_coneMosaicDemosaicResponses.html) -  
