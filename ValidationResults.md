@@ -48,6 +48,8 @@ _This section contains validation scripts related to scene generation._
 * [ v_sceneFromRGB ]( http://isetbio.github.io/isetbio/validationdocs/scene/v_sceneFromRGB/v_sceneFromRGB.html) -  function 
 * [ v_sceneHCCompress ]( http://isetbio.github.io/isetbio/validationdocs/scene/v_sceneHCCompress/v_sceneHCCompress.html) -  Validate hyperspectral scene data and compression 
 * [ v_sceneReIllumination ]( http://isetbio.github.io/isetbio/validationdocs/scene/v_sceneReIllumination/v_sceneReIllumination.html) -  Validate changes in scene illuminant.  
+
+***Note: Script 'v_sceneoiSpatialResample' was updated separately on 18-Dec-2016 10:25:47 by dhb (host name: eagleray.psych.upenn.edu).***
 * [ v_sceneoiSpatialResample ]( http://isetbio.github.io/isetbio/validationdocs/scene/v_sceneoiSpatialResample/v_sceneoiSpatialResample.html) -  Check spatial resample of a scene and an oi 
 
 ####  wavefront 
