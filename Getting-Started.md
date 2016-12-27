@@ -3,9 +3,9 @@ A good way to learn about ISETBIO is to work through the Introduction scripts in
 * t_sceneIntroduction -- intro to ISETBIO scenes 
 * t_oiIntroduction -- intro to ISETBIO optical images
 
-The following tutorial is a good starting point to learn about sensors
+The following tutorial is a good starting point to learn about our implementation of photon capture by the cone mosaic.
 
-* t_sensorExposureValue -- a little about ISETBIO sensors
+* t_coneMosaic -- a little about the coneMosaic object
 
 There are many more tutorial scripts in the isetbio/isettools/tutorials directory.  The full list of scripts can be found from the Matlab prompt by typing t_<TAB>.
 
