@@ -3,9 +3,9 @@ The Image System Engineering Toolbox for Biology (ISETBIO) is a Matlab toolbox d
 
 ### Goals
 
-Vision scientists have established many precise computations and facts that characterize critical steps in vision. Implementing these computations can be complex.  ISETBIO is an open-source implementation the includes many of these computations.  We aim to provide them in a convenient and extensible format, and we hope ISETBIO enables investigators to build upon the vision science knowledge captured in this code to develop new biological insights and theoretical ideas.
+Vision scientists have established many precise computations and facts that characterize critical steps in vision. Implementing these computations can be complex.  ISETBIO is an open-source implementation the includes many such computations.  We aim to provide them in a convenient and extensible format, and we hope ISETBIO enables investigators to build upon the vision science knowledge captured in this code to develop new biological insights and theoretical ideas.
 
-We further hope that ISETBIO will help specialists in different subfields use the knowledge developed by other vision science. Specialists working on one part of the system - say optics - can contribute code that can be used by people who are expert in a different part of the system - say the retina.  By placing the knowledge of the vision science fields in a unified computational framework, we believe that all vision scientists will be able to better see The Big Picture. 
+We further hope that ISETBIO will help specialists in different subfields use the knowledge developed by other vision scientists. Specialists working on one part of the system - say optics - can contribute code that can be used by people who are expert in a different part of the system - say the retina.  By placing the knowledge of the vision science fields in a unified computational framework, we believe that all vision scientists will be able to better see The Big Picture. 
 
 ### Limitations
 
@@ -28,12 +28,14 @@ For more information, see [Tutorials](ISETBIO Tutorials) and [Architecture](ISET
 * [Brainard Figure Code](https://github.com/DavidBrainard/BrainardFigListings/)
 * [Brainard/Stockman Book Figure Code](https://github.com/DavidBrainard/ColorBookListings/)
 * [Chichilnisky RGC Experiments](https://github.com/isetbio/EJLExperimentalRGC)
+* [Predictions of Color Thresholds](https://github.com/isetbio/IBIOColorDetect)
 * [Wandell Lab Letter Classification](https://github.com/isetbio/WLletterClass)
 * [Wandell Lab Vernier Acuity](https://github.com/isetbio/WLVernierAcuity)
 * [Winawer Lab Gabor Analyses](https://github.com/isetbio/JWLOrientedGabor)
 
 ## Utility repositories
 
+* [Toolbox Toolbox](https://github.com/toolboxHub/ToolboxToolbox)
 * [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox)
 * [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox)
 * [Jupyter Notebooks](https://github.com/isetbio/jupyter-hub-oauth-isetbio)
@@ -42,6 +44,6 @@ For more information, see [Tutorials](ISETBIO Tutorials) and [Architecture](ISET
 
 * [Wandell's Foundations of Vision](http://foundationsofvision.stanford.edu/)
 * [Psychophysics Toolbox](http://psychtoolbox.org)
-* [RenderToolbox3](http://rendertoolbox.org)
+* [RenderToolbox4](http://rendertoolbox.org)
 * [Silent Substitution Toolbox](http://silentsubstitutiontoolbox.org)
 * [Brainard Lab Toolbox](https://github.com/DavidBrainard/BrainardLabToolbox)
