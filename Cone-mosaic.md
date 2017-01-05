@@ -1,5 +1,7 @@
 
-The cone mosaic object converts the optical image irradiance into the cone absorptions and photocurrent.  First, we introduce the critical functions and then we provide more detail below and in links.
+The cone mosaic object converts the optical image irradiance into the cone absorptions and photocurrent.  For details, please refer to
+
+    doc coneMosaic
 
 The main top-level coneMosaic object commands are
 
@@ -37,8 +39,6 @@ Cone mosaic properties include three different objects that are necessary for co
     cmosaic.pigment  - Properties of the pigment absorptions
     cmosaic.macular  - Macular pigment properties
     cmosaic.os       - Holds the outer segment model parameters
-
-We discuss these objects and the [Cone mosaic parameters in a separate page](Cone Mosaic parameters) .
 
 ## Plotting
 
