@@ -42,5 +42,8 @@ We discuss these objects and the [Cone mosaic parameters in a separate page](Con
 
 ## Plotting
 
-There is a growing list of plotting functions.  Type 'doc coneMosaic.plot'
+There is a growing list of plotting functions.
+
+    doc coneMosaic.plot
+
 
