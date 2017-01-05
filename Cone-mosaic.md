@@ -28,12 +28,6 @@ The [Cone mosaic parameters](Cone Mosaic parameters) include three different obj
 
 We discuss these objects and the [Cone mosaic parameters in a separate page](Cone Mosaic parameters) .
 
-## Plotting
-
-[Cone mosaic plotting](Cone Mosaic plotting)
-
-There is a growing list of plotting functions.  Type 'doc coneMosaic.plot'
-
 ## Computing
 
 There is a page that is a summary of [cone mosaic computing methods](Cone Mosaic Computing).  Of course, nearly every ISETBIO project will describe a different way to compute and analyze absorptions and photocurrents. 
@@ -46,4 +40,9 @@ Perhaps most importantly - and it is hard for us to choose here - there are many
 
 The specialized computational scripts are mainly in distinct repositories that use the ISETBIO code.  These scripts illustrate how to perform various types of dimensionality reduction prior to computing with the SVM based on absorption and current signals. The [cone mosaic computing methods page](Cone Mosaic Computing) contains some introductory examples and links to other pages.
 
+## Plotting
+
+[Cone mosaic plotting](Cone Mosaic plotting)
+
+There is a growing list of plotting functions.  Type 'doc coneMosaic.plot'
 
