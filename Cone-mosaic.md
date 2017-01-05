@@ -18,16 +18,6 @@ The coneMosaic class has an interactive window. This window differs from sceneWi
 
 A subclass that produces a hexagonal grid, rather than the default rectangular grid. The hexagonal representation is described on the [Cone Mosaic Hex](Cone Mosaic Hex) page.  The hex mosaic is a subclass of the coneMosaic, so the methods described here also apply to the hex mosaic.
 
-## Key properties
-
-The [Cone mosaic parameters](Cone Mosaic parameters) include three different objects that are necessary for computing from the optical image to the pattern of cone absorptions and photocurrent.
-
-    cmosaic.pigment  - Properties of the pigment absorptions
-    cmosaic.macular  - Macular pigment properties
-    cmosaic.os       - Holds the outer segment model parameters
-
-We discuss these objects and the [Cone mosaic parameters in a separate page](Cone Mosaic parameters) .
-
 ## Computing
 
 There is a page that is a summary of [cone mosaic computing methods](Cone Mosaic Computing).  Of course, nearly every ISETBIO project will describe a different way to compute and analyze absorptions and photocurrents. 
@@ -40,9 +30,17 @@ Perhaps most importantly - and it is hard for us to choose here - there are many
 
 The specialized computational scripts are mainly in distinct repositories that use the ISETBIO code.  These scripts illustrate how to perform various types of dimensionality reduction prior to computing with the SVM based on absorption and current signals. The [cone mosaic computing methods page](Cone Mosaic Computing) contains some introductory examples and links to other pages.
 
-## Plotting
+## Key properties
 
-[Cone mosaic plotting](Cone Mosaic plotting)
+Cone mosaic properties include three different objects that are necessary for computing from the optical image to the pattern of cone absorptions and photocurrent.
+
+    cmosaic.pigment  - Properties of the pigment absorptions
+    cmosaic.macular  - Macular pigment properties
+    cmosaic.os       - Holds the outer segment model parameters
+
+We discuss these objects and the [Cone mosaic parameters in a separate page](Cone Mosaic parameters) .
+
+## Plotting
 
 There is a growing list of plotting functions.  Type 'doc coneMosaic.plot'
 
