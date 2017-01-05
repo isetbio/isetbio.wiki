@@ -18,7 +18,7 @@ The coneMosaic class has an interactive window. This window differs from sceneWi
 
 A subclass that produces a hexagonal grid, rather than the default rectangular grid. The hexagonal representation is described on the [Cone Mosaic Hex](Cone Mosaic Hex) page.  The hex mosaic is a subclass of the coneMosaic, so the methods described here also apply to the hex mosaic.
 
-## Cone mosaic objects and parameters
+## Key properties
 
 The [Cone mosaic parameters](Cone Mosaic parameters) include three different objects that are necessary for computing from the optical image to the pattern of cone absorptions and photocurrent.
 
@@ -28,13 +28,13 @@ The [Cone mosaic parameters](Cone Mosaic parameters) include three different obj
 
 We discuss these objects and the [Cone mosaic parameters in a separate page](Cone Mosaic parameters) .
 
-## Cone mosaic plotting
+## Plotting
 
 [Cone mosaic plotting](Cone Mosaic plotting)
 
 There is a growing list of plotting functions.  Type 'doc coneMosaic.plot'
 
-## Cone mosaic computing
+## Computing
 
 There is a page that is a summary of [cone mosaic computing methods](Cone Mosaic Computing).  Of course, nearly every ISETBIO project will describe a different way to compute and analyze absorptions and photocurrents. 
 
