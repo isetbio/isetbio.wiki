@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Installation](ISETBIO Installation) 
-* [Getting Started] (Getting-Started)
+* [Getting Started](Getting-Started)
 * [Data types](ISETBIO Architecture)
    * [Scenes](Scenes)
    * [Retinal image](Retinal image)
