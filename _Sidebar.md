@@ -8,6 +8,7 @@
    * [Bipolar cells](bipolar)
    * [Retinal ganglion cells](Retinal-ganglion-cells)
 * [Compute overview](Compute-overview)
+   * [Retinal overview](Retinal-overview)
    * [Retina model comparisons](Retinal-model-comparison)
 * [Tutorial scripts](Tutorials)
 * [Numerical utility functions](Numerical-utilities)
