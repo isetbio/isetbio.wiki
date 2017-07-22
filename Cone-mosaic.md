@@ -27,8 +27,8 @@ There is a page that is a summary of [cone mosaic computing methods](Cone Mosaic
 Perhaps most importantly - and it is hard for us to choose here - there are many methods for setting up the eye movements, pigment properties, cone apertures and spacing, controlling the noise properties, and assessing the information contained in the absorption and current.  Some of the more salient parameters and functions are these.
 
     cmosaic.emGenSequence()
-    cmosaic.noiseFlag      - Control photon noise
-    cmosaic.os.noiseFlag   - Control photocurrent noise
+    cmosaic.noiseFlag      % Control photon noise
+    cmosaic.os.noiseFlag   % Control photocurrent noise
 
 The specialized computational scripts are mainly in distinct repositories that use the ISETBIO code.  These scripts illustrate how to perform various types of dimensionality reduction prior to computing with the SVM based on absorption and current signals. The [cone mosaic computing methods page](Cone Mosaic Computing) contains some introductory examples and links to other pages.
 
@@ -36,9 +36,9 @@ The specialized computational scripts are mainly in distinct repositories that u
 
 Cone mosaic properties include three different objects that are necessary for computing from the optical image to the pattern of cone absorptions and photocurrent.
 
-    cmosaic.pigment  - Properties of the pigment absorptions
-    cmosaic.macular  - Macular pigment properties
-    cmosaic.os       - Holds the outer segment model parameters
+    cmosaic.pigment  % Properties of the pigment absorptions
+    cmosaic.macular  % Macular pigment properties
+    cmosaic.os       % Holds the outer segment model parameters
 
 ## Plotting
 
