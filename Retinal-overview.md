@@ -42,3 +42,11 @@ and the creation process is
 
 ## Example scripts
 
+Two brief scripts illustrate a simple form of the computational pipeline.
+
+### Ganglion cell script
+
+The scripts [s_rgcGrid](https://github.com/isetbio/isetbio/blob/master/isettools/rgc/tests/s_rgcGrid.m) and builds a simple scene comprising a grid pattern.  This is passed through the optics and imaged with some eye movements on the retinal mosaic.  The cone photocurrent is calculated and then bipolar and ganglion cell responses are calculated.
+
+
+
