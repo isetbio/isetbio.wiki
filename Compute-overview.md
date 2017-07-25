@@ -6,6 +6,8 @@ A sequence of computational steps transforms from the scene to the
  * bipolars 
  * retinal ganglion cells
 
+Remember about s_rgcGridNtrials.m (in rgc/tests) where we explain how to run through for multiple trials.
+
 Links to the specific ones will be added.
 
 Details about each of those computations can be found in the links above.  An overview of the whole process and how we handle time course and try to manage the computational efficiency is shown here.
