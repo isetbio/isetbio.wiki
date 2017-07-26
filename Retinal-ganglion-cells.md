@@ -1,4 +1,4 @@
-##Retinal Ganglion cells
+## Retinal Ganglion cells
 Retinal ganglion cells are represented using the ir (inner retina) and rgcMosaic classes. The ir object stores general properties of the retinal patch, while the rgcMosaic object represents a mosaic of RGCs of a specific cell type. The ir object stores rgcMosaic objects in its mosaic property field.
 
 The rgcMosaic object takes a bipolar object as input, and constructs a mosaic of the appropriate diameter, with individual spatial receptive fields sized appropriately according to the eccentricity of the bipolar mosaic. 

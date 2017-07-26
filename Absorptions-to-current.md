@@ -1,4 +1,4 @@
-The @outerSegment class includes methods that convert cone absorptions (R*) to photocurrent (pA).  The method main method is implemented in the  @osBioPhys subclass of @outerSegment, and it is [a model developed by the Rieke Lab](http://isetbio.org/cones/adaptation%20model%20-%20rieke.pdf) for primate cones.
+The [@outerSegment class](Outer segment) includes methods that convert cone absorptions (R*) to photocurrent (pA).  The method main method is implemented in the  @osBioPhys subclass of @outerSegment, and it is [a model developed by the Rieke Lab](http://isetbio.org/cones/adaptation%20model%20-%20rieke.pdf) for primate cones.
 
 In addition to characterizing the dynamics of the response, the method models light adaptation present at the level of the photoreceptors. Hence, some references to this model in our documents also refer to it as a 'Cone adaptation' model.
 

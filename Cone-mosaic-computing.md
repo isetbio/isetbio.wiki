@@ -44,11 +44,11 @@ We are debating whether to refer to absorptions and isomerizations separately.  
 
 ## Computing photocurrent
 
-The conversion from absorptions to photocurrent is managed by two types of calculations described here. 
+The [outersegment object](Outer Segment) is a slot in the cone mosaic object (coneMosaic.os).  The outer segment object manages the conversion of isomerizations (R*) to photocurrent (pA).  
 
-#### Controlling photocurrent noise
+There are two (related) models that can be selected to compute photocurrent.  The core model is the Biophysical model developed by the Rieke lab.  This is a nonlinear calculation that is managed by the @osBioPhys class. When the stimulus under test is mostly a constant illumination level with moderate contrast, then we speed up the calculation using the @osLinear class.
 
-We control the photocurrent noise model in coneMosaic.os.noiseFlag, which can be {'random','frozen','none'}.
+In both cases, we control the photocurrent noise model in coneMosaic.os.noiseFlag.  This can be one of three different options, {'random','frozen','none'}.
 
 ### Biophysical Model (@osBioPhys)
 
@@ -58,7 +58,13 @@ The model parameters differ depending on eccentricity.
 
 ### Linear Model (@osLinear)
 
-The linear model is a local simulation derived from the osBioPhys model.  Given a steady background level, we calculate the impulse response to a small perturbation of the photon rate.  This defines the temporal impulse response function of the linear model.  Three impulse response functions are defined for the different cone classes because each is experiencing its own background rate.  The photocurrent during an experiment is then calculated by the cone-by-cone convolution of the absorption rate with this impulse response function.
+See Issues:  Computation of Impulse Response (IR) in biophysics-based linearized os #195
 
-The impulse response functions are stored in osLinear.lmsConeFilter.
+The linear model is a local linear approximation of the @osBioPhys model.  
+
+For a known background background level, we calculate the impulse response to a small perturbation of the photon rate.  The photocurrent response to this small, brief, perturbation is the temporal impulse response function of the linear model. The @osLinear calculation calculates three impulse response functions, one for each of the three cone classes.  This is necessary because each cone type is experiencing its own background rate.  
+
+The calculation is relatively fast because the photocurrent can be calculated by the convolution of the isomerizations (R*) with the impulse response function.
+
+The impulse response functions are stored in osLinear.lmsConeFilter, and they can be computed directly using osLinear.linearFilter
 
