@@ -19,8 +19,6 @@ This project includes specifications of the scene radiance, optics and retinal i
 
 Our ambitions go beyond the current coverage. With more experience and feedback, we will decide how much further we can extend the scope of these computations. That's right LGN and V1, we're talking about you.
 
-For more information, see [Tutorials](ISETBIO Tutorials) and [Architecture](ISETBIO Architecture)
-
 ## Satellite ISETBIO repositories
 
 * [Brainard Lab Illumination Discrimination Calculations](https://github.com/isetbio/BLIlluminationDiscriminationCalcs)
