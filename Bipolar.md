@@ -1,7 +1,8 @@
-The bipolar class allows the simulation of retinal processing from the cone outer segment current to the retinal ganglion cell spike response. Although we do not yet have a fully validated model of this architecture,
-this represents a first attempt at simulating RGC responses from the cone photocurrent. 
+The @bipolarLayer class contains a collection of objects in the @bipolarMosaic class.  Each mosaic has a method for converting the @coneMosaic photocurrent to linear output of that mosaic.  The mosaics differ in terms of their spatial and temporal parameters, and in terms of whether (or how) they implement rectification of the signals.
 
-In order to achieve this, the bipolar temporal impulse response (IR) is the result of deconvolution of the cone IR from the RGC IR. We call this the cascade model of the RGC response, which is an extension of the original GLM model.
+There are five pre-defined bipolar mosaic types:  on and off diffuse, on and off midget, and onsbc (on small bistratified cell).  These have different parameters that reflect the general properties of these types of bipolars (larger spatial RF sizes, different cone type contributions).  
+
+The bipolar temporal impulse response (IR) has not been established in the literature.  To set the impulse response we accepted the temporal impulse response of the RGC from the literature, and made the combination of the cone photocurrent and the bipolar IR equal to the measured RGC impulse response. For this reason, the RGC (described elsewhere) impulse response is assigned a delta function.
 
 The bipolar object also allows for the simulation of nonlinear subunits within retinal ganglion cell spatial receptive fields.
 
