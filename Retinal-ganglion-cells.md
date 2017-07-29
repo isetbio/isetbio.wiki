@@ -1,12 +1,14 @@
-## Retinal Ganglion cells
+## Retinal ganglion cells
 
 The retinal ganglion cell layer (@rgcLayer) is a subclass of the cell layer (@cellLayer) class. The rgc layer organizes a collection of @rgcMosaic objects. The rgc layer object stores properties that are common to all of the rgc mosaics. The rgc layer has a visualization method (@rgcLayer.window). 
 
 The rgcMosaic object represents a mosaic of RGCs of a specific cell type. The rgcMosaic object takes one or more bipolar objects as input and, using the compute method (@rgcMosaic.compute), converts these inputs into the linear and spiking responses of each cell in the rgc mosaic.
 
-### @rgcMosaic types
+### RGC mosaics
 
-### @rgcMosaic computations
+@rgcMosaic
+
+### RGC mosaic computations
 
 The user may choose from several computational models:
 
