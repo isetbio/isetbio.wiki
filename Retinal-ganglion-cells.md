@@ -1,7 +1,13 @@
 ## Retinal Ganglion cells
-The retinal ganglion cell layer (@rgcLayer) is a subclass of the general cell layer class.  This layer organizes a  represented using the ir (inner retina) and rgcMosaic classes. The ir object stores general properties of the retinal patch, while the rgcMosaic object represents a mosaic of RGCs of a specific cell type. The ir object stores rgcMosaic objects in its mosaic property field.
 
-The rgcMosaic object takes a bipolar object as input, and constructs a mosaic of the appropriate diameter, with individual spatial receptive fields sized appropriately according to the eccentricity of the bipolar mosaic. 
+The retinal ganglion cell layer (@rgcLayer) is a subclass of the general cell layer class.   The rgc layer organizes a collection of @rgcMosaic objects. The rgc layer has a visualization method (@rgcLayer.window). The rgc layer object stores properties that are common to all of the rgc mosaics. 
+
+The rgcMosaic object represents a mosaic of RGCs of a specific cell type. The rgcMosaic object takes one or more bipolar objects as input. The compute method (@rgcMosaic.compute) converts the bipolar mosaic inputs into the linear and spiking responses of the retinal ganglion cell.  
+
+### @rgcMosaic types
+
+### @rgcMosaic computations
+
 The user may choose from several computational models:
 
 * [The linear-nonlinear-Poisson (LNP) model](LNP): see  Chichilnisky and Kalmar, "Functional asymmetries in ON and OFF ganglion cells of primate retina." The Journal of Neuroscience 22.7 (2002); and Pillow, Paninski, Uzzell, Simoncelli & Chichilnisky, J. Neurosci (2005).
