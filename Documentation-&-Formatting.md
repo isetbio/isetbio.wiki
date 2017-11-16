@@ -2,17 +2,17 @@ In the interest of uniformity within the code and an ease of understanding, we h
 
 # Required Headings
 ### These sections were determined to be necessary for understanding the functions as they were written.
-* Short Description
+* **Short Description** - 
 This is a one-line (<75 character) quick summary of the function's general purpose
-* Syntax
+* **Syntax** - 
 Show an example usage of the function call. Body text is indented 3 spaces from the comment marker
-* Description
+* **Description** - 
 A detailed description of the function, its intended uses, etc. Body text is indented 4 spaces from the comment marker for first-level.
-* Inputs
+* **Inputs** - 
 A list of all of the required inputs for the function, as well as explanations to what they represent. The line items are indented a minimum of 4 spaces from the comment marker. The definitions are separated from their names by a dash, and the left margin of the text is aligned for all definitions based off the length of all of the input/output variables, with few exceptions. The definitions are required even if you feel the variable name makes the input's definition obvious.
-* Outputs
+* **Outputs** - 
 A list of all of the outputs of the function, as well as explanations to what they represent. The line items are indented a minimum of 4 spaces from the comment marker. The definitions are separated from their names by a dash, and the left margin of the text is aligned for all definitions based off the length of all of the input/output variables, with few exceptions. The definitions are required even if you feel that the variable name makes the output's definition obvious.
-* Examples
+* **Examples** - 
 One or more examples of actual functioning uses of the function. This section is separated from the rest of the required section by a blank line. This is so that the examples do not show up immediately in help or doc calls, as some of them can end up quite lengthy. Examples are encapsulated in block comments, as shown in the example below for those unfamiliar with the practice. 
 
 Example showcasing all of the required headings:
@@ -53,15 +53,15 @@ Example showcasing all of the required headings:
 
 # Optional Headings
 These headings are nice to have, but not required.
-* Optional key/value pairs
+* **Optional key/value pairs** - 
 This section is for optional variables and/or key/value pairs, and follows the same guidelines as the inputs and outputs sections (4 spaces indented, etc...)
-* References
+* **References** - 
 This section is for citations. Links and titles are very useful, and possibly more thorough explanations if you feel you cannot adequately cover everything in the description section. Aside from being 4 spaces indented from the comment marker, we have not established anything too restrictive about formatting for this section
-* Notes
+* **Notes** - 
 This is one location to list known issues, complications, or shortcomings of existing code. It is also a good place to record TODO lists. This section is typically composed of a bulleted list that is denoted by a comment marker, 4 spaces, and then an asterisk.
-* History
+* **History** - 
 This section records a running change of who edited your file, when, and with a small summary of the changes made. The format is The comment marker, 4 spaces, the date in MM/DD/YY, two spaces, the initial(s) of the editors, two spaces, and the change summary. This section is also separated from the rest of the header like the examples section (with a line of white space). This section would be placed before the examples section.
-* See Also
+* **See Also** - 
 This section is for references to other MATLAB functions/classes by name. The spacing for this section is 3 spaces after the comment marker. This would be the final section in the main body of the header.
 
 An example including some of the optional sections:
