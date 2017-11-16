@@ -137,5 +137,6 @@ An example including some of the optional sections:
   * History has dates in the format MM/DD/YY offset from the comment marker by 4 spaces, then commenting individual's initials offset by 2 spaces, and the body of the change summary offset by an additional 2 spaces.
   * See Also body text is 4 spaces offset from comment marker
 
-Exa# mple 'completed' Functions/classes/etc. 
-### In case you want additional examples to look through.
+# Example 'completed' Functions/classes/etc. 
+In case you want additional examples to look through.
+* 
