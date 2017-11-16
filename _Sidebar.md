@@ -1,9 +1,11 @@
 * [Home](Home)
 * [Installation](ISETBIO-Installation) 
 * [Getting Started](Getting-Started)
-* [Data types](ISETBIO-Architecture)
+* [Stimulus creation]
    * [Scenes](Scenes)
    * [OI sequences](OI-Sequences)
+   * 3D scenes
+* [Data types](ISETBIO-Architecture)
    * [Retinal image](Retinal-image)
    * [Cone mosaic](Cone-mosaic)
    * [Bipolar cells](bipolar)
