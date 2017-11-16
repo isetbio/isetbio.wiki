@@ -122,20 +122,20 @@ An example including some of the optional sections:
 
 # For ease of hunting down spacing requirements:
 * General:
-* * Line length is capped at 75 characters.
+  * Line length is capped at 75 characters.
 * Required Sections:
-* * Short description has no header, is one space offset from comment marker
-* * Syntax body text is 3 spaces offset from comment marker
-* * Description body text is 4 spaces offset from comment marker
-* * Inputs, typically an unmarked list, with the body text is 4 spaces offset from comment marker. Left align variable descriptions based on length of longest variable name. 
-* * Outputs, typically an unmarked list, with the body text is 4 spaces offset from comment marker. Left align variable descriptions based on length of longest variable name. 
-* * Examples are the last section of a heading, always, and are removed from previous sections by a preceding blank like. Each example is encased in a set of block comments %{ %}. No text can be on either the opening or closing lines.
-* Optional Sections:
-* * Optional key/value pairs are typically an unmarked list, with the body text is 4 spaces offset from comment marker. Left align variable descriptions based on length of longest variable name. 
-* * References body text is 4 spaces offset from comment marker
-* * Notes, typically a bulleted list, with the asterisk marker 4 spaces offset from comment marker. The Text is one space offset from that. Individual notes follow the format [Note: XXX - Body] where XXX are the initials of the note's author and Body is the body text of the notes.
-* * History has dates in the format MM/DD/YY offset from the comment marker by 4 spaces, then commenting individual's initials offset by 2 spaces, and the body of the change summary offset by an additional 2 spaces.
-* * See Also body text is 4 spaces offset from comment marker
+  * Short description has no header, is one space offset from comment marker
+  * Syntax body text is 3 spaces offset from comment marker
+  * Description body text is 4 spaces offset from comment marker
+  * Inputs, typically an unmarked list, with the body text is 4 spaces offset from comment marker. Left align variable descriptions based on length of longest variable name. 
+  * Outputs, typically an unmarked list, with the body text is 4 spaces offset from comment marker. Left align variable descriptions based on length of longest variable name. 
+  * Examples are the last section of a heading, always, and are removed from previous sections by a preceding blank like. Each example is encased in a set of block comments %{ %}. No text can be on either the opening or closing lines.
+  Optional Sections:
+  * Optional key/value pairs are typically an unmarked list, with the body text is 4 spaces offset from comment marker. Left align variable descriptions based on length of longest variable name. 
+  * References body text is 4 spaces offset from comment marker
+  * Notes, typically a bulleted list, with the asterisk marker 4 spaces offset from comment marker. The Text is one space offset from that. Individual notes follow the format [Note: XXX - Body] where XXX are the initials of the note's author and Body is the body text of the notes.
+  * History has dates in the format MM/DD/YY offset from the comment marker by 4 spaces, then commenting individual's initials offset by 2 spaces, and the body of the change summary offset by an additional 2 spaces.
+  * See Also body text is 4 spaces offset from comment marker
 
 Exa# mple 'completed' Functions/classes/etc. 
 ### In case you want additional examples to look through.
