@@ -120,7 +120,7 @@ An example including some of the optional sections:
     end
 
 
-# For ease of hunting down spacing requirements:
+# Spacing requirements summary:
 * General:
   * Line length is capped at 75 characters.
 * Required Sections:
