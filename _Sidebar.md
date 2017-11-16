@@ -1,8 +1,7 @@
 * [Home](Home)
 * [Installation](ISETBIO-Installation) 
 * [Getting Started](Getting-Started)
-* [Stimulus creation]
-   * [Scenes](Scenes)
+* [Scenes and stimuli](Scenes)
    * [OI sequences](OI-Sequences)
    * 3D scenes
 * [Data types](ISETBIO-Architecture)
