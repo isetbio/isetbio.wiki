@@ -12,13 +12,11 @@ A detailed description of the function, its intended uses, etc. Body text is ind
 A list of all of the required inputs for the function, as well as explanations to what they represent. The line items are indented a minimum of 4 spaces from the comment marker. The definitions are separated from their names by a dash, and the left margin of the text is aligned for all definitions based off the length of all of the input/output variables, with few exceptions. The definitions are required even if you feel the variable name makes the input's definition obvious.
 * **Outputs** - 
 A list of all of the outputs of the function, as well as explanations to what they represent. The line items are indented a minimum of 4 spaces from the comment marker. The definitions are separated from their names by a dash, and the left margin of the text is aligned for all definitions based off the length of all of the input/output variables, with few exceptions. The definitions are required even if you feel that the variable name makes the output's definition obvious.
-* **Examples** - 
-One or more examples of actual functioning uses of the function. This section is separated from the rest of the required section by a blank line. This is so that the examples do not show up immediately in help or doc calls, as some of them can end up quite lengthy. Examples are encapsulated in block comments, as shown in the example below for those unfamiliar with the practice. 
 
 Example showcasing all of the required headings:
 
     function myRes = calcDiff(var1, secondVar, signAgnostic)
-        % Add the provided variables together
+        % Return the difference of the provided variables
         %
         % Syntax:
         %   mySum = calcDiff(var1, var2, signAgnostic)
@@ -42,13 +40,6 @@ Example showcasing all of the required headings:
         %                   provided integer values. 
         %
 
-        % Examples:
-        %{
-            myDiff1 = calcDiff(4,5,0)  % returns -1
-        %}
-        %{
-            myDiff2 = calcDiff(4,5,1)  % returns 1
-        %}
     end
 
 # Optional Headings
@@ -63,11 +54,12 @@ This is one location to list known issues, complications, or shortcomings of exi
 This section records a running change of who edited your file, when, and with a small summary of the changes made. The format is The comment marker, 4 spaces, the date in MM/DD/YY, two spaces, the initial(s) of the editors, two spaces, and the change summary. This section is also separated from the rest of the header like the examples section (with a line of white space). This section would be placed before the examples section.
 * **See Also** - 
 This section is for references to other MATLAB functions/classes by name. The spacing for this section is 3 spaces after the comment marker. This would be the final section in the main body of the header.
-
+* **Examples** - 
+One or more examples of actual functioning uses of the function. This section is separated from the rest of the required section by a blank line. This is so that the examples do not show up immediately in help or doc calls, as some of them can end up quite lengthy. Examples are encapsulated in block comments, as shown in the example below for those unfamiliar with the practice. 
 An example including some of the optional sections:
 
      function myRes = calcDiff(var1, secondVar, signAgnostic)
-         % Add the provided variables together
+         % Return the difference of the provided variables
          %
          % Syntax:
          %   mySum = calcDiff(var1, var2, signAgnostic)
