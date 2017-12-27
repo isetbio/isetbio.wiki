@@ -1,11 +1,11 @@
 * [Home](Home)
 * [Installation](ISETBIO-Installation) 
 * [Getting Started](Getting-Started)
-* [Scenes and stimuli](Scenes)
+* [Data types](ISETBIO-Architecture)
+   * [Scenes and stimuli](Scenes)
    * [Retinal image (OI)](Retinal-image)
    * [OI sequences](OI-Sequences)
    * 3D scenes
-* [Data types](ISETBIO-Architecture)
    * [Cone mosaic](Cone-mosaic)
    * [Bipolar cells](bipolar)
    * [Retinal ganglion cells](Retinal-ganglion-cells)
