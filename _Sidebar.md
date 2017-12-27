@@ -2,7 +2,7 @@
 * [Installation](ISETBIO-Installation) 
 * [Getting Started](Getting-Started)
    * [Variables](ISETBIO-Architecture)
-   * [Methods](ISETBIO-Methods)
+   * [Methods](Methods)
    * [Data](ISETBIO-Data) 
 * [Compute overview](Compute-overview)
 * [Scenes and stimuli](Scenes)
