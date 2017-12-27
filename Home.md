@@ -37,7 +37,7 @@ Our ambitions go beyond the current coverage. With more experience and feedback,
 * [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox)
 * [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox)
 * [Jupyter Notebooks](https://github.com/isetbio/jupyter-hub-oauth-isetbio)
-* [PBRT and ISET](https://github.com/isetbio/pbrt2iset.git)
+* [PBRT and ISET](https://github.com/RenderToolbox/pbrt2ISET/wiki)
 
 ## Related links
 
