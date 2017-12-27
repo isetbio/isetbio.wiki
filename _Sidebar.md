@@ -1,15 +1,15 @@
 * [Home](Home)
 * [Installation](ISETBIO-Installation) 
 * [Getting Started](Getting-Started)
-* [Overview](ISETBIO-Architecture)
-   * [Scenes and stimuli](Scenes)
-   * [Retinal image (OI)](Retinal-image)
-   * [OI sequences](OI-Sequences)
-   * 3D scenes
-   * [Cone mosaic](Cone-mosaic)
-   * [Bipolar cells](bipolar)
-   * [Retinal ganglion cells](Retinal-ganglion-cells)
+* [Data Overview](ISETBIO-Architecture)
 * [Compute overview](Compute-overview)
+* [Scenes and stimuli](Scenes)
+   * 3D scenes
+* [Retinal image (OI)](Retinal-image)
+   * [OI sequences](OI-Sequences)
+* [Cone mosaic](Cone-mosaic)
+* [Bipolar cells](bipolar)
+* [Retinal ganglion cells](Retinal-ganglion-cells)
    * [Retinal overview](Retinal-overview)
    * [Retina model comparisons](Retinal-model-comparison)
 
