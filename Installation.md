@@ -2,7 +2,7 @@ Download ISETBIO from [its github repository](https://github.com/isetbio/isetbio
 
 ISETBIO depends on the Matlab [Signal Processing Toolbox](http://www.mathworks.com/products/signal/), [Image Processing Toolbox](http://www.mathworks.com/products/image/) and [Statistics and Machine Learning Toolbox](https://www.mathworks.com/products/statistics/).
 
-## Options
+## Installation options
 
 A simple way to download the distribution is to clone the repository on your machine using git.  This way, you can make pull requests and stay up-to-date as we fix bugs and add new computations. 
 
