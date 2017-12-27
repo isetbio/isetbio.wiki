@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Installation](ISETBIO-Installation) 
 * [Getting Started](Getting-Started)
-* [Data types](ISETBIO-Architecture)
+* [Overview](ISETBIO-Architecture)
    * [Scenes and stimuli](Scenes)
    * [Retinal image (OI)](Retinal-image)
    * [OI sequences](OI-Sequences)
