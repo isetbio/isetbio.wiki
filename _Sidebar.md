@@ -8,6 +8,7 @@
 * [Scenes and stimuli](Scenes)
    * 3D scenes
 * [Retinal image (OI)](Retinal-image)
+   * [Human optics](human-optics)
    * [OI sequences](OI-Sequences)
 * [Eye movements](eye-movements)
 * [Cone mosaic](Cone-mosaic)
