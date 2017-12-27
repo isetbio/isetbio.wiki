@@ -6,9 +6,9 @@
 * [Compute overview](Compute-overview)
    * [Time](Time)
 * [Scenes and stimuli](Scenes)
-   * 3D scenes
 * [Retinal image (OI)](Retinal-image)
    * [Human optics](human-optics)
+   * [3D image formation](3D-rendering)
    * [OI sequences](OI-Sequences)
 * [Eye movements](eye-movements)
 * [Cone mosaic](Cone-mosaic)
