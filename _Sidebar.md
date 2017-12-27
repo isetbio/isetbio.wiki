@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Installation](Installation) 
 * [Getting Started](Getting-Started)
-   * [Variables](ISETBIO-Architecture)
+   * [Architecture](Architecture)
    * [General methods](Methods)
    * [Compute methods](Compute-overview)
    * [Time](Time)
