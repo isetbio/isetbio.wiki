@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Installation](ISETBIO-Installation) 
+* [Installation](Installation) 
 * [Getting Started](Getting-Started)
    * [Variables](ISETBIO-Architecture)
    * [Methods](Methods)
