@@ -13,6 +13,8 @@
    * [Retinal overview](Retinal-overview)
    * [Retina model comparisons](Retinal-model-comparison)
 * [Numerical utility functions](Numerical-utilities)
+
+***
 * [ISETBIO Data](ISETBIO-Data) 
 * [ISETBIO Videos](Videos)
 * [For Developers](Developer-Information) 
