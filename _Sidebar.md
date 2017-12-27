@@ -12,10 +12,11 @@
 * [Compute overview](Compute-overview)
    * [Retinal overview](Retinal-overview)
    * [Retina model comparisons](Retinal-model-comparison)
-* [Numerical utility functions](Numerical-utilities)
 
 ***
 * [ISETBIO Data](ISETBIO-Data) 
 * [ISETBIO Videos](Videos)
+* [Numerical utility functions](Numerical-utilities)
 * [For Developers](Developer-Information) 
     * [Documentation standards](Documentation-&-Formatting)
+* [Pages](Pages)
