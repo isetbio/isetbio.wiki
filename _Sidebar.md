@@ -3,12 +3,13 @@
 * [Getting Started](Getting-Started)
    * [Variables](ISETBIO-Architecture)
    * [Methods](Methods)
-   * [Data](ISETBIO-Data) 
 * [Compute overview](Compute-overview)
+   * [Time](Time)
 * [Scenes and stimuli](Scenes)
    * 3D scenes
 * [Retinal image (OI)](Retinal-image)
    * [OI sequences](OI-Sequences)
+* [Eye movements](eye-movements)
 * [Cone mosaic](Cone-mosaic)
 * [Bipolar cells](bipolar)
 * [Retinal ganglion cells](Retinal-ganglion-cells)
@@ -16,6 +17,7 @@
    * [Retina model comparisons](Retinal-model-comparison)
 ***
 * [INDEX](Index)
+* [Data](ISETBIO-Data) 
 * [Videos](Videos)
 * [Numerical utilities](Numerical-utilities)
 * [For Developers](Developer-Information)
