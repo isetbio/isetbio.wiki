@@ -15,7 +15,7 @@
    * [Retinal overview](Retinal-overview)
    * [Retina model comparisons](Retinal-model-comparison)
 ***
-* [Index](Index)
+* [INDEX](Index)
 * [ISETBIO Videos](Videos)
 * [Numerical utility functions](Numerical-utilities)
 * [For Developers](Developer-Information) 
