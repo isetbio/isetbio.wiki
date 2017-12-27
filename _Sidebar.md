@@ -1,7 +1,8 @@
 * [Home](Home)
 * [Installation](ISETBIO-Installation) 
 * [Getting Started](Getting-Started)
-* [Data Overview](ISETBIO-Architecture)
+* [Overview](ISETBIO-Architecture)
+   * [Data](ISETBIO-Data) 
 * [Compute overview](Compute-overview)
 * [Scenes and stimuli](Scenes)
    * 3D scenes
@@ -12,11 +13,10 @@
 * [Retinal ganglion cells](Retinal-ganglion-cells)
    * [Retinal overview](Retinal-overview)
    * [Retina model comparisons](Retinal-model-comparison)
-
 ***
-* [ISETBIO Data](ISETBIO-Data) 
+* [Index](Index)
+***
 * [ISETBIO Videos](Videos)
 * [Numerical utility functions](Numerical-utilities)
 * [For Developers](Developer-Information) 
     * [Documentation standards](Documentation-&-Formatting)
-* [Index](Index)
