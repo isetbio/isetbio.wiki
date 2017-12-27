@@ -16,7 +16,7 @@
    * [Retina model comparisons](Retinal-model-comparison)
 ***
 * [INDEX](Index)
-* [ISETBIO Videos](Videos)
-* [Numerical utility functions](Numerical-utilities)
+* [Videos](Videos)
+* [Numerical utilities](Numerical-utilities)
 * [For Developers](Developer-Information) 
     * [Documentation standards](Documentation-&-Formatting)
