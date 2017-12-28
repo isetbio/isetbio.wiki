@@ -7,7 +7,3 @@ The following three scripts are good as introductions to the basic calculations 
 * t_coneMosaic -- a little about the coneMosaic object
 
 Adding new tutorials is an important task for us, and if you have suggestions about tutorials you would like to see - or you would like to contribute - please let us know.
-
-## Tutorials 
-
-The output we obtain from this script and other tutorials can be found at [ISETBIO tutorials](Tutorials Overview).  We suggest that you try working your way through several of the [ISETBIO tutorials](Tutorials Overview) to get the idea of how the code is organized.
