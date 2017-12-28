@@ -1,6 +1,6 @@
 * Download ISETBIO from [its github repository](https://github.com/isetbio/isetbio). 
 * Add the toolbox to your Matlab path.
-* Read this wiki and the software tutorials
+* Read this wiki and the [software tutorials](Getting-Started)
 
 ISETBIO uses methods from the following Matlab toolboxes
 
