@@ -18,7 +18,7 @@ If you are comfortable with git, and you want to develop extensively, you might 
 
 ## Matlab toolbox dependencies
 
-Certain ISETBIO functionality relies on two related toolboxes.  If you wish to use the data we have stored on a Cloud (AWS) storage, you will need the Remote Data Toolbox.  We probably use JSONLAB in there somewhere.
+If you wish to use the data we have stored on a Cloud (AWS) storage, you will need the Remote Data Toolbox.  We probably use JSONIO in there somewhere.
 
 * [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox)
 * [JSONIO](https://github.com/gllmflndn/JSONio)
