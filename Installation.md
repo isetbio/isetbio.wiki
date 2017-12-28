@@ -5,19 +5,13 @@ ISETBIO depends on the Matlab [Signal Processing Toolbox](http://www.mathworks.c
 
 ## Installation options
 
-A simple way to download the distribution is to clone the repository on your machine using git.  This way, you can make pull requests and stay up-to-date as we fix bugs and add new computations. 
+Cloning the repository on your machine using git is a simple way to stay up-to-date. You can pull the repository and stay up-to-date as we fix bugs and add new computations. You can also make pull requests, if you think we should fix something or add a new function.
 
-Alternatively, you can download a zipped copy of the distribution (see Download ZIP button on gitHub page). This makes it harder to stay coordinated with our developing code.
+Downloading a zipped copy of the distribution (see Download ZIP button on gitHub page) is a second way to obtain the code. This approach makes it harder to stay coordinated with the developing code.
 
-If you are interested in developing new methods, and you are comfortable with git, you might fork the repository.  You can still easily update your version and stay in sync with our developing code. When you have suggestions about changes  you can send us a pull request.
+If you are comfortable with git, and you want to develop extensively, you might fork the repository.  You can still pull from our repository to stay in sync with our developing code. When you have suggestions about changes you can submit pull requests.
 
 ## Matlab toolbox dependencies
-
-We use the following Matlab toolboxes
-
-* Statistics Toolbox
-* Image Toolbox
-* Signal Processing Toolbox
 
 Certain ISETBIO functionality relies on two related toolboxes.  If you wish to use the data we have stored on a Cloud (AWS) storage, you will need the Remote Data Toolbox.  We probably use JSONLAB in there somewhere.
 
