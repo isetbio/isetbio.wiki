@@ -57,7 +57,7 @@ This section is for references to other MATLAB functions/classes by name. The sp
 * **Examples** - 
 One or more examples of actual functioning uses of the function. This section is separated from the rest of the required section by a blank line. This is so that the examples do not show up immediately in help or doc calls, as some of them can end up quite lengthy. Examples are encapsulated in block comments, as shown in the example below for those unfamiliar with the practice. 
 An example including some of the optional sections:
-
+```
      function myRes = calcDiff(var1, secondVar, signAgnostic)
          % Return the difference of the provided variables
          %
@@ -110,7 +110,7 @@ An example including some of the optional sections:
          %}
 
     end
-
+```
 
 # Spacing requirements summary:
 * General:
