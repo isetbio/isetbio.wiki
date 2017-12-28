@@ -6,4 +6,4 @@ The following three scripts are good as introductions to the basic calculations 
 * t_oiIntroduction -- intro to ISETBIO optical images
 * t_coneMosaic -- a little about the coneMosaic object
 
-Adding new tutorials is an important task for us, and if you have suggestions about tutorials you would like to see - or you would like to contribute - please let us know.
+If you have suggestions about tutorials you would like to see - or you would like to contribute - please let us know.
