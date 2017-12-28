@@ -9,7 +9,7 @@ ISETBIO uses methods from the following Matlab toolboxes
 
 ## Installation options
 
-Cloning the repository on your machine using git is a simple way to stay up-to-date. You can pull the repository and stay up-to-date as we fix bugs and add new computations. You can also make pull requests, if you think we should fix something or add a new function.
+Git cloning the repository on your machine is a simple way to download the toolbox and stay up-to-date. You can use _git pull_ the repository to stay up-to-date as we fix bugs and add new computations. You can also make pull requests, if you think we should fix something or add a new function.
 
 Downloading a zipped copy of the distribution (see Download ZIP button on gitHub page) is a second way to obtain the code. This approach makes it harder to stay coordinated with the developing code.
 
