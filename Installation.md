@@ -21,7 +21,7 @@ If you are comfortable with git, and you want to develop extensively, you might 
 Certain ISETBIO functionality relies on two related toolboxes.  If you wish to use the data we have stored on a Cloud (AWS) storage, you will need the Remote Data Toolbox.  We probably use JSONLAB in there somewhere.
 
 * [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox)
-* [JSONNLAB](https://github.com/fangq/jsonlab.git)
+* [JSONIO](https://github.com/gllmflndn/JSONio)
 
 
 
