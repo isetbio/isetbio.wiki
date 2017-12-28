@@ -1,4 +1,4 @@
-A good way to learn about ISETBIO is to work through the Introduction scripts included with the distribution.  These are on your Matlab path after you have installed ISETBIO. There are many more tutorial scripts in the isetbio/isettools/tutorials directory.  The full list of tutorials can be found from the Matlab prompt by typing t_<TAB>.
+A good way to learn about ISETBIO is to work through the Introduction scripts included with the distribution.  These are on your Matlab path after you have installed ISETBIO. There are many more tutorial scripts in the isetbio/isettools/tutorials directory.  The full list of tutorials can be found from the Matlab prompt by typing t_TAB.
 
 The following three scripts are good as introductions to the basic calculations and data objects
 
