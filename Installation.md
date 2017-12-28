@@ -1,7 +1,11 @@
 * Download ISETBIO from [its github repository](https://github.com/isetbio/isetbio). 
 * Add the downloaded toolbox to your Matlab path.
 
-ISETBIO depends on the Matlab [Signal Processing Toolbox](http://www.mathworks.com/products/signal/), [Image Processing Toolbox](http://www.mathworks.com/products/image/) and [Statistics and Machine Learning Toolbox](https://www.mathworks.com/products/statistics/).
+ISETBIO uses methods from the following Matlab toolboxes
+
+* [Statistics and Machine Learning Toolbox](https://www.mathworks.com/products/statistics/)
+* [Image Processing Toolbox](http://www.mathworks.com/products/image/)
+* [Signal Processing Toolbox](http://www.mathworks.com/products/signal/)
 
 ## Installation options
 
