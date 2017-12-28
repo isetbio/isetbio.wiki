@@ -18,15 +18,10 @@ If you are comfortable with git, and you want to develop extensively, you might 
 
 ## Related toolboxes
 
-If you wish to render and calculate with three dimensional scenes, you will need the pbrt2ISET toolbox.  That toolbox also requires that you install [docker](https://docs.docker.com/). 
+If you wish to render and calculate with three dimensional scenes, you will need the [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki).  That toolbox also requires that you install [docker](https://docs.docker.com/). 
 
-* [pbrt2ISET for 3D rendering](https://github.com/RenderToolbox/pbrt2ISET/wiki)
+If you wish to use the data we have stored on a Cloud (AWS) storage, you will need the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox). 
 
-If you wish to use the data we have stored on a Cloud (AWS) storage, you will need the Remote Data Toolbox. 
+If you wish to run the validation code, which downloads validation data from the Cloud site, you will need the [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox)
 
-* [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox)
-
-If you wish to run the validation code, you will need the Unit Test Toolbox
-
-* [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox)
 
