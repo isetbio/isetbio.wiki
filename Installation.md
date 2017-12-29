@@ -1,7 +1,5 @@
-<summary>
-Download ISETBIO from [its github repository](https://github.com/isetbio/isetbio). 
+Download from [the ISETBIO github repository](https://github.com/isetbio/isetbio). 
 Add the toolbox to your Matlab path.
-</summary>
 
 ISETBIO uses methods from the following Matlab toolboxes
 
@@ -19,10 +17,8 @@ If you are comfortable with git, and you want to develop extensively, you might 
 
 ## Related toolboxes
 
-If you wish to render and calculate with three dimensional scenes, you will need the [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki).  That toolbox also requires that you install [docker](https://docs.docker.com/). 
-
-If you wish to use the data we have stored on a Cloud (AWS) storage, you will need the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox). 
-
-If you wish to run the validation code, which downloads validation data from the Cloud site, you will need the [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox)
+* [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki).  Needed to render and calculate with three dimensional scenes.  This toolbox requires that you install [docker](https://docs.docker.com/). 
+* [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox). Needed to access data stored on a Cloud (AWS) storage.
+* [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox). Needed to run the validation code, which downloads validation data from the Cloud site.
 
 
