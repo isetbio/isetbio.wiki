@@ -6,7 +6,7 @@
 
 ISETBIO represents the image incident at the retinal surface (the spectral irradiance image) in a structure. The code  typically refers to the retinal image as the **optical image(oi)**, because of the historical roots of ISETBIO.  
 
-The units of irradiance are photons/sec/nm/m^2. By default, the spectral irradiance image is calculated from the scene spectral radiance image using a shift-invariant, wavelength-dependent, optics model. The [retinal image pages](retinal-image-pages) describe more complex image formation models that account for depth and geometric distortion.
+The units of irradiance are photons/sec/nm/m^2. The spectral irradiance image typically is calculated from the scene spectral radiance image using a shift-invariant, wavelength-dependent, optics model. The [retinal image pages](retinal-image-pages) describe more complex image formation models that account for depth and geometric distortion.
 
 This code snippet creates a standard version of the human optics, computes the retinal irradiance, and visualizes the result:
 
