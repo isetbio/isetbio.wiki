@@ -8,8 +8,7 @@ This page provides brief summaries of the introductions and then link out to mor
 
 ISETBIO **scenes** [t_sceneIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/t_sceneIntroduction.m) 
 
-
-[test introduction](tutorials/tls_sceneIntroduction.pdf)
+<a href="https://github.com/isetbio/isetbio/wiki/tutorials/tls_sceneIntroduction.pdf" target="_blank">Scene Introduction</a>
 
 ### Retinal image (spectral irradiance)
 
