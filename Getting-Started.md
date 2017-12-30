@@ -6,13 +6,9 @@ This page provides brief summaries of the introductions and then link out to mor
 
 ### Scenes (spectral radiance)
 
-The live script _tls_sceneIntroduction.mlx_ provides an introduction to the scene (spectral radiance) structure.
-<p align="center">
-<img src="https://github.com/isetbio/isetbio/wiki/images/sceneIntroduction.png" width="600" height="300">
-</p>
+The live script _tls_sceneIntroduction.mlx_ is an introduction to the scene (spectral radiance) structure.
 
-More details are provided from the [scene pages](scene-pages).
-
+More details are provided from the [scene pages](scene-1).
 
 ### Retinal image (spectral irradiance)
 
