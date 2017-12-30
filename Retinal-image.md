@@ -14,13 +14,12 @@ This code snippet creates a standard version of the human optics, computes the r
 
 ![oi window](https://github.com/isetbio/isetbio/wiki/images/oiWindow1.png)
 
-The yellowish appearance of the retinal irradiance image arises because the of the standard human lens wavelength transmission function.  The lens density parameter can be set; the image shown here is the standard caucasian, non-smoker's lens transmission function.
-
 ## Optical image parameters
+The yellowish appearance of the retinal irradiance image arises from the human lens wavelength transmission function.  The lens transmission properties are defined in the @lens class, and which includes a density parameter. The default, shown here, is the standard caucasian, non-smoker's lens transmission function.
 
-Overview of optics models here.  Parameters page link.
+## Optics models 
 
-Two basic cases of shift-invariant optics are easy to specify.  Many modifications can be specified by fully specifying the wavelength-dependent Zernike polynomials of the optics wavefront function.
+By default, the retinal image is calculated using shift-invariant but wavelength-dependent optics. Two sets of shift-invariant parameters are easily incorporated: diffraction-limited optics and Zernike polynomials that define lens wavefront aberrations. 
 
 ## Optical image computing
 
@@ -36,11 +35,10 @@ Pointer to tutorials in ISET.
 
 Additional pages here for Zernike polynomial Wavefront parameterization of shift invariant linear systems
 
-## Optical Image Sequences (@oiSequence)
+## Optical image sequences (@oiSequence)
 
 [Retinal image sequences](OI-Sequences)
 
-
-#### Minor notes
+## Notes
 
 A.  Maybe we should relabel all this retinal image.  It is only optical image because of ISET.
