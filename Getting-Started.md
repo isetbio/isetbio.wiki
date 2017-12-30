@@ -1,20 +1,8 @@
-We include a number of _Introduction_ scripts in the _tutorial_ directory in [isetbio/isettools/tutorials](https://github.com/isetbio/isetbio/tree/master/tutorials).  These scripts illustrate the basic operations for many of the key objects in ISETBIO.  A good place to start learning about how to write your own ISETBIO scripts is to look at these _Introduction_ scripts
+The scripts in [the _tutorial_ directory](https://github.com/isetbio/isetbio/tree/master/tutorials) contain many examples. The scripts with _Introduction_ in the name illustrate the basic operations and are a way to start learning about how to write your own ISETBIO scripts.  The additional tutorials offer guidance on more advanced functions.
 
 If you have suggestions about tutorials you would like to see - or that you would like to contribute - please let us know.  
 
-This page provides brief summaries of the introductions and then link out to more detailed examples.
-
-### Scenes (spectral radiance)
-
-ISETBIO **scenes** [t_sceneIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/t_sceneIntroduction.m) 
-
-<a href="https://github.com/isetbio/isetbio/wiki/tutorials/tls_sceneIntroduction.html" target="_blank">Scene Introduction</a>
-
-### Retinal image (spectral irradiance)
-
-[t_oiIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_optics/t_oiIntroduction.m) 
-
-#### Lens object
+The top level of this wiki, which you can navigate using the **sidebar at the right**, provides overviews. At the top of each of those pages you will find links to pages with more detailed examples.
 
 
 ### Cone absorptions
