@@ -14,7 +14,7 @@ More information and examples can be found through the [scene pages](scene-pages
 
 A general introduction to the scene structure and functions is in the live script _tls_oiIntroduction.mlx_ and the script _t_oiIntroduction.m_
 
-More information and examples can be found through the [retinal image pages](oi-pages).
+More information and examples can be found through the [retinal image pages](retinal-image-pages).
 
 [t_oiIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_optics/t_oiIntroduction.m) 
 
