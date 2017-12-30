@@ -1,4 +1,5 @@
-This page is an brief overview.  See [scene data and methods](scene-pages) for more extensive information.
+* This is a brief overview; for more information see [scene data and methods](scene-pages)
+* The live script _tls_sceneIntroduction.mlx_ and script [t_sceneIntroduction.m](t_sceneIntroduction.m) contain more example code.
 
 ***
 
