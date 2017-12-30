@@ -1,3 +1,9 @@
+* This is a brief overview. More information and examples can be found in the [retinal image pages](retinal-image-pages).
+* A general introduction to the scene structure and functions is in the live script _tls_oiIntroduction.mlx_ and the script 
+[t_oiIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_optics/t_oiIntroduction.m) 
+
+***
+
 ISETBIO represents the image incident at the retinal surface (the spectral irradiance image) in a structure that we call the optical image (oi).  The spectral irradiance image is calculated from the scene spectral radiance image using a shift-invariant, wavelength-dependent, optics model. The units of irradiance are photons/sec/nm/m^2. 
 
 Scripts that illustrate how to create and manipulate the [optical image and optics are here.](http://imageval.com/wiki/doku.php?id=optics_scripts)  That page, which is part of ISET, includes methods for calculating with more (shift-variant) optical models.  But those ray-trace models are not included in ISETBIO.  
