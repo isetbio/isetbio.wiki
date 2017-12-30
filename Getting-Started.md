@@ -6,10 +6,15 @@ This page provides brief summaries of the introductions and then link out to mor
 
 ### Scenes (spectral radiance)
 
-For a general introduction to the scene structure and functions, see the live script _tls_sceneIntroduction.mlx_ 
-Additional information is provided in the [scene pages](scene-pages).
+A general introduction to the scene structure and functions is in the live script _tls_sceneIntroduction.mlx_ and the script _t_sceneIntroduction.m_
+
+More information and examples can be found through the [scene pages](scene-pages).
 
 ### Retinal image (spectral irradiance)
+
+A general introduction to the scene structure and functions is in the live script _tls_oiIntroduction.mlx_ and the script _t_oiIntroduction.m_
+
+More information and examples can be found through the [scene pages](scene-pages).
 
 [t_oiIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_optics/t_oiIntroduction.m) 
 
