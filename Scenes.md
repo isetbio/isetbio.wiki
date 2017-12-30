@@ -1,8 +1,8 @@
-See [scene data and methods](scene-pages) for more extensive information.
+This page is an brief overview.  See [scene data and methods](scene-pages) for more extensive information.
 
 ***
 
-The ISETBIO visual stimulus is described as a spectral radiance image with an associated depth map at each point.  The units of spectral radiance are photons/sr/sec/nm/m^2. Online tutorials for how to create and interact with the ISET scene, which is very similar to the ISETBIO scene, can be [found here.](http://imageval.com/wiki/doku.php?id=scenes_scripts)
+The ISETBIO visual stimulus is described as a spectral radiance image with an associated depth map at each point.  The units of spectral radiance are photons/sr/sec/nm/m^2. 
 
 In ISETBIO, like ISET, the scene is represented as a structure.  The scene structure can be created and added to the ISETBIO database to be visualized using the commands.
 
