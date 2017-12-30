@@ -1,16 +1,31 @@
-A good way to learn about ISETBIO is to work through the Introduction scripts included with the distribution.  These are on your Matlab path after you have installed ISETBIO. The following two scripts are good as introductions to the basic calculations and data objects
+We include a number of _Introduction_ scripts in the _tutorial_ directory in [isetbio/isettools/tutorials](https://github.com/isetbio/isetbio/tree/master/tutorials).  These scripts illustrate the basic operations for many of the key objects in ISETBIO.  A good place to start learning about how to write your own ISETBIO scripts is to look at these _Introduction_ scripts
 
-* t_sceneIntroduction -- intro to ISETBIO scenes 
-* t_oiIntroduction -- intro to ISETBIO optical images
+If you have suggestions about tutorials you would like to see - or that you would like to contribute - please let us know.  
 
-The following tutorial is a good starting point to learn about our implementation of photon capture by the cone mosaic.
+This page provides brief summaries of the introductions and then link out to more detailed examples.
 
-* t_coneMosaic -- a little about the coneMosaic object
+### Scenes (spectral radiance)
 
-There are many more tutorial scripts in the isetbio/isettools/tutorials directory.  The full list of scripts can be found from the Matlab prompt by typing t_<TAB>.
+ISETBIO **scenes** [t_sceneIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/t_sceneIntroduction.m) 
 
-These tutorials are a work-in-progress. We try to keep them working or clearly indicate when one in development is broken. Adding new tutorials is an important task for us, and if you have suggestions about tutorials you would like to see - or you would like to contribute - please let us know.
+### Retinal image (spectral irradiance)
 
-A full list of the tutorials, along with a publication of each one, is below.
+[t_oiIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_optics/t_oiIntroduction.m) 
 
-##[Tutorial script listings](Tutorials)
+#### Lens object
+
+
+### Cone absorptions
+
+[t_coneMosaicBasic](https://github.com/isetbio/isetbio/blob/master/tutorials/t_cones/t_conesMosaicBasic.m) 
+
+
+#### Macular pigment
+#### Eye movements
+
+### Cone photocurrent
+
+### Bipolar and RGC modeling
+
+### Computational observer modeling
+

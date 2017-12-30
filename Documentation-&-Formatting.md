@@ -1,0 +1,134 @@
+In the interest of uniformity within the code and an ease of understanding, we have been undertaking efforts to standardize the Formatting and style of headers within the isetbio scope. This page will be dedicated to the efforts of sharing the agreed-upon stylistic decisions and core tenets, some examples, and answering questions about formatting. 
+
+# Required Headings
+### These sections were determined to be necessary for understanding the functions as they were written.
+* **Short Description** - 
+This is a one-line (<75 character) quick summary of the function's general purpose
+* **Syntax** - 
+Show an example usage of the function call. Body text is indented 3 spaces from the comment marker
+* **Description** - 
+A detailed description of the function, its intended uses, etc. Body text is indented 4 spaces from the comment marker for first-level.
+* **Inputs** - 
+A list of all of the required inputs for the function, as well as explanations to what they represent. The line items are indented a minimum of 4 spaces from the comment marker. The definitions are separated from their names by a dash, and the left margin of the text is aligned for all definitions based off the length of all of the input/output variables, with few exceptions. The definitions are required even if you feel the variable name makes the input's definition obvious.
+* **Outputs** - 
+A list of all of the outputs of the function, as well as explanations to what they represent. The line items are indented a minimum of 4 spaces from the comment marker. The definitions are separated from their names by a dash, and the left margin of the text is aligned for all definitions based off the length of all of the input/output variables, with few exceptions. The definitions are required even if you feel that the variable name makes the output's definition obvious.
+
+Example showcasing all of the required headings:
+
+    function myRes = calcDiff(var1, secondVar, signAgnostic)
+        % Return the difference of the provided variables
+        %
+        % Syntax:
+        %   mySum = calcDiff(var1, var2, signAgnostic)
+        % 
+        % Description:
+        %    This function is intended to find the difference between two
+        %    integer variables, and return the value. If signAgnostic is
+        %    true, then the function will return the absolute value of the
+        %    subtraction of the second variable from the first. Else, a
+        %    negative value may be returned if the second variable is
+        %    larger than the first.
+        %
+        % Inputs:
+        %    var1         - First integer value for the calculation
+        %    secondVar    - Second integer value for the calculation
+        %    signAgnostic - Boolean indicating whether or not to ignore a
+        %                   possible negative resulting sign of the result
+        %
+        % Outputs:
+        %    myRes        - The calculated difference between the two
+        %                   provided integer values. 
+        %
+
+    end
+
+# Optional Headings
+These headings are nice to have, but not required.
+* **Optional key/value pairs** - 
+This section is for optional variables and/or key/value pairs, and follows the same guidelines as the inputs and outputs sections (4 spaces indented, etc...)
+* **References** - 
+This section is for citations. Links and titles are very useful, and possibly more thorough explanations if you feel you cannot adequately cover everything in the description section. Aside from being 4 spaces indented from the comment marker, we have not established anything too restrictive about formatting for this section
+* **Notes** - 
+This is one location to list known issues, complications, or shortcomings of existing code. It is also a good place to record TODO lists. This section is typically composed of a bulleted list that is denoted by a comment marker, 4 spaces, and then an asterisk.
+* **History** - 
+This section records a running change of who edited your file, when, and with a small summary of the changes made. The format is The comment marker, 4 spaces, the date in MM/DD/YY, two spaces, the initial(s) of the editors, two spaces, and the change summary. This section is also separated from the rest of the header like the examples section (with a line of white space). This section would be placed before the examples section.
+* **See Also** - 
+This section is for references to other MATLAB functions/classes by name. The spacing for this section is 3 spaces after the comment marker. This would be the final section in the main body of the header.
+* **Examples** - 
+One or more examples of actual functioning uses of the function. This section is separated from the rest of the required section by a blank line. This is so that the examples do not show up immediately in help or doc calls, as some of them can end up quite lengthy. Examples are encapsulated in block comments, as shown in the example below for those unfamiliar with the practice. 
+An example including some of the optional sections:
+```
+     function myRes = calcDiff(var1, secondVar, signAgnostic)
+         % Return the difference of the provided variables
+         %
+         % Syntax:
+         %   mySum = calcDiff(var1, var2, signAgnostic)
+         % 
+         % Description:
+         %    This function is intended to find the difference between two
+         %    integer variables, and return the value. If signAgnostic is
+         %    true, then the function will return the absolute value of the
+         %    subtraction of the second variable from the first. Else, a
+         %    negative value may be returned if the second variable is
+         %    larger than the first.
+         %
+         % Inputs:
+         %    var1         - First integer value for the calculation
+         %    secondVar    - Second integer value for the calculation
+         %    signAgnostic - Boolean indicating whether or not to ignore a
+         %                   possible negative resulting sign of the result
+         %
+         % Outputs:
+         %    myRes        - The calculated difference between the two
+         %                   provided integer values. 
+         %
+         % Optional key/value pairs:
+         %    None.
+         %
+         % Notes:
+         %    * [Note: JNM - This is my example note] <- format for within
+         %      body of function/class too!
+         %    * TODO:
+         %          i) First item
+         %          ii) Second item
+         %    * TODO: re-implement signAgnostic as an optional parameter,
+         %      with a default value of 0 (false)
+         %
+         % See Also:
+         %    addMe, mySubtract, calcSum
+
+         % History:
+         %    11/15/17  jnm  Created & formatted
+         %
+
+         % Examples:
+         %{
+             myDiff1 = calcDiff(4,5,0)  % returns -1
+         %}
+         %{
+             myDiff2 = calcDiff(4,5,1)  % returns 1
+         %}
+
+    end
+```
+
+# Spacing requirements summary:
+* General:
+  * Line length is capped at 75 characters.
+* Required Sections:
+  * Short description has no header, is one space offset from comment marker
+  * Syntax body text is 3 spaces offset from comment marker
+  * Description body text is 4 spaces offset from comment marker
+  * Inputs, typically an unmarked list, with the body text is 4 spaces offset from comment marker. Left align variable descriptions based on length of longest variable name. 
+  * Outputs, typically an unmarked list, with the body text is 4 spaces offset from comment marker. Left align variable descriptions based on length of longest variable name. 
+  * Examples are the last section of a heading, always, and are removed from previous sections by a preceding blank like. Each example is encased in a set of block comments %{ %}. No text can be on either the opening or closing lines.
+* Optional Sections:
+  * Optional key/value pairs are typically an unmarked list, with the body text is 4 spaces offset from comment marker. Left align variable descriptions based on length of longest variable name. 
+  * References body text is 4 spaces offset from comment marker
+  * Notes, typically a bulleted list, with the asterisk marker 4 spaces offset from comment marker. The Text is one space offset from that. Individual notes follow the format [Note: XXX - Body] where XXX are the initials of the note's author and Body is the body text of the notes.
+  * History has dates in the format MM/DD/YY offset from the comment marker by 4 spaces, then commenting individual's initials offset by 2 spaces, and the body of the change summary offset by an additional 2 spaces.
+  * See Also body text is 4 spaces offset from comment marker
+
+# Example 'completed' Functions/classes/etc. 
+In case you want additional examples to look through.
+* 
