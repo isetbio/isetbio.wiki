@@ -2,9 +2,7 @@ The scripts in [the _tutorial_ directory](https://github.com/isetbio/isetbio/tre
 
 If you have suggestions about tutorials you would like to see - or that you would like to contribute - please let us know.  
 
-The top level of this wiki, which you can navigate using the **sidebar at the right**, provides general introductions and summaries.  There are links in each of these pages to take you to more detailed examples.
-
-#### Lens object
+The top level of this wiki, which you can navigate using the **sidebar at the right**, provides overviews. At the top of each of those pages you will find links to pages with more detailed examples.
 
 
 ### Cone absorptions
