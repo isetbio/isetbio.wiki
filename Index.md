@@ -5,6 +5,7 @@ An index to the wiki pages with more detail than the sidebar pages.
 * [Getting Started](Getting-Started)
 * [Data types](ISETBIO-Architecture)
    * [Scenes and stimuli](Scenes)
+      * [Scene pages 1](scene-pages)
    * [Retinal image (OI)](Retinal-image)
    * [OI sequences](OI-Sequences)
    * 3D scenes
