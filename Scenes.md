@@ -1,4 +1,4 @@
-More information and examples can be found through the [scene pages](scene-pages).
+See [scene data and methods](scene-pages) for more extensive information.
 
 ***
 
