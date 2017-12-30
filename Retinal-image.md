@@ -1,4 +1,4 @@
-* This is a brief overview. More information and examples can be found in the [retinal image pages](retinal-image-pages).
+* This is a brief overview; for more information see [retinal image pages](retinal-image-pages).
 * A general introduction to the scene structure and functions is in the live script _tls_oiIntroduction.mlx_ and the script 
 [t_oiIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_optics/t_oiIntroduction.m) 
 
