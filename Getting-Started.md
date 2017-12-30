@@ -7,8 +7,7 @@ This page provides brief summaries of the introductions and then link out to mor
 ### Scenes (spectral radiance)
 
 ISETBIO **scenes** [t_sceneIntroduction]
-[This live script](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/tls_sceneIntroduction.mlx) explains how to interact with the scene structure.
-
+[The live script] in /tutorials/t_scene/tls_sceneIntroduction.mlx explains how to interact with the scene structure.
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/sceneIntroduction.png" width="600" height="300">
 </p>
