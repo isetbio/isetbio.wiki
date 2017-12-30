@@ -6,9 +6,13 @@ This page provides brief summaries of the introductions and then link out to mor
 
 ### Scenes (spectral radiance)
 
-ISETBIO **scenes** [t_sceneIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/t_sceneIntroduction.m) 
+ISETBIO **scenes** [t_sceneIntroduction]
+[This live script](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/tls_sceneIntroduction.mlx) explains how to interact with the scene structure.
+![Scene Introduction](images/sceneIntroduction.png)
 
-<a href="https://github.com/isetbio/isetbio/wiki/tutorials/tls_sceneIntroduction.html" target="_blank">Scene Introduction</a>
+<p align="center">
+<img src="https://github.com/isetbio/isetbio/wiki/images/sceneIntroduction.png" width="300" height="300">
+</p>
 
 ### Retinal image (spectral irradiance)
 
