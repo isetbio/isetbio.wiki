@@ -1,5 +1,5 @@
 * This is a brief overview; for more information see [scene data and methods](scene-pages)
-* The live script _tls_sceneIntroduction.mlx_ and script [t_sceneIntroduction.m](t_sceneIntroduction.m) contain more example code.
+* The live script _tls_sceneIntroduction.mlx_ and script [t_sceneIntroduction.m](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/t_sceneIntroduction.m) contain example code.
 
 ***
 
