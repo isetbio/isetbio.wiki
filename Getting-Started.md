@@ -8,10 +8,9 @@ This page provides brief summaries of the introductions and then link out to mor
 
 ISETBIO **scenes** [t_sceneIntroduction]
 [This live script](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/tls_sceneIntroduction.mlx) explains how to interact with the scene structure.
-![Scene Introduction](images/sceneIntroduction.png)
 
 <p align="center">
-<img src="https://github.com/isetbio/isetbio/wiki/images/sceneIntroduction.png" width="300" height="300">
+<img src="https://github.com/isetbio/isetbio/wiki/images/sceneIntroduction.png" width="600" height="300">
 </p>
 
 ### Retinal image (spectral irradiance)
