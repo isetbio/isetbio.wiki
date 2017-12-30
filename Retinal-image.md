@@ -38,7 +38,7 @@ Additional pages here for Zernike polynomial Wavefront parameterization of shift
 
 ## Optical Image Sequences (@oiSequence)
 
-[Retinal image sequences](OI Sequences)
+[Retinal image sequences](OI-Sequences)
 
 
 #### Minor notes
