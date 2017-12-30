@@ -1,6 +1,8 @@
-* [Scene creation](scene-1)
-* [Scene sets and gets](scene-2)
-* [Scene plots](scene-3)
-* There is no sceneCompute
-* [Scene window](scene-5)
+The scene (spectral radiance) structure
+
+* [Scene creation](scene-creation)
+* [Scene sets and gets](scene-setget)
+* [Scene plots](scene-plot)
+* [Scene 3D](scene-3D)
+* [Scene window](scene-window)
 
