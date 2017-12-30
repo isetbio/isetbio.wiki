@@ -6,7 +6,7 @@ This page provides brief summaries of the introductions and then link out to mor
 
 ### Scenes (spectral radiance)
 
-A general introduction to the scene structure and functions is in the live script _tls_sceneIntroduction.mlx_ and the script _t_sceneIntroduction.m_
+A general introduction to the scene structure and functions is in the live script _tls_sceneIntroduction.mlx_ and the script [_t_sceneIntroduction.m_](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/t_sceneIntroduction.m).
 
 More information and examples can be found through the [scene pages](scene-pages).
 
