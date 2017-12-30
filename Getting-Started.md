@@ -6,9 +6,8 @@ This page provides brief summaries of the introductions and then link out to mor
 
 ### Scenes (spectral radiance)
 
-The live script _tls_sceneIntroduction.mlx_ is an introduction to the scene (spectral radiance) structure.
-
-More details are provided from the [scene pages](scene-1).
+For a general introduction to the scene structure and functions, see the live script _tls_sceneIntroduction.mlx_ 
+Additional information is provided in the [scene pages](scene-pages).
 
 ### Retinal image (spectral irradiance)
 
