@@ -5,13 +5,6 @@ If you have suggestions about tutorials you would like to see - or that you woul
 The top level of this wiki, which you can navigate using the sidebar at the right, provides general introductions and summaries.  There are links in each of these pages to take you to more detailed examples.
 
 
-### Retinal image (spectral irradiance)
-
-A general introduction to the scene structure and functions is in the live script _tls_oiIntroduction.mlx_ and the script _t_oiIntroduction.m_
-
-More information and examples can be found through the [retinal image pages](retinal-image-pages).
-
-[t_oiIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_optics/t_oiIntroduction.m) 
 
 #### Lens object
 
