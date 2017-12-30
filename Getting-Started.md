@@ -1,12 +1,12 @@
-A good way to learn about ISETBIO is to work through the Introduction scripts included with the distribution.  These are on your Matlab path after you have installed ISETBIO. There are many more tutorial scripts in the [isetbio/isettools/tutorials](https://github.com/isetbio/isetbio/tree/master/tutorials) directory.
+We include a number of _Introduction_ scripts in the _tutorial_ directory in [isetbio/isettools/tutorials](https://github.com/isetbio/isetbio/tree/master/tutorials).  These scripts illustrate the basic operations for many of the key objects in ISETBIO.  A good place to start learning about how to write your own ISETBIO scripts is to look at these _Introduction_ scripts
 
-If you have suggestions about tutorials you would like to see - or you would like to contribute - please let us know.
+If you have suggestions about tutorials you would like to see - or that you would like to contribute - please let us know.  
 
-The sections below are very brief summaries that link out to more detailed examples.
+This page provides brief summaries of the introductions and then link out to more detailed examples.
 
 ### Scenes (spectral radiance)
 
-[t_sceneIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/t_sceneIntroduction.m) 
+ISETBIO **scenes** [t_sceneIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/t_sceneIntroduction.m) 
 
 ### Retinal image (spectral irradiance)
 
