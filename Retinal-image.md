@@ -36,7 +36,7 @@ Pointer to tutorials in ISET.
 
 Additional pages here for Zernike polynomial Wavefront parameterization of shift invariant linear systems
 
-### Optical Image Sequences (@oiSequence)
+## Optical Image Sequences (@oiSequence)
 
 [Retinal image sequences](OI Sequences)
 
