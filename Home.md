@@ -1,7 +1,7 @@
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/isetbioIcon.png" width="576" height="192">
 </p>
-<summary> The Image System Engineering Toolbox for Biology (ISETBIO) is a Matlab toolbox designed to support vision science calculations. The software tools enable you to compute from the scene radiance (spectral radiance), through the optics (retinal irradiance), eye movements, cone absorptions and photocurrent, and into the retina. We hope to expand the software to model visual responses in thalamus and cortex. </summary>
+The Image System Engineering Toolbox for Biology (ISETBIO) is a Matlab toolbox designed to support vision science calculations. The software tools enable you to compute from the scene radiance (spectral radiance), through the optics (retinal irradiance), eye movements, cone absorptions and photocurrent, and into the retina. We hope to expand the software to model visual responses in thalamus and cortex.
 
 ### Goals
 
