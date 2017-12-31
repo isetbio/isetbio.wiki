@@ -12,7 +12,7 @@ Vision scientists have discovered many facts and developed many precise computat
 We further hope that ISETBIO will be a computational framework that helps specialists in different branches of vision science and engineering explain and share their work. Specialists working on one part of the system - say optics - can contribute code that can be used by people who are expert in a different part of the system - say the retina.  By placing the knowledge of the vision science fields in a unified software framework, we believe that vision scientists will be able to better see 
 
 <p align="center">
-<img src="https://github.com/isetbio/isetbio/wiki/images/bigPicture.jpg" width="576" height="192"> The big picture
+<img src="https://github.com/isetbio/isetbio/wiki/images/bigPicture.jpg" width="192" height="192"> The big picture
 </p>
 
 ### Limitations
