@@ -1,4 +1,4 @@
-The oiSequence class is designed to represent simple, dynamic stimuli as are found in many psychophysical experiments. The oiSequence represents the dynamic stimulus efficiently.  The oiSequence works with the cone mosaic computations, including eye movements
+<summary> The oiSequence class represents dynamic stimuli that are used in many psychophysical experiments. The oiSequence works with the cone mosaic computations, including eye movements. </summary>
 
 ## The oiSequence object
 ### Creating 
