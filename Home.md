@@ -9,7 +9,11 @@ The Image System Engineering Toolbox for Biology (ISETBIO) is a Matlab toolbox t
 Vision scientists have discovered many facts and developed many precise computations that characterize critical steps in vision. Some of these computations are complex and require access to numerical tables (e.g., color-matching, optical wavefront aberrations).  ISETBIO provides many computations and the necessary numerical data to perform these calculations.  We aim to provide the information in a convenient and extensible format so that investigators can both use and extend vision science. We hope this code helps to develop new biological insights and theoretical ideas.
 
 #### Communicating across fields
-We further hope that ISETBIO will be a computational framework that helps specialists in different branches of vision science and engineering explain and share their work. Specialists working on one part of the system - say optics - can contribute code that can be used by people who are expert in a different part of the system - say the retina.  By placing the knowledge of the vision science fields in a unified software framework, we believe that vision scientists will be able to better see ![The Big Picture](images/bigPicture.jpg).
+We further hope that ISETBIO will be a computational framework that helps specialists in different branches of vision science and engineering explain and share their work. Specialists working on one part of the system - say optics - can contribute code that can be used by people who are expert in a different part of the system - say the retina.  By placing the knowledge of the vision science fields in a unified software framework, we believe that vision scientists will be able to better see 
+
+<p align="center">
+<img src="https://github.com/isetbio/isetbio/wiki/images/bigPicture.jpg" width="576" height="192"> The big picture
+</p>
 
 ### Limitations
 This project is based on the idea that computational models that are approximately right and exist are preferable to models that are perfect and do not exist. We hope that our colleagues and students accept that a specific computation that implements our best current understanding is better than no computation. To support this approach, it is important to specify the domain over which the calculations have been checked and to give some sense of the accuracy of the model over that domain. We try to indicate the stimulus compliance range and precision of computations, as best we can, throughout the code and in the documentation.
