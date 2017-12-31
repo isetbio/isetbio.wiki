@@ -2,6 +2,10 @@
 
 ![Contrast modulating harmonic](images/oisHarmonic.gif)
 
+<p align="center">
+<img src="https://github.com/isetbio/isetbio/wiki/images/oisHarmonic.gif" width="200" height="200">
+</p>
+
 ## The oiSequence object
 ### Creating 
 
