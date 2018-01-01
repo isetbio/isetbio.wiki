@@ -1,4 +1,4 @@
-* For more deails see [scene data and methods](scene-pages)
+* For more information see [scene data and methods](scene-pages)
 * The live script **tls_sceneIntroduction.mlx** and script [t_sceneIntroduction.m](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/t_sceneIntroduction.m) contain example code.
 ***
 
