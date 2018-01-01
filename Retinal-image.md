@@ -1,7 +1,6 @@
-* For more information see [retinal image data and functions](retinal-image-pages).
 * A general introduction to the scene structure and functions is in the live script _tls_oiIntroduction.mlx_ and the script 
 [t_oiIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_optics/t_oiIntroduction.m) 
-
+* For more information see [retinal image data and functions](retinal-image-pages).
 ***
 
 ISETBIO represents the image incident at the retinal surface (the spectral irradiance image) in a structure. The code  typically refers to the retinal image as the **optical image(oi)**, because of the historical roots of ISETBIO.  
