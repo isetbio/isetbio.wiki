@@ -5,7 +5,7 @@
 <summary> The oiSequence class was created to represent certain simple stimuli that are used in psychophysical and physiological experiments. The oiSequence is an input to the cone mosaic compute method. </summary>
 
 ## The oiSequence
-Many psychophysical stimuli are created by combining weighted sums of two fixed stimuli.  We can represent such stimuli compactly with two retinal images (oi) and a time series of weights that describe how to combine the images. The oiSequence refers to the two retinal images as oiFixed and oiModulated; the time series of weights is the modulation function. One more variable, the sampleTimeSeries, defines the time when we apply each modulation weight.
+Many psychophysical stimuli are created by combining weighted sums of two fixed stimuli.  We can represent such stimuli compactly with two retinal images (oi) and a time series of weights that describe how to combine the images. We call the two retinal images oiFixed and oiModulated; the time series of weights is the modulation function. One more variable, the sampleTimeSeries, defines the time when we apply each modulation weight.
 
 For example, the oiFixed might be a steady background and the oiModulated might be a Gabor patch (Gaussian-enveloped harmonic). The modulation might be a set of Gaussian weights that increase and decrease over time.  As the weights rise from 0 to a peak and back to 0, the stimulus is a blend that is first dominated by the fixed background, then the Gabor, and then the background.  This blending controls the contrast of the stimulus
 <p align="center">
@@ -17,11 +17,10 @@ Here is the appearance of such a stimulus
 <img src="https://github.com/isetbio/isetbio/wiki/images/oisHarmonic.gif" width="64" height="64">
 </p>
 
-It is also possible to combine the two stimuli using a weighted addition ('add'), as in
+A oiSequence for the case in which the background is fixed and a second stimulus is added can also be specified. In that case, the composition is 'add', while in the previous case it is 'blend'. 
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/sum.gif">
 </p>
-A stimulus in which the background is fixed and a second stimulus is superimposed can be represented this way.
 
 ### An example
 This code generates an achromatic Gabor stimulus.  It calculates the scenes using the sceneCreate function.
