@@ -1,7 +1,7 @@
 In the interest of uniformity within the code and an ease of understanding, we have been undertaking efforts to standardize the Formatting and style of headers within the isetbio scope. This page will be dedicated to the efforts of sharing the agreed-upon stylistic decisions and core tenets, some examples, and answering questions about formatting. 
 
 # Required Headings
-### These sections were determined to be necessary for understanding the functions as they were written.
+### These sections are intended to clarify the purpose of functions and how to use them.
 * **Short Description** - 
 This is a one-line (<75 character) quick summary of the function's general purpose
 * **Syntax** - 
