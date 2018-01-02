@@ -75,5 +75,17 @@ cmosaic.integrationTime = integrationTime;
 cmosaic.setSizeToFOV(fov);
 cmosaic.emGenSequence(ois.length);
 cmosaic.compute(ois);
-cmosaic.window;
 ```
+This generates a mean cone absorption image that can be shown in the window
+
+    cmosaic.window;
+
+<p align="center">
+<img src="https://github.com/isetbio/isetbio/wiki/images/oiSequence-Gabor.png" width="430" height="294">
+</p>
+
+And a spatial pattern of L-cone absorptions (with Poisson noise and eye movements)
+
+<p align="center">
+<img src="https://github.com/isetbio/isetbio/wiki/images/Lcones-Gabor.png" width="337" height="185">
+</p>
