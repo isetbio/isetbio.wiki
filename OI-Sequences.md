@@ -19,10 +19,45 @@ This example implements a 'blend' of the oiFixed and the oiModulated.  It is als
 </p>
 Any stimulus in which there is a fixed background and stimulus flashed onto that background can be represented this way.
 
-### Creating 
 The tutorial [t_oisCreate.m](https://github.com/isetbio/isetbio/blob/master/tutorials/t_oisequences/t_oisCreate.m) shows how to make various simple oiSequences using the oisCreate function. 
 
 ### An example
+This code generates an achromatic Gabor stimulus.  It works by first calculating the Gabor patches using the sceneCreate function.  In this example, we create one scene with the Gabor at full contrast and a matching scene that has zero contrast.
+```
+scene = cell(1,2);
+tparams(2) = harmonicP;
+tparams(2).freq = 4;
+tparams(2).GaborFlag = 0.2;
+tparams(1) = tparams(2);
+tparams(1).contrast = 0;
+
+% Create the harmonic scenes
+for ii=1:2
+    scene{ii} = sceneCreate('harmonic',tparams(ii),wave);
+end
+```
+Now, we compute the oiFixed and oiModulated from the two scenes
+```
+% Compute optical images from the scene
+OIs = cell(1, 2);
+for ii = 1:2
+    OIs{ii} = oiCompute(oi,scene{ii});
+end
+```
+We are ready to create the sample times and the modulation function, which is a Gaussian
+```
+sampleTimes = 0.001*((1:length(modulation))-1);
+modulation = ieScale(fspecial('gaussian',[1,50],10),0,.5);
+ois = oiSequence(OIs{1}, OIs{2}, sampleTimes, modulation, ...
+    'composition', 'blend');
+```
+You can visualize the result with this plotting function
+
+    ois.visualize('movie illuminance');
+
+You can see a montage of the individual frames this way
+
+    ois.visualize('montage');
 
 ## Computation
 
