@@ -2,8 +2,7 @@
 * The tutorial [t_oisCreate.m](https://github.com/isetbio/isetbio/blob/master/tutorials/t_oisequences/t_oisCreate.m) shows a simple way to make certain oiSequences using the oisCreate function, a higher level entry to oiSequence. 
 ***
 
-<summary> The oiSequence class was created to represent certain simple stimuli, mainly those that are used in psychophysical experiments. The oiSequence is an input to the cone mosaic compute method. </summary>
-
+<summary> The oiSequence class was created to represent certain simple stimuli that are used in psychophysical and physiological experiments. The oiSequence is an input to the cone mosaic compute method. </summary>
 
 ## The oiSequence
 Many psychophysical stimuli are created by combining weighted sums of two fixed stimuli.  We can represent such stimuli compactly with two retinal images (oi) and a time series of weights that describe how to combine the images. The oiSequence refers to the two retinal images as oiFixed and oiModulated; the time series of weights is the modulation function. One more variable, the sampleTimeSeries, defines the time when we apply each modulation weight.
