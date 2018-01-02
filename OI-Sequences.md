@@ -50,9 +50,10 @@ for ii = 1:2
     OIs{ii} = oiCompute(oi,scene{ii});
 end
 ```
-We are ready to create the sample times and the modulation function, which is a Gaussian
+We are ready to create the sample times, one frame every 10 ms, and the modulation function, which is a Gaussian with 50 steps.  Hence, the whole sequence is 10*50 ms (half a second).
 ```
-sampleTimes = 0.001*((1:length(modulation))-1);
+integrationTime = 0.010;
+sampleTimes = ((1:length(modulation))-1)*integrationTime;
 modulation = ieScale(fspecial('gaussian',[1,50],10),0,.5);
 ois = oiSequence(OIs{1}, OIs{2}, sampleTimes, modulation, ...
     'composition', 'blend');
@@ -66,7 +67,13 @@ You can see a montage of the individual frames this way
     ois.visualize('montage');
 
 ## Computation
-
-### Calculating
-
-### Vernier example
+The oiSequence is an input to the cone mosaic compute method.  For example, this code creates a cone mosaic with a 1 deg field of view and the same 10 ms integration time.  We generate some eye movements for the length of the stimulus.  And then we compute the cone absorptions.
+```
+fov = 1;
+cmosaic = coneMosaic;
+cmosaic.integrationTime = integrationTime;
+cmosaic.setSizeToFOV(fov);
+cmosaic.emGenSequence(ois.length);
+cmosaic.compute(ois);
+cmosaic.window;
+```
