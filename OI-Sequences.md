@@ -22,18 +22,22 @@ Any stimulus in which there is a fixed background and stimulus flashed onto that
 The tutorial [t_oisCreate.m](https://github.com/isetbio/isetbio/blob/master/tutorials/t_oisequences/t_oisCreate.m) shows how to make various simple oiSequences using the oisCreate function. 
 
 ### An example
-This code generates an achromatic Gabor stimulus.  It works by first calculating the Gabor patches using the sceneCreate function.  In this example, we create one scene with the Gabor at full contrast and a matching scene that has zero contrast.
+This code generates an achromatic Gabor stimulus.  It calculates the scenes using the sceneCreate function.
 ```
-scene = cell(1,2);
+scene = cell(1,2);  % Two scenes, for oiFixed and oiModulated
+
+% oiModulated harmonic parameters
 tparams(2) = harmonicP;
 tparams(2).freq = 4;
 tparams(2).GaborFlag = 0.2;
+
+% oiFixed has the same parameters, but zero contrast
 tparams(1) = tparams(2);
 tparams(1).contrast = 0;
 
 % Create the harmonic scenes
 for ii=1:2
-    scene{ii} = sceneCreate('harmonic',tparams(ii),wave);
+    scene{ii} = sceneCreate('harmonic',tparams(ii));
 end
 ```
 Now, we compute the oiFixed and oiModulated from the two scenes
