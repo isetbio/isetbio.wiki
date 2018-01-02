@@ -45,6 +45,7 @@ Now, we compute the oiFixed and oiModulated from the two scenes
 ```
 % Compute optical images from the scene
 OIs = cell(1, 2);
+oi = oiCreate;
 for ii = 1:2
     OIs{ii} = oiCompute(oi,scene{ii});
 end
