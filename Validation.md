@@ -11,7 +11,7 @@ We also check the results of certain calculations with respect to previous runs 
 
 To run UnitTest-based validations
 
-* Clone the [RemoteDataToolbox repository](https://github.com/isetbio/RemoteDataToolbox.git/wiki), and it it to your Matlab path.  
+* Clone the [RemoteDataToolbox repository](https://github.com/isetbio/RemoteDataToolbox.git), and it it to your Matlab path.  
 
 * Clone the [UnitTestToolbox repository](https://github.com/isetbio/UnitTestToolbox.git), and it it to your Matlab path
 
