@@ -3,9 +3,9 @@ The validation code is used to make sure
 * the physical calculations are correct, and 
 * additions or changes to the code do not introduce errors or (even worse) inaccuracies in existing calculations. 
 
-To achieve these goals, the ISETBIO validation functions (ieValid*) check certain calculations against first principles (e.g., diffraction), against other code that performs the same calculations  (e.g. Psychophysics Toolbox). 
+To achieve these goals, the ISETBIO validation functions (ieValid*) check certain calculations against first principles (e.g., diffraction) and against independent code that performs the same calculations (e.g. Psychophysics Toolbox). 
 
-We also run certain calculations repeatedly, checking the answers against previous results that are stored on Remote Data site.  We store such results when we believe the routine is functioning correctly.
+We also check the results of certain calculations with respect to previous runs of that calculation.  The previous runs are stored on the Remote Data site. We store such results when we believe the routine is functioning correctly.
 
 ## Configuration
 
