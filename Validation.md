@@ -11,27 +11,27 @@ We also check the results of certain calculations with respect to previous runs 
 
 To run UnitTest-based validations
 
-* Clone the [UnitTestToolbox repository](https://github.com/isetbio/UnitTestToolbox.git)
-* Make sure the UnitTestToolbox location is added to your Matlab path
+* Clone the [UnitTestToolbox repository](https://github.com/isetbio/UnitTestToolbox.git), and it it to your Matlab path
+* Clone the [RemoteDataToolbox repository](https://github.com/isetbio/RemoteDataToolbox.git), and it it to your Matlab path
 * Modify and execute `ieValidatePreferences.m` in the `validation` sub-directory. 
-  * Typically, this file needs to be executed only once.
-  * The settings (paths) may need to be adjusted for you; but often not 
+  * The settings (paths) in ieValidatePreferences may need to be adjusted; but often not 
+  * Typically, ieValidatePreferences only needs to be executed once.
 
 ## Running validation tests
 
-Once you have ISETBIO and the UnitTestToolbox on your path, you can run the full validation suite with the script 
+With ISETBIO and the UnitTestToolbox on your path, you can run the full validation suite with the script 
 
     ieValidateFullAll
 
-This will take some time to run (go get a cup of coffee or plan your next vacation while it completes).
+This can take some time (10 min) to run. Perhaps you would enjoy a cup of coffee or some time to plan your next vacation while it completes.
 
-To run specific scripts, use 
+To run individual validation scripts, use 
 
     ieValidateFullOne
 
-This will provide a menu of the available scripts and allow you to select one to run.
+This routine lists the available validation scripts and asks you to select one to run.  If you are debugging an issue, you can set a break point within that validation script and use this function to track the error.
 
-The full dataset is too large to be included with the distribution and are stored on the Remote Data site.
+The full validation dataset is too large to include with the distribution in GitHub.  So, we store the dataset on the Remote Data site.
 
 ##  Remote Data 
 
