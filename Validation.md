@@ -18,7 +18,7 @@ rd.openBrowser
 ```
 
 * Clone the [UnitTestToolbox repository](https://github.com/isetbio/UnitTestToolbox.git), and it it to your Matlab path
-* Modify and execute `ieValidatePreferences.m` in the `validation` sub-directory. 
+* Modify and execute `ieValidatePreferences.m` in the validation sub-directory. 
   * The settings (paths) in ieValidatePreferences may need to be adjusted; but often not 
   * Typically, ieValidatePreferences only needs to be executed once.
 
