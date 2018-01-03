@@ -6,7 +6,9 @@ To run UnitTest-based validations
 
 * Clone the [UnitTestToolbox repository](https://github.com/isetbio/UnitTestToolbox.git)
 * Make sure the UnitTestToolbox location is added to your Matlab path
-* Execute `ieSetIsetbioPreferencesTemplate().m`, which is found in the `$isetbioRootPath` directory. Typically, this file needs to be executed only once.
+* Modify and execute `ieValidatePreferences.m` in the `validation` sub-directory. 
+  * Typically, this file needs to be executed only once.
+  * The settings (paths) may need to be adjusted for you; but often not 
 
 ## Running validation tests
 
