@@ -1,4 +1,11 @@
-The purpose of our validation code is to (a) make sure that our physical calculations are correct, and (b) to provide tools that make sure any future additions or changes to the code do not introduce errors or (even worse) inaccuracies in existing calculations. To achieve these goals, the ISETBIO validation scripts check the results of certain calculations against first principles (e.g., diffraction), against other code that performs the same calculations  (e.g. Psychophysics Toolbox), or against a stored version of what the routine returned at a point we were reasonably confident that it was giving the correct answer. We also run certain calculations repeatedly and check the answers against previous results that are stored on Remote Data site.
+The validation code is used to make sure
+
+* the physical calculations are correct, and 
+* additions or changes to the code do not introduce errors or (even worse) inaccuracies in existing calculations. 
+
+To achieve these goals, the ISETBIO validation functions (ieValid*) check certain calculations against first principles (e.g., diffraction), against other code that performs the same calculations  (e.g. Psychophysics Toolbox). 
+
+We also run certain calculations repeatedly, checking the answers against previous results that are stored on Remote Data site.  We store such results when we believe the routine is functioning correctly.
 
 ## Configuration
 
