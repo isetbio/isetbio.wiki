@@ -21,9 +21,8 @@ You can test that the RemoteDataToolbox is properly installed by running
 
 * Clone the [UnitTestToolbox repository](https://github.com/isetbio/UnitTestToolbox.git), and add it to your Matlab path
 * Modify and execute `isetbioLocalHookTemplate.m` in the configuration sub-directory. 
-  * The settings (paths) in ieValidatePreferences may need to be adjusted; but often they will just work for you.
-  * Typically, ieValidatePreferences only needs to be executed once as it uses Matlab's setpref/getpref mechanism to store the required information on your system.
-
+  * The settings (paths) in isetbioLocalHookTemplate may need to be adjusted; but often they will just work for you.
+  * Typically, isetbioLocalHookTemplate only needs to be executed once as it uses Matlab's setpref/getpref mechanism to store the required information on your system.
 
 ## Validation tests
 
