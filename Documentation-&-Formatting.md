@@ -2,7 +2,7 @@ Several members of the ISETBIO team are fans of Don Knuth's concept of [Literate
 
 To support this objective, we adopt certain formatting and style of headers within the ISETBIO scope. 
 * **Required Headings** - We describe the function's goal (in English!) and the function syntax. We aim to include appropriate references to the original literature.
-* **Examples** - We include short fully executable examples of how the function is used.  These are placed in an (optional) Examples section of the code after the Required Headings. The developers often return to view these examples, and we believe the examples will be useful to others. The Required Headings indicates indicate whether the code contains such examples.
+* **Examples** - We try include short fully executable examples of how the function is used in block comments at the top of the source code.  These are placed in an (optional) Examples section of the code after the Required Headings. The developers often return to view these examples, which may be selected and executed from the Matlab editor, and we believe the examples will be useful to others. The Required Headings indicates indicate whether the code contains such examples.
 
 # Required Headings
 ### These sections are intended to clarify the purpose of functions and how to use them.
