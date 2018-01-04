@@ -1,4 +1,8 @@
-In the interest of uniformity within the code and an ease of understanding, we have been undertaking efforts to standardize the Formatting and style of headers within the isetbio scope. This page will be dedicated to the efforts of sharing the agreed-upon stylistic decisions and core tenets, some examples, and answering questions about formatting. 
+Several members of the ISETBIO team are fans of Don Knut's concept of [Literate Programming](https://en.wikipedia.org/wiki/Literate_programming). The code here does not fully meet those goals, which are aspirational. But as we write our code we have that paradigm in mind.
+
+To support this objective, we adopt certain formatting and style of headers within the ISETBIO scope. 
+* **Required Headings** - We describe the function's goal (in English!) and the function syntax. We aim to include appropriate references to the original literature.
+* **Examples** - We include short fully executable examples of how the function is used.  These are placed in an (optional) Examples section of the code after the Required Headings. The developers often return to view these examples, and we believe the examples will be useful to others. The Required Headings indicates indicate whether the code contains such examples.
 
 # Required Headings
 ### These sections are intended to clarify the purpose of functions and how to use them.
@@ -15,7 +19,7 @@ A list of all of the outputs of the function, as well as explanations to what th
 * **Optional key/value pairs** - 
 This section is for optional variables and/or key/value pairs, and follows the same guidelines as the inputs and outputs sections (4 spaces indented, etc...). If there are no pairs, use "None." please. The keys will be encapsulated in single quotes and the explanation of the keys should contain the expected value's type. e.g. 'myKey' - String describing what the key unlocks. Possible values are 'house', 'office', 'garage'. Default is 'house'
 
-Example showcasing all of the required headings:
+Example with the required headings:
 
     function myRes = calcDiff(var1, secondVar, signAgnostic)
         % Return the difference of the provided variables
@@ -44,8 +48,19 @@ Example showcasing all of the required headings:
         % Optional key/value pairs:
         %    None.
         %
+        % Examples are included within the code.
+        %
 
     end
+
+# Examples
+Many of the functions have an extensive set of examples of actual functioning uses of the function. Examples are encapsulated in block comments, as shown in the example noting the format of the Optional Headings. Written using this block comment format, the examples can be run by a copy-and-paste directly from the code.  
+
+The Examples section is separated from the rest of the sections by a preceding blank line. For this reason, the Examples do not show up immediately in help or doc calls. We made this decision because the examples can be lengthy and not all of them are immediately helpful to the function's significance.  
+
+Examples are the last section of a heading, always, and are removed from previous sections by a preceding blank like. Each example is encased in a set of block comments %{ %}. No text can be on either the opening or closing lines. Please remember to comment in the notes (or description section, if notes section does not exist) that there are examples.
+
+Please also include a line in the notes section (or description, if there is no notes section) along the lines of "The source contains executable examples of usage, type edit Foo.m to access these." with Foo.m being the function/file name.
 
 # Optional Headings
 These headings are nice to have, but not required.
@@ -57,10 +72,9 @@ This is one location to list known issues, complications, or shortcomings of exi
 This section records a running change of who edited your file, when, and with a small summary of the changes made. The format is The comment marker, 4 spaces, the date in MM/DD/YY, two spaces, the initial(s) of the editors, two spaces, and the change summary. This section is also separated from the rest of the header like the examples section (with a line of white space). This section would be placed before the examples section.
 * **See Also** - 
 This section is for references to other MATLAB functions/classes by name. The spacing for this section is 3 spaces after the comment marker. This would be the final section in the main body of the header.
-* **Examples** - 
-One or more examples of actual functioning uses of the function. This section is separated from the rest of the sections by a preceding blank line. This is so that the examples do not show up immediately in help or doc calls, as some of them can end up quite lengthy. Examples are encapsulated in block comments, as shown in the example below for those unfamiliar with the practice. If you are including examples, please also include a line in the notes section (or description, if there is no notes section) along the lines of "The source contains executable examples of usage, type edit Foo.m to access these." with Foo.m being the function/file name.
 
-An example including some of the optional sections:
+
+An example including optional sections:
 ```
      function myRes = calcDiff(var1, secondVar, signAgnostic)
          % Return the difference of the provided variables
@@ -89,6 +103,8 @@ An example including some of the optional sections:
          % Optional key/value pairs:
          %    None.
          %
+         % Examples are included within the code.
+         %
          % Notes:
          %    * [Note: JNM - This is my example note] <- format for within
          %      body of function/class too!
@@ -107,10 +123,10 @@ An example including some of the optional sections:
 
          % Examples:
          %{
-             myDiff1 = calcDiff(4,5,0)  % returns -1
+             myDiff1 = calcDiff(4,5,false)  % returns -1
          %}
          %{
-             myDiff2 = calcDiff(4,5,1)  % returns 1
+             myDiff2 = calcDiff(4,5,true)  % returns 1
          %}
 
     end
@@ -131,8 +147,4 @@ An example including some of the optional sections:
   * Notes, typically a bulleted list, with the asterisk marker 4 spaces offset from comment marker. The Text is one space offset from that. Individual notes follow the format [Note: XXX - Body] where XXX are the initials of the note's author and Body is the body text of the notes.
   * History has dates in the format MM/DD/YY offset from the comment marker by 4 spaces, then commenting individual's initials offset by 2 spaces, and the body of the change summary offset by an additional 2 spaces.
   * See Also body text is 4 spaces offset from comment marker
-  * Examples are the last section of a heading, always, and are removed from previous sections by a preceding blank like. Each example is encased in a set of block comments %{ %}. No text can be on either the opening or closing lines. Please remember to comment in the notes (or description section, if notes section does not exist) that there are examples.
-
-# Example 'completed' Functions/classes/etc. 
-In case you want additional examples to look through.
-* 
+  
