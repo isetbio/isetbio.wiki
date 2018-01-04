@@ -25,7 +25,7 @@ You can test that the RemoteDataToolbox is properly installed by running
   * Typically, ieValidatePreferences only needs to be executed once.
 
 
-## Running validation tests
+## Validation tests
 
 To can run the core full validation suite you can invoke
 
