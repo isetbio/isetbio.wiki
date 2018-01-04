@@ -15,7 +15,7 @@ Downloading a zipped copy of the distribution (see Download ZIP button on gitHub
 
 If you are comfortable with git, and you want to develop extensively, you might fork the repository.  You can still pull from our repository to stay in sync with our developing code, and when you have suggestions about changes you can submit pull requests.
 
-If you use the [Toolbox Toolbox](https://github.com/toolboxhub/ToolboxToolbox), just type tbUse('isetbio') at the Matlab prompt to install and configure isetbio as with the Remote Data Toolbox and Unit Test Toolbox.
+If you use the [Toolbox Toolbox](https://github.com/toolboxhub/ToolboxToolbox), just type tbUse('isetbio') at the Matlab prompt to install and configure isetbio as with the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox) and [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox).
 
 ## Related toolboxes
 
@@ -23,4 +23,3 @@ If you use the [Toolbox Toolbox](https://github.com/toolboxhub/ToolboxToolbox), 
 * [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox). Needed to access data stored on a Cloud (AWS) storage.
 * [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox). Needed to run the validation code, which downloads validation data from the Cloud site.
 * [Toolbox Toolbox](https://github.com/toolboxhub/ToolboxToolbox). A package manager for Matlab. If you download and install this, then you can install and configure isetbio simply by typing tbUse('isetbio') at the Matlab prompt.
-
