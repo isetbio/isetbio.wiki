@@ -58,7 +58,8 @@ This section records a running change of who edited your file, when, and with a 
 * **See Also** - 
 This section is for references to other MATLAB functions/classes by name. The spacing for this section is 3 spaces after the comment marker. This would be the final section in the main body of the header.
 * **Examples** - 
-One or more examples of actual functioning uses of the function. This section is separated from the rest of the sections by a preceding blank line. This is so that the examples do not show up immediately in help or doc calls, as some of them can end up quite lengthy. Examples are encapsulated in block comments, as shown in the example below for those unfamiliar with the practice. 
+One or more examples of actual functioning uses of the function. This section is separated from the rest of the sections by a preceding blank line. This is so that the examples do not show up immediately in help or doc calls, as some of them can end up quite lengthy. Examples are encapsulated in block comments, as shown in the example below for those unfamiliar with the practice. If you are including examples, please also include a line in the notes section (or description, if there is no notes section) along the lines of "The source contains executable examples of usage, type edit Foo.m to access these." with Foo.m being the function/file name.
+
 An example including some of the optional sections:
 ```
      function myRes = calcDiff(var1, secondVar, signAgnostic)
