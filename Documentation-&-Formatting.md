@@ -1,4 +1,4 @@
-Several members of the ISETBIO team are fans of Don Knut's concept of [Literate Programming](https://en.wikipedia.org/wiki/Literate_programming). The code here does not fully meet those goals, which are aspirational. But as we write our code we have that paradigm in mind.
+Several members of the ISETBIO team are fans of Don Knuth's concept of [Literate Programming](https://en.wikipedia.org/wiki/Literate_programming). The code here does not fully meet those goals, which are aspirational. But as we write our code we have that paradigm in mind.
 
 To support this objective, we adopt certain formatting and style of headers within the ISETBIO scope. 
 * **Required Headings** - We describe the function's goal (in English!) and the function syntax. We aim to include appropriate references to the original literature.
