@@ -27,7 +27,7 @@ You can test that the RemoteDataToolbox is properly installed by running
 
 ## Validation tests
 
-To can run the core full validation suite you can invoke
+To run the core full validation suite you can invoke
 
     ieValidateFullAll
 
@@ -38,6 +38,8 @@ If one of the scripts fails and you would like to explore why, you can run
     ieValidateFullOne
 
 This routine prints a list of the validation scripts and asks you to select one.  You can set a break point within that script to debug the problem.
+
+Note, however, that ieValidateFullAll and ieValidateFullOne trap errors, so that if the script is actually failing to execute (a rare circumstance, we hope), you may want to simply run the problematic script directly from the command line.  This will not check against the stored validation data, but will show you the typical Matlab printout when an error occurs.
 
 
 
