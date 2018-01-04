@@ -54,13 +54,13 @@ Example with the required headings:
     end
 
 # Examples
-Many of the functions have an extensive set of examples of actual functioning uses of the function. Examples are encapsulated in block comments, as shown in the example noting the format of the Optional Headings. Written using this block comment format, the examples can be run by a copy-and-paste directly from the code.  
+Many of the functions have an extensive set of examples of actual functioning uses of the function. Examples are encapsulated in block comments, as shown below where we illustrate the format of the Optional Headings. Written using this block comment format, the examples can be run by a copy-and-paste directly from the code.  
 
 The Examples section is separated from the rest of the sections by a preceding blank line. For this reason, the Examples do not show up immediately in help or doc calls. We made this decision because the examples can be lengthy and not all of them are immediately helpful to the function's significance.  
 
 Examples are the last section of a heading, always, and are removed from previous sections by a preceding blank like. Each example is encased in a set of block comments %{ %}. No text can be on either the opening or closing lines.
 
-Please remember to comment at the end of the header (see above) that there are examples, if there are.
+Please remember to comment at the end of the Required Headings (see above) that there are examples, if there are.
 
 # Optional Headings
 These headings are nice to have, but not required.
