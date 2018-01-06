@@ -1,5 +1,5 @@
 * We describe the oiSequence concept.
-* The tutorial [t_oisCreate.m](https://github.com/isetbio/isetbio/blob/master/tutorials/t_oisequences/t_oisCreate.m) shows a simple way to make certain oiSequences using the oisCreate function, a higher level entry to oiSequence. 
+* The tutorial [t_oisCreate.m](https://github.com/isetbio/isetbio/blob/master/tutorials/t_oisequences/t_oisCreate.m) shows a simple way to make certain oiSequences using the oisCreate function, a gateway to oiSequence. 
 ***
 
 <summary> The oiSequence class was created to represent certain simple stimuli that are used in psychophysical and physiological experiments. The oiSequence is an input to the cone mosaic compute method. </summary>
