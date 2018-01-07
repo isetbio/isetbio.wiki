@@ -34,7 +34,9 @@ wave = displayGet(dsp,'wave');
 vcNewGraphWin; plot(wave,spd); grid on
 xlabel('Wave (nm)'); ylabel('Relative energy')
 ```
-
+<p align="center">
+<img src="https://github.com/isetbio/isetbio/wiki/images/coneIsolatingSPD.png" width="500" height="362">
+</p>
 ### Confirming cone isolation
 
 ```
