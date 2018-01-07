@@ -54,3 +54,19 @@ id =
    -0.0000    0.4034    0.0000
          0   -0.0000    1.0000
 ```
+### Cone contrast
+The function 'humanConeContrast' uses the display information to calculate the cone contrast given this display. The code that computes the contrast is
+```
+dsp   = displayCreate;                        % Display information
+wave  = displayGet(dsp,'wave');
+bgSPD = displayGet(dsp,'spd')*0.5*ones(3,1);  % SPD of the gray background
+[~,sigSPD]   = humanConeIsolating(dsp);       % SPD of the cone isolating signals
+coneContrast = humanConeContrast(sigSPD, bgSPD, wave,'energy')
+coneContrast =
+
+    0.1813   -0.0000    0.0000
+   -0.0000    0.2125    0.0000
+         0   -0.0000    0.9144
+```
+For this display, which has a wide gamut, it appears that we can achieve a high cone contrast (around 20%) for the L and M cones and 90% for the S-cones.  Those are bigger numbers than back in the CRT days.  
+
