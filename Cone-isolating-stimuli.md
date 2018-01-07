@@ -28,7 +28,7 @@ The humanConeIsolating function returns values with a peak of 0.5 in each column
 
 ### The display SPD for cone isolation
 
-These are the spectral power distributions of the three cone-isolating directions
+These are the spectral power distributions of the three cone-isolating directions.
 ```
 wave = displayGet(dsp,'wave');
 vcNewGraphWin; plot(wave,spd); grid on
@@ -37,6 +37,9 @@ xlabel('Wave (nm)'); ylabel('Relative energy')
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/coneIsolatingSPD.png" width="500" height="362">
 </p>
+
+These values are both positive and negative, and they are intended to be added into the steady gray background (0.5,0.5,0.5) of the display.  The Apple LCD has a particularly long red primary.  Consequently, the amplitude of that primary is relatively high compared to the green primary that balances it.  The blue primary dominates, of course, for the S-cone isolating case.
+
 ### Confirming cone isolation
 
 ```
