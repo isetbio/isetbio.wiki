@@ -1,6 +1,10 @@
 # Introduction
 
-Much of the isetbio codebase is in the form of functions.  This page describes how we document those.  More specifically, we adopt certain formatting and style of the header comment for functions within the ISETBIO scope. The header comment has both required and optional headings.  We also try include short fully executable examples of how the function is used in block comments at the top of the source code.  These are placed in an (optional) Examples section of the code after the Required Headings. The developers often return to view these examples, which may be selected and executed from the Matlab editor, and we believe the examples will be useful to others. The Required Headings indicates indicate whether the code contains such examples.
+Much of the isetbio codebase is in the form of functions.  This page describes how we document those.
+
+See [Documentation & Formatting](Documentation-&-Formatting) for links to documentation of other code file types (objects, methods, tutorials, etc.)
+
+For functions, we adopt certain formatting and style of the header comment for functions within the ISETBIO scope. The header comment has both required and optional headings.  We also try include short fully executable examples of how the function is used in block comments at the top of the source code.  These are placed in an (optional) Examples section of the code after the Required Headings. The developers often return to view these examples, which may be selected and executed from the Matlab editor, and we believe the examples will be useful to others. The Required Headings indicates indicate whether the code contains such examples.
 
 # Required Headings in Header Comment
 ### These headings and their content are intended to clarify the purpose of functions and how to use them.
