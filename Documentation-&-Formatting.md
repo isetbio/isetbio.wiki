@@ -2,4 +2,4 @@ Several members of the ISETBIO team are fans of Don Knuth's concept of [Literate
 
 Our documenation standards vary with the type of code file being documented.
 
-* [Functions](https://www.mathworks.com/products/statistics/)
+* [Functions](Documentation-&-Formatting:-Functions)
