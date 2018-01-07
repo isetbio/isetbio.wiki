@@ -72,7 +72,7 @@ This section records a running change of who edited your file, when, and with a 
 This section is for references to other MATLAB functions/classes by name. The spacing for this section is 3 spaces after the comment marker. This would be the final section in the main body of the header.
 
 
-An example including optional sections:
+An example header comment including optional headings:
 ```
      function myRes = calcDiff(var1, secondVar, signAgnostic)
          % Return the difference of the provided variables
