@@ -6,6 +6,7 @@
    * [Compute methods](Compute-overview)
    * [Time](Time)
 * [Scenes and stimuli](Scenes)
+   * [Displays](Display-models)
    * [Cone isolation](Cone-isolating-stimuli)
 * [Retinal image (OI)](Retinal-image)
    * [Human optics](Human-optics)
