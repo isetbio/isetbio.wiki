@@ -1,12 +1,9 @@
 # Introduction
 
-Much of the isetbio codebase is in the form of functions.  This page describes how we document those.  More specifically, we adopt certain formatting and style of headers within the ISETBIO scope. 
+Much of the isetbio codebase is in the form of functions.  This page describes how we document those.  More specifically, we adopt certain formatting and style of the header comment for functions within the ISETBIO scope. The header comment has both required and optional headings.  We also try include short fully executable examples of how the function is used in block comments at the top of the source code.  These are placed in an (optional) Examples section of the code after the Required Headings. The developers often return to view these examples, which may be selected and executed from the Matlab editor, and we believe the examples will be useful to others. The Required Headings indicates indicate whether the code contains such examples.
 
-* **Required Headings** - We describe the function's goal (in English!) and the function syntax. We aim to include appropriate references to the original literature.
-* **Examples** - We try include short fully executable examples of how the function is used in block comments at the top of the source code.  These are placed in an (optional) Examples section of the code after the Required Headings. The developers often return to view these examples, which may be selected and executed from the Matlab editor, and we believe the examples will be useful to others. The Required Headings indicates indicate whether the code contains such examples.
-
-# Required Headings
-### These sections are intended to clarify the purpose of functions and how to use them.
+# Required Headings in Header Comment
+### These headings and their content are intended to clarify the purpose of functions and how to use them.
 * **Short Description** - 
 This is a one-line (<75 character) quick summary of the function's general purpose
 * **Syntax** - 
@@ -63,7 +60,7 @@ Examples are the last section of a heading, always, and are removed from previou
 
 Please remember to comment at the end of the Required Headings (see above) that there are examples, if there are.
 
-# Optional Headings
+# Optional Headings in the Header Comment
 These headings are nice to have, but not required.
 * **References** - 
 This section is for citations. Links and titles are very useful, and possibly more thorough explanations if you feel you cannot adequately cover everything in the description section. Aside from being 4 spaces indented from the comment marker, we have not established anything too restrictive about formatting for this section
