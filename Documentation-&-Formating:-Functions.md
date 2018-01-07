@@ -1,4 +1,4 @@
-# Documentation and Formatting for Functions
+# Introduction
 
 Much of the isetbio codebase is in the form of functions.  This page describes how we document those.
 
