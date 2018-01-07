@@ -17,7 +17,7 @@ A list of all of the outputs of the function, as well as explanations to what th
 * **Optional key/value pairs** - 
 This section is for optional variables and/or key/value pairs, and follows the same guidelines as the inputs and outputs sections (4 spaces indented, etc...). If there are no pairs, use "None." please. The keys will be encapsulated in single quotes and the explanation of the keys should contain the expected value's type. e.g. 'myKey' - String describing what the key unlocks. Possible values are 'house', 'office', 'garage'. Default is 'house'
 
-Example with the required headings:
+Example header comment with the required headings:
 
     function myRes = calcDiff(var1, secondVar, signAgnostic)
         % Return the difference of the provided variables
