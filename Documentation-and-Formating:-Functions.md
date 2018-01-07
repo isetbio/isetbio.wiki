@@ -1,3 +1,7 @@
+# Documentation and Formatting for Functions
+
+Much of the isetbio codebase is in the form of functions.  This page describes how we document those.
+
 * **Required Headings** - We describe the function's goal (in English!) and the function syntax. We aim to include appropriate references to the original literature.
 * **Examples** - We try include short fully executable examples of how the function is used in block comments at the top of the source code.  These are placed in an (optional) Examples section of the code after the Required Headings. The developers often return to view these examples, which may be selected and executed from the Matlab editor, and we believe the examples will be useful to others. The Required Headings indicates indicate whether the code contains such examples.
 
