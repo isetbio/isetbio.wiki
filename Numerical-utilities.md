@@ -19,7 +19,7 @@ Size of the cones as a function of eccentricity
 
 ## Eye movement calculator
 
-NP's App.
+NC's App.
 
 ## Retinal calculators
 
