@@ -22,7 +22,7 @@
 * [INDEX](Index)
 * [Data](ISETBIO-Data) 
 * [Videos](Videos)
-* [Numerical utilities](Numerical-utilities)
+* [Calculators](Numerical-calculators)
 * [For Developers](Developer-Information)
     * [Validation](Validation)
     * [Documentation standards](Documentation-&-Formatting)
