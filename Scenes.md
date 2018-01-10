@@ -15,7 +15,7 @@ In ISETBIO, like ISET, the scene is represented as a structure.  The scene struc
 The scene and retinal irradiance (optical image) structures are usually tracked in the database.  The sceneWindow shows the currently selected scene.
 
 <p align="center">
-<img src="https://github.com/isetbio/isetbio/wiki/images/sceneWindow1.png" width="484" height="576">
+<img src="https://github.com/isetbio/isetbio/wiki/images/sceneWindow1.png" width="484" height="392">
 </p>
 
 A [large number of scenes](http://imageval.com/Scripts/scene/s_sceneExamples.html) can be created by specifying an argument to the create command, such as
