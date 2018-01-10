@@ -35,6 +35,6 @@ Scenes also represent the depth to each position in the image.  This can be done
 
 #### Notes
 
-* We treat the scene as Lambertian (emitting uniformly in all directions), and we do not represent the bidirectional spectral radiance from each point.  This assumption matches the true emissions from a display and is a reasonable assumption when viewing a real scene from a single point of view.
+* We treat the scene as Lambertian (emitting uniformly in all directions), and we do not represent the bidirectional spectral radiance from each point.  This assumption is a reasonable assumption when viewing a display from a single point of view.
 
 * We have developed 3D Rendering technology that is integrated with ISETBIO through the [pbrt2ISET](https://github.com/RenderToolbox/pbrt2ISET/wiki) toolbox ray traces 3D computer graphics scenes through an optics model to the retinal. This code developed from the [RenderToolbox](https://github.com/RenderToolbox/RenderToolbox4).
