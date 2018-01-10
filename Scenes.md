@@ -37,4 +37,4 @@ Scenes also represent the depth to each position in the image.  This can be done
 
 * We treat the scene as Lambertian (emitting uniformly in all directions), and we do not represent the bidirectional spectral radiance from each point.  This assumption matches the true emissions from a display and is a reasonable assumption when viewing a real scene from a single point of view.
 
-* We have developed a fairly advanced 3D Rendering technology based on the RenderToolbox controlling PBRT and Mitsuba for producing ray traced, quantitative scenes and optical images.  See [RenderToolbox](https://github.com/RenderToolbox/RenderToolbox4).
+* We have developed 3D Rendering technology that is integrated with ISETBIO through the [pbrt2ISET](https://github.com/RenderToolbox/pbrt2ISET) toolbox ray traces 3D computer graphics scenes through an opticsretinal images.  This code was developed from the more general utilities in based on the [RenderToolbox](https://github.com/RenderToolbox/RenderToolbox4).
