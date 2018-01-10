@@ -30,11 +30,11 @@ Scene parameters are read and written using the `sceneGet(scene, ...)` and `scen
 
 The function `scenePlot(scene,...)` is a gateway that makes it easy to generate many figures.
 
-## Three-dimensional scenes (PBRT, computer graphics)
-Scenes also represent the depth to each position in the image.  This can be done even for sample examples, but the most accurate way to create three dimensional scenes is to use the computer graphics methods in the pbrt2ISET repository.  These methods enable you to create scenes with an accurate depth map, and using the sceneEye methods you can produce the corresponding retinal image for the 3D scene.
+## 3D computer graphics scenes
+Scenes also represent the depth to each position in the image.  This can be set for sample examples, but for realistic three dimensional scenes we use the computer graphics methods described in the [pbrt2ISET](https://github.com/RenderToolbox/pbrt2ISET/wiki) repository.  You can create 3D spectral radiance scenes with an accurate depth map; using the sceneEye methods you can produce the corresponding retinal irradiance.
 
 #### Notes
 
 * We treat the scene as Lambertian (emitting uniformly in all directions), and we do not represent the bidirectional spectral radiance from each point.  This assumption is a reasonable assumption when viewing a display from a single point of view.
 
-* We have developed 3D Rendering technology that is integrated with ISETBIO through the [pbrt2ISET](https://github.com/RenderToolbox/pbrt2ISET/wiki) toolbox ray traces 3D computer graphics scenes through an optics model to the retinal. This code developed from the [RenderToolbox](https://github.com/RenderToolbox/RenderToolbox4).
+* The [pbrt2ISET](https://github.com/RenderToolbox/pbrt2ISET/wiki) toolbox was based on earlier code and more general code developed in the [RenderToolbox](https://github.com/RenderToolbox/RenderToolbox4).
