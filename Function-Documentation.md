@@ -50,8 +50,6 @@ Example header comment with the required headings:
     % Optional key/value pairs:
     %    None.
     %
-    % Examples are included within the code.
-    %
 
     end
 
