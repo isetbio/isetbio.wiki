@@ -24,34 +24,34 @@ This section is for optional variables and/or key/value pairs, and follows the s
 Example header comment with the required headings:
 
     function myRes = calcDiff(var1, secondVar, signAgnostic)
-        % Return the difference of the provided variables
-        %
-        % Syntax:
-        %   myRes = calcDiff(var1, var2, signAgnostic)
-        % 
-        % Description:
-        %    This function is intended to find the difference between two
-        %    integer variables, and return the value. If signAgnostic is
-        %    true, then the function will return the absolute value of the
-        %    subtraction of the second variable from the first. Else, a
-        %    negative value may be returned if the second variable is
-        %    larger than the first.
-        %
-        % Inputs:
-        %    var1         - First integer value for the calculation
-        %    secondVar    - Second integer value for the calculation
-        %    signAgnostic - Boolean indicating whether or not to ignore a
-        %                   possible negative resulting sign of the result
-        %
-        % Outputs:
-        %    myRes        - The calculated difference between the two
-        %                   provided integer values. 
-        %
-        % Optional key/value pairs:
-        %    None.
-        %
-        % Examples are included within the code.
-        %
+    % Return the difference of the provided variables
+    %
+    % Syntax:
+    %   myRes = calcDiff(var1, var2, signAgnostic)
+    % 
+    % Description:
+    %    This function is intended to find the difference between two
+    %    integer variables, and return the value. If signAgnostic is
+    %    true, then the function will return the absolute value of the
+    %    subtraction of the second variable from the first. Else, a
+    %    negative value may be returned if the second variable is
+    %    larger than the first.
+    %
+    % Inputs:
+    %    var1         - First integer value for the calculation
+    %    secondVar    - Second integer value for the calculation
+    %    signAgnostic - Boolean indicating whether or not to ignore a
+    %                   possible negative resulting sign of the result
+    %
+    % Outputs:
+    %    myRes        - The calculated difference between the two
+    %                   provided integer values. 
+    %
+    % Optional key/value pairs:
+    %    None.
+    %
+    % Examples are included within the code.
+    %
 
     end
 
