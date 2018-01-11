@@ -79,57 +79,57 @@ This section is for references to other MATLAB functions/classes by name. The sp
 An example header comment including optional headings:
 ```
      function myRes = calcDiff(var1, secondVar, signAgnostic)
-         % Return the difference of the provided variables
-         %
-         % Syntax:
-         %   myRes = calcDiff(var1, var2, signAgnostic)
-         % 
-         % Description:
-         %    This function is intended to find the difference between two
-         %    integer variables, and return the value. If signAgnostic is
-         %    true, then the function will return the absolute value of the
-         %    subtraction of the second variable from the first. Else, a
-         %    negative value may be returned if the second variable is
-         %    larger than the first.
-         %
-         % Inputs:
-         %    var1         - First integer value for the calculation
-         %    secondVar    - Second integer value for the calculation
-         %    signAgnostic - Boolean indicating whether or not to ignore a
-         %                   possible negative resulting sign of the result
-         %
-         % Outputs:
-         %    myRes        - The calculated difference between the two
-         %                   provided integer values. 
-         %
-         % Optional key/value pairs:
-         %    None.
-         %
-         % Examples are included within the code.
-         %
-         % Notes:
-         %    * [Note: JNM - This is my example note] <- format for within
-         %      body of function/class too!
-         %    * TODO:
-         %          i) First item
-         %          ii) Second item
-         %    * TODO: re-implement signAgnostic as an optional parameter,
-         %      with a default value of 0 (false)
-         %
-         % See Also:
-         %    addMe, mySubtract, calcSum
-         %
+     % Return the difference of the provided variables
+     %
+     % Syntax:
+     %   myRes = calcDiff(var1, var2, signAgnostic)
+     % 
+     % Description:
+     %    This function is intended to find the difference between two
+     %    integer variables, and return the value. If signAgnostic is
+     %    true, then the function will return the absolute value of the
+     %    subtraction of the second variable from the first. Else, a
+     %    negative value may be returned if the second variable is
+     %    larger than the first.
+     %
+     % Inputs:
+     %    var1         - First integer value for the calculation
+     %    secondVar    - Second integer value for the calculation
+     %    signAgnostic - Boolean indicating whether or not to ignore a
+     %                   possible negative resulting sign of the result
+     %
+     % Outputs:
+     %    myRes        - The calculated difference between the two
+     %                   provided integer values. 
+     %
+     % Optional key/value pairs:
+     %    None.
+     %
+     % Examples are included within the code.
+     %
+     % Notes:
+     %    * [Note: JNM - This is my example note] <- format for within
+     %      body of function/class too!
+     %    * TODO:
+     %          i) First item
+     %          ii) Second item
+     %    * TODO: re-implement signAgnostic as an optional parameter,
+     %      with a default value of 0 (false)
+     %
+     % See Also:
+     %    addMe, mySubtract, calcSum
+     %
 
-         % History:
-         %    11/15/17  jnm  Created & formatted
+     % History:
+     %    11/15/17  jnm  Created & formatted
 
-         % Examples:
-         %{
-             myDiff1 = calcDiff(4,5,false)  % returns -1
-         %}
-         %{
-             myDiff2 = calcDiff(4,5,true)  % returns 1
-         %}
+     % Examples:
+     %{
+         myDiff1 = calcDiff(4,5,false)  % returns -1
+     %}
+     %{
+         myDiff2 = calcDiff(4,5,true)  % returns 1
+     %}
 
     end
 ```
