@@ -44,6 +44,14 @@ The main parameters of sceneEye that a user would probably change would be:
 
 Many of these parameters have more detailed descriptions located in the help documentation for sceneEye. In addition, examples and details on changing these parameters can be found in the tutorial scripts mentioned above. 
 
+After you have set all the parameters to your liking, to generate the retinal irradiance you would name your scene and then render it as follows: 
+```
+myScene.name = 'testExample'; 
+myOI = myScene.render; 
+vcAddAndSelectObject(myOI); 
+oiWindow;
+```
+
 # Rendering speed
 
 Unfortunately, ray-tracing is, by its nature, a fairly slow process. The speed of the rendering depends primarily on:
