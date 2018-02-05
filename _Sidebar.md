@@ -10,7 +10,7 @@
    * [Cone isolation](Cone-isolating-stimuli)
 * [Retinal image (OI)](Retinal-image)
    * [Human optics](Human-optics)
-   * [3D image formation](3D-rendering)
+   * [3D image formation](3D-Image-Formation)
    * [OI sequences](OI-Sequences)
 * [Eye movements](Eye-movements)
 * [Cone mosaic](Cone-mosaic)
