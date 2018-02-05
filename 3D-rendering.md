@@ -17,7 +17,7 @@ The rendering tools are encapsulated in the "sceneEye" object in ISETBIO. Howeve
 # Installation instructions
 In order to be able to use the _sceneEye_ object, you will have to follow the instructions to install the pbrt2ISET toolbox. The following instructions have been tested on OSX and Linux, but not on Windows. In theory however, it should work. 
 
-First, you will need to install [docker](https://docs.docker.com/). Docker allows you to run the rendering software on a pre-made "docker container" that is automatically copied onto your local machine. The advantage of using Docker is that you do not need to install any of the dependencies needed for the rendering, nor do you need to personally compile the ray-tracing software. This greatly simplifies the installation processing. You can find the source code for our modified version of PBRT, which we call pbrt-v2-spectral, [here](https://github.com/scienstanford/pbrt-v2-spectral). You can also find the docker commands that build the docker container containing pbrt-v2-spectral [here](https://github.com/vistalab/docker/blob/master/utils/pbrt/Dockerfile). 
+First, you will need to install [docker](https://docs.docker.com/). Docker allows you to run the rendering software on a pre-made "docker container" that is automatically copied onto your local machine. The advantage of using Docker is that you do not need to install any of the dependencies needed for the rendering, nor do you need to personally compile the ray-tracing software. This greatly simplifies the installation processing. For those of you who are curious about the internals to all this, see the "More Docker Info" header below.  
 
 Secondly, you will need to clone or download the [pbrt2ISET](https://github.com/RenderToolbox/pbrt2ISET) repo and add it to your MATLAB path. 
 
@@ -29,7 +29,11 @@ We have a few tutorial scripts ready. [These tutorial scripts](https://github.co
 
 # SceneEye 
 
- 
+
+# More Docker Info
+
+For the majority of users, this information is probably unnecessary. But just for reference, you can find the source code for our modified version of PBRT, which we call pbrt-v2-spectral, [here](https://github.com/scienstanford/pbrt-v2-spectral). This is the code that is compiled on the docker container. You can also find the docker commands that build the docker container containing pbrt-v2-spectral [here](https://github.com/vistalab/docker/blob/master/utils/pbrt/Dockerfile). 
+
 
 
 
