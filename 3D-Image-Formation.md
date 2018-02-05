@@ -45,7 +45,16 @@ The main parameters of sceneEye that a user would probably change would be:
 
 Many of these parameters have more detailed descriptions located in the help documentation for sceneEye. In addition, examples and details on changing these parameters can be found in the tutorial scripts mentioned above. 
 
- 
+# Rendering speed
+
+Unfortunately, ray-tracing is, by its nature, a fairly slow process. The speed of the rendering depends primarily on:
+1. The number of CPU cores in your machine
+2. The size of your rendered image (`resolution`)
+3. The parameters you've set for the render quality (`numRays`, `numBounces`). 
+
+It is normal for rendering to take a few minutes for a small image, and up to hours for a large, high quality render. We always recommend rendering small images with a low number of rays first before rendering your final image. 
+
+Although we are constantly on the look out for ways to speed up the rendering, our primary focus is still on simulating realistic retinal images. In pbrt2ISET, we are working on tools that allow you to render many images in parallel on Google Cloud, which may be of interest if you anticipate rendering a large number of images. 
 
 # More Docker Info
 
