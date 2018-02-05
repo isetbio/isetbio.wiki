@@ -51,6 +51,10 @@ myOI = myScene.render;
 vcAddAndSelectObject(myOI); 
 oiWindow;
 ```
+# Scene Library
+We have a library of 3D scenes that you can render. Currently, they are as follows:
+
+TODO: Finish this!
 
 # Rendering speed
 
