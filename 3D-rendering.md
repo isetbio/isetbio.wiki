@@ -1,15 +1,13 @@
-* Installing docker, accessing the PBRT docker containers
-
 ***
 Starting with the [RenderToolbox project](https://github.com/RenderToolbox/RenderToolbox4/wiki), the Brainard Lab began using computer graphics to create controlled and yet realistic input for both psychophysical experiments and for simulation.  The Wandell Lab joined this effort, mostly focusing on using [Physically Based Rendering](http://www.pbrt.org/) to create quantitative three-dimensional scenes to serve as input to [ISET](http://www.imageval.com/). 
 
 The RenderToolbox4 repository has many capabilities to support 3D model generation, and the pbrt2ISET repository is a restricted, and therefore simpler, effort in the same direction.
 ***
 
-# Rendering 3D Scenes through the Human Eye
+# Rendering 3D Scenes through the Accommodated Human Eye
 Using the ray-tracing tools mentioned above, we have added the ability to analyze 3D scenes. It allows us to do the following:
 1. Load a synthetic, 3D scene from a library of scenes.
-2. Use a customized ray-tracing software to trace light rays from the scene, through a geometrically and spectrally realistic optics model of the human eye, and onto the retina.
+2. Use a customized ray-tracing software to trace light rays from the scene, through a geometrically and spectrally realistic optics model of the human eye ([accommodated Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273)), and onto the retina. 
 3. Return the "retinal irradiance" in the form of an optical image, which can be used with the rest of the ISETBIO modeling tools (e.g. cones, RGC, etc.).
 
 The rendering tools are encapsulated in the "sceneEye" object in ISETBIO. However, because 3D rendering requires extra external tools, using this object requires an additional toolbox called pbrt2ISET. As described above, the pbrt2ISET repo handles the interface between MATLAB and the ray-tracing software we use.
@@ -25,10 +23,29 @@ Now you are ready to start rendering with ISETBIO!
 
 # Tutorial scripts
 
-We have a few tutorial scripts ready. [These tutorial scripts](https://github.com/RenderToolbox/pbrt2ISET/tree/master/tutorials) are currently located in the pbrt2ISET repo, since they require external tools to be run. The recommended first tutorial is called t_rayTracingIntroduction.m, and runs through the basics of using the sceneEye object.
+We have a few tutorial scripts ready. [These tutorial scripts](https://github.com/RenderToolbox/pbrt2ISET/tree/master/tutorials) are currently located in the pbrt2ISET repo, since they require external tools to be run. The recommended first tutorial is called [t_rayTracingIntroduction.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/tutorials/t_rayTracingIntroduction.m), and runs through the basics of using the sceneEye object.
 
 # SceneEye 
+The [sceneEye](https://github.com/isetbio/isetbio/tree/master/isettools/sceneEye) is an object that contains all parameters for the rendering process. You can think of it as a combination of the virtual 3D scene and the associated optics that we see it through. (In a way, it is analog to the normal scene object, but with the addition of 3D geometrical optics.)
 
+When you create a new sceneEye object, you call it with a string defining the scene you would like to render. For example:
+
+`myScene = sceneEye('numbersAtDepth');`
+
+Creates a new sceneEye object called myScene of the "numbersAtDepth" scene.
+
+The main parameters of sceneEye that a user would probably change would be:
+
+* Where the eye is located within the scene, in millimeters (`myScene.eyePos`)
+* Where the eye is pointing in the scene, in millimeters (`myScene.eyeTo` and `myScene.eyeUp`)
+* Where the eye is accommodated, in diopters (`myScene.accommodation`)
+* The pupil diameter, in millimeters (`myScene.pupilDiameter`)
+* The FOV of the rendered retinal image and it's resolution (`myScene.fov` and `myScene.resolution`). Note that the retinal image can only be square, at the moment. 
+* The quality of the rendering (`myScene.numRays` and `myScene.numBounces`). These parameters lead to a tradeoff between speed and realism/noise in the final rendered image, and is a consequence of using 3D graphics ray-tracing. 
+
+Many of these parameters have more detailed descriptions located in the help documentation for sceneEye. In addition, examples and details on changing these parameters can be found in the tutorial scripts mentioned above. 
+
+ 
 
 # More Docker Info
 
