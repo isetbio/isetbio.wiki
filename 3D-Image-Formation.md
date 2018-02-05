@@ -4,7 +4,7 @@ Starting with the [RenderToolbox project](https://github.com/RenderToolbox/Rende
 The RenderToolbox4 repository has many capabilities to support 3D model generation, and the pbrt2ISET repository is a restricted, and therefore simpler, effort in the same direction.
 
 # Rendering 3D Scenes through the Human Eye
-Using the ray-tracing tools mentioned above, we have added the ability to analyze 3D scenes. It allows us to do the following:
+Using the ray-tracing tools mentioned above, we have added the ability to render virtual, 3D scenes through the human eye. Specifically, we:
 1. Load a synthetic, 3D scene from a library of scenes.
 2. Use a customized ray-tracing software to trace light rays from the scene, through a geometrically and spectrally realistic optics model of the human eye ([accommodated Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273)), and onto the retina. 
 3. Return the "retinal irradiance" in the form of an optical image, which can be used with the rest of the ISETBIO modeling tools (e.g. cones, RGC, etc.).
