@@ -7,6 +7,7 @@
    * [Time](Time)
 * [Scenes and stimuli](Scenes)
    * [Displays](Display-models)
+   * [3D rendering](3D-rendering)
    * [Cone isolation](Cone-isolating-stimuli)
 * [Retinal image (OI)](Retinal-image)
    * [Human optics](Human-optics)
