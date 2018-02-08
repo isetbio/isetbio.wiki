@@ -1,5 +1,6 @@
+Simulating three-dimensional scenes enables us to learn more about the impact of depth on image encoding and provides us with a way to create stereo images.
 
-The [pbrt2ISET](https://github.com/RenderToolbox/pbrt2ISET/wiki) toolbox is used to create 3D scenes. Works with sceneEye code example in [3d image formation](3d-image-formation) section.
+Three-dimensional scenes are built using [pbrt2ISET](https://github.com/RenderToolbox/pbrt2ISET/wiki) toolbox. This toolbox implements an [eye model](3d-image-formation) that ray traces through the the cornea and lens to create an optical image.  That image is then encoded by the [cone mosaic](conemosaic).
 
 Mention the earlier more general code developed in the [RenderToolbox](https://github.com/RenderToolbox/RenderToolbox4).
 
