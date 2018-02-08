@@ -22,7 +22,7 @@ Now you are ready to start rendering with ISETBIO!
 
 # Tutorial scripts
 
-We have a few tutorial scripts ready. [These tutorial scripts](https://github.com/RenderToolbox/pbrt2ISET/tree/master/tutorials) are currently located in the pbrt2ISET repo, since they require external tools to be run. The recommended first tutorial is called [t_rayTracingIntroduction.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/tutorials/t_rayTracingIntroduction.m), and runs through the basics of using the sceneEye object.
+We have a few tutorial scripts ready. [These tutorial scripts](https://github.com/RenderToolbox/pbrt2ISET/tree/master/sceneEyeTutorials) are currently located in the pbrt2ISET repo, since they require external tools to be run. The recommended first tutorial is called [t_rayTracingIntroduction.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/tutorials/t_rayTracingIntroduction.m), and runs through the basics of using the sceneEye object.
 
 # SceneEye 
 The [sceneEye](https://github.com/isetbio/isetbio/tree/master/isettools/sceneEye) is an object that contains all parameters for the rendering process. You can think of it as a combination of the virtual 3D scene and the associated optics that we see it through. (In a way, it is analog to the normal scene object, but with the addition of 3D geometrical optics.)
@@ -40,6 +40,7 @@ The main parameters of sceneEye that a user would probably change would be:
 * Where the eye is accommodated, in diopters (`myScene.accommodation`)
 * The pupil diameter, in millimeters (`myScene.pupilDiameter`)
 * The FOV of the rendered retinal image and it's resolution (`myScene.fov` and `myScene.resolution`). Note that the retinal image can only be square, at the moment. 
+* The eccentricity of the retinal image (`myScene.eccentricity`).
 * The quality of the rendering (`myScene.numRays` and `myScene.numBounces`). These parameters lead to a tradeoff between speed and realism/noise in the final rendered image, and is a consequence of using 3D graphics ray-tracing. 
 
 Many of these parameters have more detailed descriptions located in the help documentation for sceneEye. In addition, examples and details on changing these parameters can be found in the tutorial scripts mentioned above. 
