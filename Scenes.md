@@ -37,4 +37,4 @@ Scenes also represent the depth to each position in the image.  This can be set 
 
 * We treat the scene as Lambertian (emitting uniformly in all directions), and we do not represent the bidirectional spectral radiance from each point.  This assumption is a reasonable assumption when viewing a display from a single point of view.
 
-* The [pbrt2ISET](https://github.com/RenderToolbox/pbrt2ISET/wiki) toolbox was based on earlier code and more general code developed in the [RenderToolbox](https://github.com/RenderToolbox/RenderToolbox4).
+
