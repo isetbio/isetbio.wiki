@@ -7,24 +7,17 @@ We have the ability to render virtual, 3D scenes through the human eye. Specific
 The rendering tools are encapsulated in the ISETBIO "sceneEye" object. Because 3D rendering requires certain external tools, you must also install the pbrt2ISET toolbox [described in the 3d image rendering section](3d-image-rendering). The pbrt2ISET methods handle the interface between MATLAB and the ray-tracing software.
 
 # Installation instructions
-To use the _sceneEye_ object, follow the instructions to install the [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2iset.io). The following instructions have been tested on OSX and Linux, but not on Windows. In theory, the steps should be identical. 
-
-First, you will need to install [docker](https://docs.docker.com/). Docker allows you to run the rendering software on a pre-made "docker container" that is automatically copied onto your local machine. The advantage of using Docker is that you do not need to install any of the dependencies needed for the rendering, nor do you need to personally compile the ray-tracing software. This greatly simplifies the installation processing. For those of you who are curious about the internals to all this, see the "More Docker Info" header below.  
-
-Secondly, you will need to clone or download the [pbrt2ISET](https://github.com/RenderToolbox/pbrt2ISET) repo and add it to your MATLAB path. 
-
-Now you are ready to start rendering with ISETBIO!
+To use the _sceneEye_ object, follow the instructions to install the [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki). Those instructions include both installing docker and the pbrt2iset repository. These methods have been tested extensively on OSX and Linux (Ubuntu), but little on Windows or Red Hat.
 
 # Tutorial scripts
-
-We have a few tutorial scripts ready. [These tutorial scripts](https://github.com/RenderToolbox/pbrt2ISET/tree/master/sceneEyeTutorials) are currently located in the pbrt2ISET repo, since they require external tools to be run. The recommended first tutorial is called [t_rayTracingIntroduction.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/tutorials/t_rayTracingIntroduction.m), and runs through the basics of using the sceneEye object.
+We have a [few tutorial scripts](https://github.com/RenderToolbox/pbrt2ISET/tree/master/sceneEyeTutorials) in the pbrt2ISET repo. We recommend starting with [t_rayTracingIntroduction.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/tutorials/t_rayTracingIntroduction.m), which runs through the basics of using the sceneEye object.
 
 # SceneEye 
-The [sceneEye](https://github.com/isetbio/isetbio/tree/master/isettools/sceneEye) is an object that contains all parameters for the rendering process. You can think of it as a combination of the virtual 3D scene and the associated optics that we see it through. (In a way, it is analog to the normal scene object, but with the addition of 3D geometrical optics.)
+The [sceneEye object](https://github.com/isetbio/isetbio/tree/master/isettools/sceneEye) contains all parameters needed for rendering. It defines the virtual 3D scene and the human optics. 
 
 When you create a new sceneEye object, you call it with a string defining the scene you would like to render. For example:
 
-`myScene = sceneEye('numbersAtDepth');`
+    myScene = sceneEye('numbersAtDepth');
 
 Creates a new sceneEye object called myScene of the "numbersAtDepth" scene.
 
@@ -48,9 +41,31 @@ vcAddAndSelectObject(myOI);
 oiWindow;
 ```
 # Scene Library
-We have a library of 3D scenes that you can render. Currently, they are as follows:
+We have a library of 3D scenes. If you have installed the RemoteDataToolbox, you can retrieve them using the piPBRT<> commands.  Here is the listing in February 2018. 
+```
+piPBRTList
 
-TODO: Finish this!
+  -- Artifacts in Current remote path [ /resources/scenes/pbrt/ ]---
+
+
+***
+11 artifacts 
+***
+                   ID                   Type             RemPath        
+    ________________________________    _____    _______________________
+
+    'ChessSet'                          'zip'    'resources/scenes/pbrt'
+    'MultiObject-City-1-Placement-2'    'zip'    'resources/scenes/pbrt'
+    'NumbersAtDepth'                    'zip'    'resources/scenes/pbrt'
+    'SlantedBar'                        'zip'    'resources/scenes/pbrt'
+    'plantsDusk'                        'zip'    'resources/scenes/pbrt'
+    'sanmiguel'                         'zip'    'resources/scenes/pbrt'
+    'teapot-area'                       'zip'    'resources/scenes/pbrt'
+    'texturedPlane'                     'zip'    'resources/scenes/pbrt'
+    'villaLights'                       'zip'    'resources/scenes/pbrt'
+    'whiteScene'                        'zip'    'resources/scenes/pbrt'
+    'yeahright'                         'zip'    'resources/scenes/pbrt'
+```
 
 # Rendering speed
 
