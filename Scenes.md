@@ -3,7 +3,7 @@
 ***
 Simulations benefit from the ability to have very realistic descriptions of the scene (spectral radiance).  In the early days of simulation, many people were satisfied with RGB files as approximations.  Adding spectral information was a step forward (e.g., ISET).  Adding three-dimensional information and plenoptic functions (also known as light fields) is another step forward.
 
-## Display scenes
+## 2D scenes
 The ISETBIO scene is represented as a Matlab structure. For many applications, we model the scene as if it is presented on a 2D display. The scene structure can be created and added to the ISETBIO database to be visualized using the commands.
 
     scene = sceneCreate('rings rays');
@@ -29,7 +29,7 @@ Scene parameters are read and written using the `sceneGet(scene, ...)` and `scen
 
 The function `scenePlot(scene,...)` is a gateway that makes it easy to generate many figures.
 
-## 3D computer graphics scenes
+## 3D scenes
 We can also generate 3D scenes using computer graphics methods and the [pbrt2ISET repository](https://github.com/RenderToolbox/pbrt2ISET/wiki).  The _sceneEye_ class renders the images as retinal irradiance and also produces pixel-level labels of the scene materials and objects.
 
 #### Notes
