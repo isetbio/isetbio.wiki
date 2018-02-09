@@ -1,18 +1,13 @@
+We have the ability to render virtual, 3D scenes through the human eye. Specifically, we:
 
-Starting with the [RenderToolbox project](https://github.com/RenderToolbox/RenderToolbox4/wiki), the Brainard Lab began using computer graphics to create controlled and yet realistic input for both psychophysical experiments and for simulation.  The Wandell Lab joined this effort, mostly focusing on using [Physically Based Rendering](http://www.pbrt.org/) to create quantitative three-dimensional scenes to serve as input to [ISET](http://www.imageval.com/). 
-
-The RenderToolbox4 repository has many capabilities to support 3D model generation, and the pbrt2ISET repository is a restricted, and therefore simpler, effort in the same direction.
-
-# Rendering 3D Scenes through the Human Eye
-Using the ray-tracing tools mentioned above, we have added the ability to render virtual, 3D scenes through the human eye. Specifically, we:
 1. Load a synthetic, 3D scene from a library of scenes.
 2. Use a customized ray-tracing software to trace light rays from the scene, through a geometrically and spectrally realistic optics model of the human eye ([accommodated Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273)), and onto the retina. 
 3. Return the "retinal irradiance" in the form of an optical image, which can be used with the rest of the ISETBIO modeling tools (e.g. cones, RGC, etc.).
 
-The rendering tools are encapsulated in the "sceneEye" object in ISETBIO. However, because 3D rendering requires extra external tools, using this object requires an additional toolbox called pbrt2ISET. As described above, the pbrt2ISET repo handles the interface between MATLAB and the ray-tracing software we use.
+The rendering tools are encapsulated in the ISETBIO "sceneEye" object. Because 3D rendering requires certain external tools, you must also install the pbrt2ISET toolbox [described in the 3d image rendering section](3d-image-rendering). The pbrt2ISET methods handle the interface between MATLAB and the ray-tracing software.
 
 # Installation instructions
-In order to be able to use the _sceneEye_ object, you will have to follow the instructions to install the pbrt2ISET toolbox. The following instructions have been tested on OSX and Linux, but not on Windows. In theory, the steps should be identical. 
+To use the _sceneEye_ object, follow the instructions to install the [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2iset.io). The following instructions have been tested on OSX and Linux, but not on Windows. In theory, the steps should be identical. 
 
 First, you will need to install [docker](https://docs.docker.com/). Docker allows you to run the rendering software on a pre-made "docker container" that is automatically copied onto your local machine. The advantage of using Docker is that you do not need to install any of the dependencies needed for the rendering, nor do you need to personally compile the ray-tracing software. This greatly simplifies the installation processing. For those of you who are curious about the internals to all this, see the "More Docker Info" header below.  
 
@@ -72,8 +67,10 @@ Although we are constantly on the look out for ways to speed up the rendering, o
 
 For the majority of users, this information is probably unnecessary. But just for reference, you can find the source code for our modified version of PBRT, which we call pbrt-v2-spectral, [here](https://github.com/scienstanford/pbrt-v2-spectral). This is the code that is compiled on the docker container and contains the the ray-tracing code that reads in parameters of the human eye and traces through them. The tracing is done primarily through refraction of rays as they travel through each surface and medium in the Navarro model of the human eye.  You can also find the docker commands that build the docker container containing pbrt-v2-spectral [here](https://github.com/vistalab/docker/blob/master/utils/pbrt/Dockerfile). 
 
+# History
+Starting with the [RenderToolbox project](https://github.com/RenderToolbox/RenderToolbox4/wiki), the Brainard Lab began using computer graphics to create controlled and yet realistic input for both psychophysical experiments and for simulation.  The Wandell Lab joined this effort, mostly focusing on using [Physically Based Rendering](http://www.pbrt.org/) to create quantitative three-dimensional scenes to serve as input to [ISET](http://www.imageval.com/). 
 
-
+The RenderToolbox4 repository has many capabilities to support 3D model generation, and the pbrt2ISET repository is a restricted, and therefore simpler, effort in the same direction.
 
 
 
