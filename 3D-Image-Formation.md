@@ -8,21 +8,24 @@ We have the ability to render virtual, 3D scenes through the human eye. Specific
 The rendering methods for 3D scenes are encapsulated in the ISETBIO "sceneEye" object. Because 3D rendering requires certain external tools, you must also install the  pbrt2ISET toolbox described in the [3d rendering section](3d-rendering). The pbrt2ISET methods handle the interface between MATLAB and the ray-tracing software.
 
 # Installation instructions
-To use the _sceneEye_ object, follow the instructions to install the [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki). Those instructions include both installing docker and the pbrt2iset repository. These methods have been tested extensively on OSX and Linux (Ubuntu), but little on Windows or Red Hat.
+To render in 3D and use the _sceneEye_ object, follow install 
+
+* [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki). 
+* docker
+
+Installation instructions are have been tested extensively on OSX and Linux (Ubuntu), but little on Windows or Red Hat.
 
 # Tutorial scripts
 We have a [few tutorial scripts](https://github.com/RenderToolbox/pbrt2ISET/tree/master/sceneEyeTutorials) in the pbrt2ISET repo. We recommend starting with [t_rayTracingIntroduction.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/tutorials/t_rayTracingIntroduction.m), which runs through the basics of using the sceneEye object.
 
 # SceneEye 
-The [sceneEye object](https://github.com/isetbio/isetbio/tree/master/isettools/sceneEye) contains the parameters needed for rendering. It defines the virtual 3D scene and the human optics. 
-
-To create a new sceneEye object, call it with a string defining the scene you would like to render. For example:
+The virtual 3D scene and human optics along with the rendering parameters, are defined in the [sceneEye object](https://github.com/isetbio/isetbio/tree/master/isettools/sceneEye). To create a new sceneEye object, call it with a string defining the PBRT scene you would like to render. For example:
 
     myScene = sceneEye('numbersAtDepth');
 
 This constructor creates a new sceneEye object, myScene, of the "numbersAtDepth" scene.
 
-The sceneEye papers you are likely to change include:
+The sceneEye parameters you are likely to change are:
 
 * Where the eye is located within the scene, in millimeters (`myScene.eyePos`)
 * Where the eye is pointing in the scene, in millimeters (`myScene.eyeTo` and `myScene.eyeUp`)
