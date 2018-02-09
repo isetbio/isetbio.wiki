@@ -5,7 +5,7 @@ We have the ability to render virtual, 3D scenes through the human eye. Specific
 3. Use a customized ray-tracing software to trace light rays from the scene, through a geometrically and spectrally realistic optics model of the human eye ([accommodated Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273)), and onto the retina. 
 4. Return the "retinal irradiance" (optical image), which can be used with the ISETBIO modeling tools (e.g. cones, RGC, etc.).
 
-The rendering methods for 3D scenes are encapsulated in the ISETBIO "sceneEye" object. Because 3D rendering requires certain external tools, you must also install the  pbrt2ISET toolbox described in the [3d image rendering section](3d-image-rendering). The pbrt2ISET methods handle the interface between MATLAB and the ray-tracing software.
+The rendering methods for 3D scenes are encapsulated in the ISETBIO "sceneEye" object. Because 3D rendering requires certain external tools, you must also install the  pbrt2ISET toolbox described in the [3d rendering section](3d-rendering). The pbrt2ISET methods handle the interface between MATLAB and the ray-tracing software.
 
 # Installation instructions
 To use the _sceneEye_ object, follow the instructions to install the [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki). Those instructions include both installing docker and the pbrt2iset repository. These methods have been tested extensively on OSX and Linux (Ubuntu), but little on Windows or Red Hat.
