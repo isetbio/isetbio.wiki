@@ -19,13 +19,13 @@ myScene = sceneEye('texturedPlane',...
                    'planeSize',[width(mm) height(mm)],...
                    'planeTexture',[textureFilepath(xxx.exr)]);
 ```
-For an example of this, take a look at [t_planarImage.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/sceneEyeTutorials/t_planarImage.m).
+See [t_planarImage.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/sceneEyeTutorials/t_planarImage.m) for an example. 
 
 * **slantedBar**, a black plane and a white plane placed rotated in order to created a slanted bar. This scene is primarily used to measure image quality using an algorithm like ISO12233. Like the texturedPlane scene, this one must also be called with a distance, as shown:
 ```
 myScene = sceneEye('slantedBar','planeDistance',[distance(mm)])
 ```
-For an example of this, take a look at [t_slantedBarMTF.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/sceneEyeTutorials/t_slantedBarMTF.m).
+See [t_slantedBarMTF.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/sceneEyeTutorials/t_slantedBarMTF.m) for an example. 
 
 # Rendering speed
 
