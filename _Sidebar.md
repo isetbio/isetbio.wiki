@@ -6,7 +6,7 @@
    * [Compute methods](Compute-overview)
    * [Time](Time)
 * [Scenes and stimuli](Scenes)
-   * [Displays](Display-models)
+   * [2D scenes](2D-scenes)
    * [3D rendering](3D-rendering)
    * [Cone isolation](Cone-isolating-stimuli)
 * [Retinal image (OI)](Retinal-image)
