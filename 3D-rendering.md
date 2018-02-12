@@ -5,32 +5,26 @@ One way to create three-dimensional scenes is to use the computer graphics metho
 To learn how to model using 3D images, refer to the [pbrt2iset wiki](https://github.com/RenderToolbox/pbrt2ISET/wiki).
 
 # Scene Library
-We have created a small library of 3D PBRT scenes. After installing the RemoteDataToolbox, you can retrieve these scenes using the piPBRTFetch commands.  The piPBRTList command prints a list of the 3D PBRT scenes on the site.  This will change over time.
+We have a number of scenes that work specifically with the sceneEye object and can be called when creating a new object:
 ```
-piPBRTList;
-
-  -- Artifacts in Current remote path [ /resources/scenes/pbrt/ ]---
-
-
-***
-11 artifacts 
-***
-                   ID                   Type             RemPath        
-    ________________________________    _____    _______________________
-
-    'ChessSet'                          'zip'    'resources/scenes/pbrt'
-    'MultiObject-City-1-Placement-2'    'zip'    'resources/scenes/pbrt'
-    'NumbersAtDepth'                    'zip'    'resources/scenes/pbrt'
-    'SlantedBar'                        'zip'    'resources/scenes/pbrt'
-    'plantsDusk'                        'zip'    'resources/scenes/pbrt'
-    'sanmiguel'                         'zip'    'resources/scenes/pbrt'
-    'teapot-area'                       'zip'    'resources/scenes/pbrt'
-    'texturedPlane'                     'zip'    'resources/scenes/pbrt'
-    'villaLights'                       'zip'    'resources/scenes/pbrt'
-    'whiteScene'                        'zip'    'resources/scenes/pbrt'
-    'yeahright'                         'zip'    'resources/scenes/pbrt'
+myScene = sceneEye('[scene name]')
 ```
+The available scenes are currently:
+* **numbersAtDepth**, 3D numbers placed at different distances from the eye. The value of the number indicates the distance, in millimeters. Each number is scaled in size based on its distance so that together, the numbers appear to be the same size on the retina. 
+* **chessSet**, a to-scale chess set with a ruler placed in the middle of the board. The eye is by default placed near the edge of the board looking at the chess pieces. 
+* **texturedPlane**, a blank plane that is placed perpendicular to the optical axis so that it is facing the eye. An arbitrary texture can be "pasted" on to the plane and the place can be moved away and toward the eye. This scene requires several parameters when called, as shown:
+```
+myScene = sceneEye('texturedPlane',...
+                   'planeDistance',[distance(mm)],...
+                   'planeSize',[width(mm) height(mm)],...
+                   'planeTexture',[textureFilepath(xxx.exr)]);
+```
+For an example of this, take a look at [t_planarImage.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/sceneEyeTutorials/t_planarImage.m).
 
+* **slantedBar**, a black plane and a white plane placed rotated in order to created a slanted bar. This scene is primarily used to measure image quality using an algorithm like ISO12233. Like the texturedPlane scene, this one must also be called with a distance, as shown:
+```
+myScene = sceneEye('slantedBar','planeDistance',[distance(mm)])
+```
 # Rendering speed
 
 Physically accurate ray-tracing is relatively slow and CPU bound. The speed of the rendering depends primarily on:
