@@ -11,7 +11,7 @@ myScene = sceneEye('[scene name]')
 ```
 The available scenes are currently:
 * **numbersAtDepth**, 3D numbers placed at different distances from the eye. The value of the number indicates the distance, in millimeters. Each number is scaled in size based on its distance so that together, the numbers appear to be the same size on the retina. 
-* **chessSet**, a to-scale chess set with a ruler placed in the middle of the board. The eye is by default placed near the edge of the board looking at the chess pieces. 
+* **chessSet**, a to-scale chess set with a ruler placed in the middle of the board. The default eye is placed near the edge of the board looking through the chess pieces. 
 * **texturedPlane**, a blank plane that is placed perpendicular to the optical axis so that it is facing the eye. An arbitrary texture can be "pasted" on to the plane and the place can be moved away and toward the eye. This scene requires several parameters when called, as shown:
 ```
 myScene = sceneEye('texturedPlane',...
@@ -25,6 +25,8 @@ For an example of this, take a look at [t_planarImage.m](https://github.com/Rend
 ```
 myScene = sceneEye('slantedBar','planeDistance',[distance(mm)])
 ```
+For an example of this, take a look at [t_slantedBarMTF.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/sceneEyeTutorials/t_slantedBarMTF.m).
+
 # Rendering speed
 
 Physically accurate ray-tracing is relatively slow and CPU bound. The speed of the rendering depends primarily on:
