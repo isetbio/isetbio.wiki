@@ -2,7 +2,7 @@ Simulating three-dimensional scenes enables us to learn more about the impact of
 
 One way to create three-dimensional scenes is to use the computer graphics methods implemented in the [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki). This toolbox works with the [eye model](3d-image-formation) methods to trace rays from the scene through a model of the human cornea and lens to create an optical image. That image is then encoded by the [cone mosaic](Cone mosaic).
 
-To low how to model using 3D images, refer to the [pbrt2iset wiki](https://github.com/RenderToolbox/pbrt2ISET/wiki).
+To learn how to model using 3D images, refer to the [pbrt2iset wiki](https://github.com/RenderToolbox/pbrt2ISET/wiki).
 
 # Scene Library
 We have created a small library of 3D PBRT scenes. After installing the RemoteDataToolbox, you can retrieve these scenes using the piPBRTFetch commands.  The piPBRTList command prints a list of the 3D PBRT scenes on the site.  This will change over time.
