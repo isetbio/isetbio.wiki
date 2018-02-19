@@ -1,15 +1,15 @@
-Simulating three-dimensional scenes enables us to learn more about the impact of depth on image encoding and provides a way to create stereo image pairs.
+Simulating three-dimensional scenes enables us to learn more about the impact of depth on image encoding.  Further, it provides a way to create stereo image pairs for understanding binocular vision.
 
-One way to create three-dimensional scenes is to use the computer graphics methods implemented in the [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki). This toolbox works with the [eye model](3d-image-formation) methods to trace rays from the scene through a model of the human cornea and lens to create an optical image. That image is then encoded by the [cone mosaic](Cone mosaic).
+We create three-dimensional scenes using the computer graphics methods implemented in the [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki). This toolbox works with the [scene eye model](3d-image-formation) methods to trace rays from the scene through a model of the human cornea and lens and create an optical image. That spectral irradiance image is encoded by the [cone mosaic](Cone mosaic).
 
-To learn how to model using 3D images, refer to the [pbrt2iset wiki](https://github.com/RenderToolbox/pbrt2ISET/wiki).
+The main explanation of how to model 3D images is the [pbrt2iset wiki](https://github.com/RenderToolbox/pbrt2ISET/wiki). We describe a few tips here.
 
 # Scene Library
-We have a number of scenes that work specifically with the sceneEye object and can be called when creating a new object:
+There is a small number of scenes in the repository that demonstrate the sceneEye object. 
 ```
 myScene = sceneEye('[scene name]')
 ```
-The available scenes are currently:
+The scenes are:
 * **numbersAtDepth**, 3D numbers placed at different distances from the eye. The value of the number indicates the distance, in millimeters. Each number is scaled in size based on its distance so that together, the numbers appear to be the same size on the retina. 
 * **chessSet**, a to-scale chess set with a ruler placed in the middle of the board. The default eye is placed near the edge of the board looking through the chess pieces. 
 * **texturedPlane**, a blank plane that is placed perpendicular to the optical axis so that it is facing the eye. An arbitrary texture can be "pasted" on to the plane and the place can be moved away and toward the eye. This scene requires several parameters when called, as shown:
