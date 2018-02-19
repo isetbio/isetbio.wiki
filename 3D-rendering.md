@@ -4,7 +4,7 @@ We create three-dimensional scenes using the computer graphics methods implement
 
 The main explanation of how to model 3D images is the [pbrt2iset wiki](https://github.com/RenderToolbox/pbrt2ISET/wiki). We describe a few tips here.
 
-# SceneEye class
+## SceneEye class
 The **sceneEye** class is a special type of scene object. While the scene structure defines the 2D spectral radiance, the sceneEye class contains PBRT parameters necessary to call the docker container that renders the optical image.  
 
 The ISETBIO repository includes a small number of scenes that are useful for testing the sceneEye object.
@@ -34,7 +34,7 @@ myScene = sceneEye('slantedBar','planeDistance',[distance(mm)])
 ```
 See [t_slantedBarMTF.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/sceneEyeTutorials/t_slantedBarMTF.m) for more information. 
 
-# Rendering speed
+## Rendering speed
 
 Physically accurate ray-tracing speed depends on
 
@@ -48,12 +48,12 @@ We recommend rendering small images with a low number of rays before rendering y
 
 We are always looking for ways to speed up rendering; but, our primary focus is simulating realistic retinal images. As a result, we are not pursuing rendering engines that achieve a nice looking picture that is not physically accurate.  Instead, we are working on tools that render many images in parallel on Google Cloud.  This speeds up rendering small video sequences, stereo images, or images from camera arrays.
 
-# PBRT-V2 Docker
+## PBRT-V2-Spectral Docker
 This is the source code for our [modified version of PBRT, pbrt-v2-spectral](https://github.com/scienstanford/pbrt-v2-spectral). This code is compiled in the docker container and contains the ray-tracing code that reads in parameters of the human eye and traces through them. The tracing is done through refraction of rays as they travel through each surface and medium and the Navarro model of the human eye.  The docker commands that build the container for [pbrt-v2-spectral are here](https://github.com/vistalab/docker/blob/master/utils/pbrt/Dockerfile). 
 
 The implementation for the Navarro eye required both spherical and biconic surfaces.
 
-# History
+## History
 Starting with the [RenderToolbox project](https://github.com/RenderToolbox/RenderToolbox4/wiki), the Brainard Lab began using computer graphics to create controlled and yet realistic input for both psychophysical experiments and for simulation.  The Wandell Lab joined this effort, focusing on integrating [Physically Based Rendering](http://www.pbrt.org/) into the toolbox that could serve as quantitative three-dimensional scenes to serve as input to is now [ISETCAM](https://github.com/imageval/isetcam/wiki). 
 
 The RenderToolbox4 toolbox has additional capabilities that support 3D model generation; the pbrt2ISET toolbox is a restricted, and therefore simpler, effort in the same direction.
