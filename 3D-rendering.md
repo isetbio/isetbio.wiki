@@ -5,20 +5,21 @@ We create three-dimensional scenes using the computer graphics methods implement
 The main explanation of how to model 3D images is the [pbrt2iset wiki](https://github.com/RenderToolbox/pbrt2ISET/wiki). We describe a few tips here.
 
 # Scene Library
-There is a small number of scenes in the repository that demonstrate the sceneEye object. These are
+The sceneEye class is a special type of scene object, called the sceneEye.  This scene differs from the spectral radiance that we create in the scene structure.  The sceneEye class contains the parameters necessary to render the optical image using the PBRT docker container.  
+
+The repository includes a small number of scenes that are useful for testing the sceneEye object.
 
 * **numbersAtDepth**, 3D numbers placed at different distances from the eye. The value of the number indicates the distance, in millimeters. Each number is scaled in size based on its distance so that together, the numbers appear to be the same size on the retina. 
 * **chessSet**, a to-scale chess set with a ruler placed in the middle of the board. The default eye is placed near the edge of the board looking through the chess pieces. 
 * **texturedPlane**, a blank plane that is placed perpendicular to the optical axis so that it is facing the eye. 
 
-The sceneEye function produces a special type of scene object, called the sceneEye.  This scene differs from the spectral radiances scenes - it has the parameters necessary to render the scene using the PBRT docker image.  Here is an example that create a sceneEye and then renders the optical image:
+This example creates a sceneEye object and then invokes the render method to produce the optical image structure.
 
 ```
 myScene = sceneEye('numbersAtDepth');
 myOI = myScene.render;
 ieAddObject(myOI); oiWindow;
 ```
-
 An arbitrary texture can be "pasted" on to the plane and the place can be moved away and toward the eye. This scene requires several parameters when called, as shown:
 ```
 myScene = sceneEye('texturedPlane',...
