@@ -4,7 +4,7 @@ We create three-dimensional scenes using the computer graphics methods implement
 
 The main explanation of how to model 3D images is the [pbrt2iset wiki](https://github.com/RenderToolbox/pbrt2ISET/wiki). We describe a few tips here.
 
-# Scene Library
+# SceneEye examples
 The sceneEye class is a special type of scene object, called the sceneEye.  This scene differs from the spectral radiance that we create in the scene structure.  The sceneEye class contains the parameters necessary to render the optical image using the PBRT docker container.  
 
 The repository includes a small number of scenes that are useful for testing the sceneEye object.
