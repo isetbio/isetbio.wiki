@@ -11,11 +11,12 @@ There is a small number of scenes in the repository that demonstrate the sceneEy
 * **chessSet**, a to-scale chess set with a ruler placed in the middle of the board. The default eye is placed near the edge of the board looking through the chess pieces. 
 * **texturedPlane**, a blank plane that is placed perpendicular to the optical axis so that it is facing the eye. 
 
-The sceneEye function produces a special type of scene object, called the sceneEye.  This scene differs from the spectral radiances scenes - it has the parameters necessary to render the scene using the PBRT docker image.  An example that create a sceneEye and then renders the optical image is this:
+The sceneEye function produces a special type of scene object, called the sceneEye.  This scene differs from the spectral radiances scenes - it has the parameters necessary to render the scene using the PBRT docker image.  Here is an example that create a sceneEye and then renders the optical image:
 
 ```
 myScene = sceneEye('numbersAtDepth');
 myOI = myScene.render;
+ieAddObject(myOI); oiWindow;
 ```
 
 An arbitrary texture can be "pasted" on to the plane and the place can be moved away and toward the eye. This scene requires several parameters when called, as shown:
