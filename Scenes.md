@@ -30,7 +30,7 @@ Scene parameters are read and written using the `sceneGet(scene, ...)` and `scen
 The function `scenePlot(scene,...)` is a gateway that makes it easy to generate many figures.
 
 ## 3D scenes
-We can also generate 3D scenes using computer graphics methods and the [pbrt2ISET repository](https://github.com/RenderToolbox/pbrt2ISET/wiki).  The _sceneEye_ class renders the images as retinal irradiance and also produces pixel-level labels of the scene materials and objects.
+We can also generate 3D scenes using computer graphics methods and the [iset3d repository](https://github.com/isetcam/iset3d/wiki).  The _sceneEye_ class renders the images as retinal irradiance and also produces pixel-level labels of the scene materials and objects.
 
 #### Notes
 
