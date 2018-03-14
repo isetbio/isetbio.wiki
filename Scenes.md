@@ -1,4 +1,4 @@
-* The live script **tls_sceneIntroduction.mlx** and script [t_sceneIntroduction.m](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/t_sceneIntroduction.m) contain example code.
+* The script [t_sceneIntroduction.m](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/t_sceneIntroduction.m) contains example code.
 * For more information see [scene data and methods](scene-pages)
 ***
 Simulations benefit from the ability to have very realistic descriptions of the scene (spectral radiance).  In the early days of simulation, many people were satisfied with RGB files as approximations.  Adding spectral information was a step forward (e.g., ISET).  Adding three-dimensional information and plenoptic functions (also known as light fields) is another step forward.
