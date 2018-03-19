@@ -1,8 +1,8 @@
 Simulating three-dimensional scenes enables us to learn more about the impact of depth on image encoding.  Further, it provides a way to create stereo image pairs for understanding binocular vision.
 
-We create three-dimensional scenes using the computer graphics methods implemented in the [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki). This toolbox works with the [scene eye model](3d-image-formation) methods to trace rays from the scene through a model of the human cornea and lens and create an optical image. That spectral irradiance image is encoded by the [cone mosaic](Cone mosaic).
+We create three-dimensional scenes using the computer graphics methods implemented in the [iset3d toolbox](https://github.com/isetcam/iset3d/wiki). This toolbox works with the [scene eye model](3d-image-formation) methods to trace rays from the scene through a model of the human cornea and lens and create an optical image. That spectral irradiance image is encoded by the [cone mosaic](Cone mosaic).
 
-The main explanation of how to model 3D images is the [pbrt2iset wiki](https://github.com/RenderToolbox/pbrt2ISET/wiki). We describe a few tips here.
+The main explanation of how to model 3D images is the [iset3d wiki](https://github.com/isetcam/iset3d/wiki). We describe a few tips here.
 
 ## SceneEye class
 The **sceneEye** class is a special type of scene object. While the scene structure defines the 2D spectral radiance, the sceneEye class contains PBRT parameters necessary to call the docker container that renders the optical image.  
