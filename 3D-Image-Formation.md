@@ -10,13 +10,13 @@ The rendering methods for 3D scenes are encapsulated in the ISETBIO "sceneEye" o
 # Installation instructions
 To render in 3D and use the _sceneEye_ object, follow install 
 
-* [iset3d toolbox](https://github.com/isetcam/iset3d/wiki). 
+* [iset3d toolbox](https://github.com/ISETCAM/iset3d/wiki). 
 * docker
 
 Installation instructions are have been tested extensively on OSX and Linux (Ubuntu), but little on Windows or Red Hat.
 
 # Tutorial scripts
-We have a [few tutorial scripts](https://github.com/isetcam/iset3d/tree/master/sceneEyeTutorials) in the iset3d repo. We recommend starting with [t_rayTracingIntroduction.m](https://github.com/isetcam/iset3d/blob/master/tutorials/t_rayTracingIntroduction.m), which runs through the basics of using the sceneEye object.
+We have a [few tutorial scripts](https://github.com/isetcam/iset3d/tree/master/sceneEyeTutorials) in the iset3d repo. We recommend starting with [t_rayTracingIntroduction.m](https://github.com/ISETCAM/iset3d/blob/master/sceneEyeTutorials/t_rayTracingIntroduction.m), which runs through the basics of using the sceneEye object.
 
 # SceneEye 
 The virtual 3D scene and human optics along with the rendering parameters, are defined in the [sceneEye object](https://github.com/isetbio/isetbio/tree/master/isettools/sceneEye). To create a new sceneEye object, call it with a string defining the PBRT scene you would like to render. For example:
