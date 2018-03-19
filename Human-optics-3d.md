@@ -5,7 +5,7 @@
 ***
 
 # Installation
-3D optics calculations use both isetbio and [iset3d](https://github.com/isetcam/iset3d/wiki). That toolbox requires that you install Docker on your computer.
+3D optics calculations use both isetbio and [iset3d](https://github.com/isetcam/iset3d/wiki). See the installation instructions there.  Note: that toolbox requires that you install Docker on your computer.
 
 Installation instructions are have been tested extensively on OSX and Linux (Ubuntu), but little on Windows or Red Hat.
 
