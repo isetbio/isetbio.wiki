@@ -5,7 +5,7 @@
 
 ***
 
-# Installation instructions
+# Installation
 3D optics calculations use both isetbio and [iset3d](https://github.com/isetcam/iset3d/wiki). To apply these methods, you must install 
 
 * [iset3d toolbox](https://github.com/isetcam/iset3d/wiki). 
@@ -13,7 +13,7 @@
 
 Installation instructions are have been tested extensively on OSX and Linux (Ubuntu), but little on Windows or Red Hat.
 
-# Tutorial scripts
+# Tutorials
 We have a [few tutorial scripts](https://github.com/ISETCAM/iset3d/blob/master/sceneEyeTutorials) in the iset3d repo. The script [t_rayTracingIntroduction.m](https://github.com/ISETCAM/iset3d/blob/master/sceneEyeTutorials/t_rayTracingIntroduction.m) runs through the basics of using the sceneEye object.
 
 The basic steps of the calculation are:
