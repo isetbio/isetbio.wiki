@@ -8,7 +8,10 @@ We render virtual, 3D scenes through the [Navarro model](https://www.osapublishi
 
 Installation instructions are have been tested extensively on OSX and Linux (Ubuntu), but little on Windows or Red Hat.
 
-# Calculation
+# Tutorial scripts
+We have a [few tutorial scripts](https://github.com/ISETCAM/iset3d/blob/master/sceneEyeTutorials) in the iset3d repo. The script [t_rayTracingIntroduction.m](https://github.com/ISETCAM/iset3d/blob/master/sceneEyeTutorials/t_rayTracingIntroduction.m) runs through the basics of using the sceneEye object.
+
+The basic steps of the calculation are:
 
 * Create a sceneEye object
 * Specify a 3D scene that can be rendered using iset3d (PBRT)
@@ -16,9 +19,6 @@ Installation instructions are have been tested extensively on OSX and Linux (Ubu
 * Use iset3d rendering to trace light rays from the scene through the Navarro optics model
 
 The calculation returns a geometrically accurate spectral irradiance at the retina in an ISETBIO optical image. The returned oi structure can be used with the ISETBIO modeling tools (e.g. cones, RGC, etc.).
-
-# Tutorial scripts
-We have a [few tutorial scripts](https://github.com/ISETCAM/iset3d/blob/master/sceneEyeTutorials) in the iset3d repo. The script [t_rayTracingIntroduction.m](https://github.com/ISETCAM/iset3d/blob/master/sceneEyeTutorials/t_rayTracingIntroduction.m) runs through the basics of using the sceneEye object.
 
 # SceneEye 
 The virtual 3D scene and human optics rely on the [sceneEye object](https://github.com/isetbio/isetbio/tree/master/isettools/sceneEye). This is a special type of optics that includes enough information to invoke the 3D ray tracing software.
