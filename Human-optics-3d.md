@@ -1,6 +1,6 @@
 * ISETBIO can calculate the retinal spectral irradiance from a 3D scene. 
 * See [3d scene rendering](https://github.com/isetbio/isetbio/wiki/3D-rendering) for generating scene spectral radiance
-* The scene spectral radiance is passed through the [Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273) of accommodated human optics, returning the retinal spectral irradiance.
+* The scene spectral radiance uses the sceneEye object to apply the [Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273) of accommodated human optics, returning the retinal spectral irradiance.
 
 ***
 
