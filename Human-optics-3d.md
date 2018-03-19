@@ -1,4 +1,8 @@
-We render virtual, 3D scenes through the [Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273) of an accommodated human optics.  The calculation converts the scene spectral radiance to the retinal spectral irradiance. 
+* We describe the sceneEye approach for rendering 3D scenes
+
+* ISETBIO can be used to calculate the retinal spectral irradiance expected from a computer graphics 3D scene. The scene generated using physically based ray tracing software and then passed through the [Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273) of an accommodated human optics.  This calculation converts the scene spectral radiance to the retinal spectral irradiance.
+
+***
 
 # Installation instructions
 3D optics calculations use both isetbio and [iset3d](https://github.com/isetcam/iset3d/wiki). To apply these methods, you must install 
