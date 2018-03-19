@@ -18,10 +18,12 @@ Installation instructions are have been tested extensively on OSX and Linux (Ubu
 The calculation returns a geometrically accurate spectral irradiance at the retina in an ISETBIO optical image. The returned oi structure can be used with the ISETBIO modeling tools (e.g. cones, RGC, etc.).
 
 # Tutorial scripts
-We have a [few tutorial scripts](https://github.com/RenderToolbox/pbrt2ISET/tree/master/sceneEyeTutorials) in the pbrt2ISET repo. We recommend starting with [t_rayTracingIntroduction.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/tutorials/t_rayTracingIntroduction.m), which runs through the basics of using the sceneEye object.
+We have a [few tutorial scripts](https://github.com/ISETCAM/iset3d/blob/master/sceneEyeTutorials) in the iset3d repo. The script [t_rayTracingIntroduction.m](https://github.com/ISETCAM/iset3d/blob/master/sceneEyeTutorials/t_rayTracingIntroduction.m) runs through the basics of using the sceneEye object.
 
 # SceneEye 
-The virtual 3D scene and human optics along with the rendering parameters, are defined in the [sceneEye object](https://github.com/isetbio/isetbio/tree/master/isettools/sceneEye). To create a new sceneEye object, call it with a string defining the PBRT scene you would like to render. For example:
+The virtual 3D scene and human optics rely on the [sceneEye object](https://github.com/isetbio/isetbio/tree/master/isettools/sceneEye). This is a special type of optics that includes enough information to invoke the 3D ray tracing software.
+
+To create a new sceneEye object, call it with a string defining the PBRT scene you would like to render. For example:
 
     myScene = sceneEye('numbersAtDepth');
 
@@ -37,13 +39,13 @@ The sceneEye parameters you are likely to change are:
 * The eccentricity of the retinal image (`myScene.eccentricity`).
 * The quality of the rendering (`myScene.numRays` and `myScene.numBounces`). These parameters lead to a tradeoff between speed and realism/noise in the final rendered image, and is a consequence of using 3D graphics ray-tracing. 
 
-These parameters are further described in the help documentation for sceneEye. In addition, examples and details on changing these parameters can be found in the tutorial scripts mentioned above. 
+These parameters are further described in the help documentation for sceneEye. Further details on on the parameters can be found in the [tutorial scripts](https://github.com/ISETCAM/iset3d/blob/master/sceneEyeTutorials). 
 
 After you have set the parameters, you can generate the retinal irradiance and render it as follows: 
 ```
 myScene.name = 'testExample'; 
 myOI = myScene.render; 
-vcAddAndSelectObject(myOI); 
+ieAddObject(myOI); 
 oiWindow;
 ```
 
