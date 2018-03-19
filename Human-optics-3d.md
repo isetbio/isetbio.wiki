@@ -44,11 +44,10 @@ These parameters are further described in the help documentation for sceneEye. F
 
 After you have set the parameters, you can generate the retinal irradiance and render it as follows: 
 ```
-piDockerConfig;
-myScene = sceneEye('numbersAtDepth');
-myOI = myScene.render; 
-ieAddObject(myOI); 
-oiWindow;
+piDockerConfig;                        % Makes sure docker environment is configured.
+myScene = sceneEye('numbersAtDepth');  % Create the scene
+oi = myScene.render;                   % Render it
+ieAddObject(oi); oiWindow;             % Bring up the OI window
 ```
 
 # NOTES
