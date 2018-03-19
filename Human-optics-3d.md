@@ -58,6 +58,10 @@ oiWindow;
 
 Eye movements
 
+Stereo simulations
+
+Accommodation simulations
+
 
 
 
