@@ -5,7 +5,7 @@ We have the ability to render virtual, 3D scenes through the human eye. Specific
 3. Use a customized ray-tracing software to trace light rays from the scene, through a geometrically and spectrally realistic optics model of the human eye ([accommodated Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273)), and onto the retina. 
 4. Return the "retinal irradiance" (optical image), which can be used with the ISETBIO modeling tools (e.g. cones, RGC, etc.).
 
-The rendering methods for 3D scenes are encapsulated in the ISETBIO "sceneEye" object. Because 3D rendering requires certain external tools, you must also install the  pbrt2ISET toolbox described in the [3d rendering section](3d-rendering). The pbrt2ISET methods handle the interface between MATLAB and the ray-tracing software.
+The rendering methods for 3D scenes are encapsulated in the ISETBIO "sceneEye" object. Because 3D rendering requires certain external tools, you must also install the  iset3d toolbox described in the [3d rendering section](3d-rendering). The iset3d methods handle the interface between MATLAB and the ray-tracing software.
 
 # Installation instructions
 To render in 3D and use the _sceneEye_ object, follow install 
@@ -16,7 +16,7 @@ To render in 3D and use the _sceneEye_ object, follow install
 Installation instructions are have been tested extensively on OSX and Linux (Ubuntu), but little on Windows or Red Hat.
 
 # Tutorial scripts
-We have a [few tutorial scripts](https://github.com/RenderToolbox/pbrt2ISET/tree/master/sceneEyeTutorials) in the pbrt2ISET repo. We recommend starting with [t_rayTracingIntroduction.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/tutorials/t_rayTracingIntroduction.m), which runs through the basics of using the sceneEye object.
+We have a [few tutorial scripts](https://github.com/isetcam/iset3d/tree/master/sceneEyeTutorials) in the iset3d repo. We recommend starting with [t_rayTracingIntroduction.m](https://github.com/isetcam/iset3d/blob/master/tutorials/t_rayTracingIntroduction.m), which runs through the basics of using the sceneEye object.
 
 # SceneEye 
 The virtual 3D scene and human optics along with the rendering parameters, are defined in the [sceneEye object](https://github.com/isetbio/isetbio/tree/master/isettools/sceneEye). To create a new sceneEye object, call it with a string defining the PBRT scene you would like to render. For example:
