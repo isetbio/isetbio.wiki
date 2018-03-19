@@ -1,4 +1,4 @@
-We have the ability to render virtual, 3D scenes through the human eye. Specifically, we:
+In combination with the [iset3d](https://github.com/isetcam/iset3d/wiki) repository, it is possible to render virtual, 3D scenes through a model of the human optics. Specifically, we:
 
 1. Load a synthetic, 3D scene from a library of scenes.
 2. Set the rendering parameters.
