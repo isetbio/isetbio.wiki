@@ -10,7 +10,7 @@ The rendering methods for 3D scenes are encapsulated in the ISETBIO "sceneEye" o
 # Installation instructions
 To render in 3D and use the _sceneEye_ object, follow install 
 
-* [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki). 
+* [iset3d toolbox](https://github.com/isetcam/iset3d/wiki). 
 * docker
 
 Installation instructions are have been tested extensively on OSX and Linux (Ubuntu), but little on Windows or Red Hat.
