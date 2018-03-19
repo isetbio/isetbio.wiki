@@ -1,5 +1,5 @@
-* ISETBIO can calculate the retinal spectral irradiance from a 3D scene. 
-* See [3d scene rendering](https://github.com/isetbio/isetbio/wiki/3D-rendering) for generating scene spectral radiance
+* ISETBIO can calculate the retinal spectral irradiance of a 3D scene
+* [3d scene rendering](https://github.com/isetbio/isetbio/wiki/3D-rendering) describes generating scene spectral radiance
 * The sceneEye object applies the [Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273) of accommodated human optics and returns the retinal spectral irradiance.
 
 ***
@@ -45,7 +45,7 @@ These parameters are further described in the help documentation for sceneEye. F
 After you have set the parameters, you can generate the retinal irradiance and render it as follows: 
 ```
 piDockerConfig;                        % Makes sure docker environment is configured.
-myScene = sceneEye('numbersAtDepth');  % Create the scene
+myScene = sceneEye('numbersAtDepth');  % Create the sceneEye object and identify the scene
 oi = myScene.render;                   % Render it
 ieAddObject(oi); oiWindow;             % Bring up the OI window
 ```
