@@ -1,7 +1,7 @@
-* ISETBIO can be used to calculate the retinal spectral irradiance expected from a computer graphics 3D scene. 
-* The scene is generated using physically based ray tracing software 
-* The scene spectral radiance is passed through the [Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273) of an accommodated human optics.  
-* This calculation returns the retinal spectral irradiance.
+* ISETBIO can calculate the retinal spectral irradiance from a 3D scene. 
+* The 3D scene spectral radiance is generated using physically based ray tracing (PBRT) software 
+* The scene spectral radiance is passed through the [Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273) of accommodated human optics.  
+* The calculation returns the retinal spectral irradiance.
 
 ***
 
@@ -53,6 +53,10 @@ myOI = myScene.render;
 ieAddObject(myOI); 
 oiWindow;
 ```
+
+### NOTES
+
+Eye movements
 
 
 
