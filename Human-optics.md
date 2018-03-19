@@ -1,11 +1,13 @@
-In combination with the [iset3d](https://github.com/isetcam/iset3d/wiki) repository, it is possible to render virtual, 3D scenes through a model of the human optics. Specifically, we:
+We render virtual, 3D scenes through the [Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273) of an accommodated human optics.  The calculation converts the scene spectral radiance to the retinal spectral irradiance. 
 
-1. Load a synthetic, 3D scene from a library of scenes.
-2. Set the rendering parameters.
-3. Use a customized ray-tracing software to trace light rays from the scene, through a geometrically and spectrally realistic optics model of the human eye ([accommodated Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273)), and onto the retina. 
-4. Return the "retinal irradiance" (optical image), which can be used with the ISETBIO modeling tools (e.g. cones, RGC, etc.).
+3D optics calculations use both isetbio and [iset3d](https://github.com/isetcam/iset3d/wiki). The logical steps are:
 
-The rendering methods for 3D scenes are encapsulated in the ISETBIO "sceneEye" object. Because 3D rendering requires certain external tools, you must also install the  pbrt2ISET toolbox described in the [3d rendering section](3d-rendering). The pbrt2ISET methods handle the interface between MATLAB and the ray-tracing software.
+* Create a sceneEye object
+* Specify a 3D scene that can be rendered using iset3d (PBRT)
+* Set the rendering parameters.
+* Use iset3d rendering to trace light rays from the scene through the Navarro optics model
+
+The calculation returns a geometrically accurate spectral irradiance at the retina in an ISETBIO optical image. The returned oi structure can be used with the ISETBIO modeling tools (e.g. cones, RGC, etc.).
 
 # Installation instructions
 To render in 3D and use the _sceneEye_ object, follow install 
