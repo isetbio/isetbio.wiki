@@ -11,7 +11,7 @@
    * [Cone isolation](Cone-isolating-stimuli)
 * [Retinal image (OI)](Retinal-image)
    * [Human optics 2D](OI-Sequences)
-   * [Human optics 3D](Human-optics)
+   * [Human optics 3D](Human-optics-3d)
 * [Eye movements](Eye-movements)
 * [Cone mosaic](Cone-mosaic)
 * [Bipolar cells](bipolar)
