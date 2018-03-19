@@ -17,7 +17,7 @@ The basic steps of the calculation are:
 * Create a sceneEye object
 * Specify a 3D scene that can be rendered using iset3d (PBRT)
 * Set the rendering parameters.
-* Use iset3d rendering to trace light rays from the scene through the Navarro optics model
+* Use the sceneEye.render method to trace scene rays through the Navarro optics model
 
 The calculation returns a geometrically accurate spectral irradiance at the retina in an ISETBIO optical image. The returned oi structure can be used with the ISETBIO modeling tools (e.g. cones, RGC, etc.).
 
