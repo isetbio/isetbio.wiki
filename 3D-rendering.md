@@ -15,6 +15,7 @@ The ISETBIO repository includes a small number of scenes that are useful for tes
 
 This example creates a sceneEye object and then invokes the render method to produce the optical image structure.
 ```
+if ~piDockerExists, piDockerConfig; end
 myScene = sceneEye('numbersAtDepth');
 myOI = myScene.render;
 ieAddObject(myOI); oiWindow;
