@@ -1,11 +1,12 @@
-# Introduction
+# **Introduction**
 An increasing portion of the isetbio code base is in the form of classes. This page shall cover documentation guidelines for them.
 
 See [Documentation & Formatting](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting) for links to documentation for other code types (objects, methods, tutorials, etc.)
 
 We've adopted certain formatting and style guidelines for the header comment for classes within the ISETBIO scope. The header comment has both required and optional headings. We also try to include a short, fully executable example of how to initiate the class in block comments at the top of the source code. These examples are placed in an optional Examples section of the code after the required headings. Since the developers often return to view these examples, which may be selected and executed from the Command Window in the MATLAB editor, we believe they are useful and should be included when possible. Body text in the required headings's Description section should indicate whether the code contains such examples.
 
-# Required Headings in Header Comment
+# **Header**
+## Required Headings in Header Comment
 These headings and their content are intended to clarify the purpose of the class, and how to implement and use it.
 * **Short Description** - This is a one-line (<75 character) quick summary of the class's general purpose
 * **Syntax** - Show an example usage of the class initialization call. Body text is indented 3 spaces from the comment marker
@@ -57,7 +58,7 @@ Example header comment with the required headings:
 
     end
 
-# Examples
+## Examples
 Several of the classes have an extensive set of examples of actual functioning uses of the class. Examples are encapsulated in block comments, as shown below where we illustrate the format of the Optional Headings. Written using this block comment format, the examples can be run by a copy-and-paste directly from the code.
 
 The Examples section is separated from the rest of the sections by a preceding blank line. For this reason, the Examples do not show up immediately in help or doc calls. We made this decision because the examples can be lengthy and not all of them are immediately helpful to the function's significance.
@@ -66,7 +67,7 @@ Examples are the last section of a heading, always, and are removed from previou
 
 Please remember to comment at the end of the Required Headings's Description (see above) that there are examples, if there are.
 
-# Optional Headings in the Header Comment
+## Optional Headings in the Header Comment
 These headings are nice to have, but not required.
 
 * **References** - This section is for citations. Links and titles are very useful, and possibly more thorough explanations if you feel you cannot adequately cover everything in the description section. Aside from being 4 spaces indented from the comment marker, we have not established anything too restrictive about formatting for this section
@@ -158,7 +159,7 @@ An example header comment including optional headings:
 
     end
 
-# Spacing requirements summary:
+## Header spacing requirements summary:
 * General:
    * Line length is capped at 75 characters.
    * All section headers are one space offset from the comment marker, and with the exception of the Optional key/value pairs section, follow Title casing. (First letter of all words is capitalized).
@@ -174,3 +175,37 @@ An example header comment including optional headings:
    * Notes, typically a bulleted list, with the asterisk marker 4 spaces offset from comment marker. The Text is one space offset from that. Individual notes follow the format [Note: XXX - Body] where XXX are the initials of the note's author and Body is the body text of the notes.
    * See Also body text is 4 spaces offset from comment marker
    * History has dates in the format MM/DD/YY offset from the comment marker by 4 spaces, then commenting individual's initials offset by 2 spaces, and the body of the change summary offset by an additional 2 spaces.
+
+# # Body
+In addition to the heading, there are formatting specifications associated with the body text of a class.
+* General:
+   * Line length is capped at 75 characters.
+   * All comments are at minimum one space offset from the comment marker.
+* Properties - Property comments should conform to the following style:
+    * Should be immediately above the property
+    * Property name should be one space offset from comment marker, and in lowerCamelCase
+    * Line with property name should contain a *short* description (maintain line length constraints) offset from property name by a spaced dash ' - '
+    * Additional information or a longer description if desired, is included in subsequent lines, indented from the comment marker by three spaces. This is visible for if a user requests *'help \<class\>.\<property\>'*, such as *'help coneMosaicHex.marginF'*
+
+Example of correctly-formatted properties, from the private coneHexMosaic properties.
+
+    % resamplingFactor - The resampling factor.
+    resamplingFactor
+
+    % marginF - Factor determining how much more mosaic to compute.
+    %   more (if > 1) or less (if < 1).
+    marginF
+
+    % sConeMinDistanceFactor - min distance between neighboring S-cones
+    %   This will make the S-cone lattice semi-regular
+    %   min dist = f * local cone separation.
+    sConeMinDistanceFactor
+* Methods & Embedded Functions
+    * The constructor should be commented as if it was a function.
+    * Method/function declarations should have a short description immediately preceding them. This is primarily for ease, as calling *'help \<class\>.\<function\>'* will return information from the implementation text if available. An example is *'help coneHexMosaic.displayInfo'*
+    * Embedded functions should be commented in the same fashion as standalone functions, and follow all of the codes and conventions described in [Function Documentation](https://github.com/isetbio/isetbio/wiki/Function-Documentation)
+
+Example of formatted declaration.
+
+        % Visualize different aspects of the hex grid
+        hFig = visualizeGrid(obj, varargin);
