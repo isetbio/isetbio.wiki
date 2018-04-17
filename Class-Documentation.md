@@ -203,7 +203,7 @@ Example of correctly-formatted properties, from the private coneHexMosaic proper
 * Methods & Embedded Functions
     * The constructor should be commented as if it was a function.
     * Method/function declarations should have a short description immediately preceding them. This is primarily for ease of reading the code itself.  Calling *'help \<class\>.\<function\>'* will return information from the header comment of the implementation of the function if available (which it should be). An example is *'help coneHexMosaic.displayInfo'*
-    * Embedded functions should be commented in the same fashion as standalone functions, and follow all of the codes and conventions described in [Function Documentation](https://github.com/isetbio/isetbio/wiki/Function-Documentation)
+    * Embedded functions (that is functions that are implemented in the same file as the constructor) should be commented in the same fashion as standalone functions, and follow all of the codes and conventions described in [Function Documentation](https://github.com/isetbio/isetbio/wiki/Function-Documentation)
 
 Example of formatted declaration.
 
