@@ -1,7 +1,7 @@
 # **Introduction**
-An increasing portion of the isetbio code base is in the form of classes. This page shall cover documentation guidelines for them.
+An increasing portion of the isetbio code base is in the form of classes. This page covers documentation guidelines for these.
 
-See [Documentation & Formatting](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting) for links to documentation for other code types (objects, methods, tutorials, etc.)
+See [Documentation & Formatting](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting) for links to documentation for other code types (functions, tutorials, etc.)
 
 We've adopted certain formatting and style guidelines for the header comment for classes within the ISETBIO scope. The header comment has both required and optional headings. We also try to include a short, fully executable example of how to initiate the class in block comments at the top of the source code. These examples are placed in an optional Examples section of the code after the required headings. Since the developers often return to view these examples, which may be selected and executed from the Command Window in the MATLAB editor, we believe they are useful and should be included when possible. Body text in the required headings's Description section should indicate whether the code contains such examples.
 
