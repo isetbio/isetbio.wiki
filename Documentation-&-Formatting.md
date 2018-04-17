@@ -3,6 +3,6 @@ Several members of the ISETBIO team are fans of Don Knuth's concept of [Literate
 Our documenation standards vary with the type of code file being documented.
 
 * [Functions](Function-Documentation)
-* Classes and Methods
+* [Classes and Methods](https://github.com/isetbio/isetbio/wiki/Class-Documentation)
 * Tutorials
 * Contents Files
