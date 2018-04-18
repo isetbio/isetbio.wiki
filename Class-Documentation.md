@@ -51,6 +51,7 @@ Example header comment with the required headings:
     %                            use the eccentricity-based cone density.
     %                            Default False.
     %    'customLambda'        - Double. Custom micron cone spacing distance.
+    %                            Default is [].
     %    'customInnerSegmentDiameter'
     %                          - Double. Custom diameter for the inner segment.
     %                            Default is pigment.pdWidth from super class.
@@ -111,6 +112,7 @@ An example header comment including optional headings:
     %                            use the eccentricity-based cone density.
     %                            Default False.
     %    'customLambda'        - Double. Custom micron cone spacing distance.
+    %                            Default is [].
     %    'customInnerSegmentDiameter'
     %                          - Double. Custom diameter for the inner segment.
     %                            Default is pigment.pdWidth from super class.
@@ -128,9 +130,9 @@ An example header comment including optional headings:
 
     % Examples:
     %{
-        resamplingFactor   * 8;
-        eccBasedConeDensity   * true;
-        customLambda   * 3.0;
+        resamplingFactor = 8;
+        eccBasedConeDensity = true;
+        customLambda = 3.0;
         % If not passed (or set to []) @coneMosaiHex chooses the cone spacing
         % based on the eccentricity of the mosaic as determined by the
         % coneSizeReadData function. If set to a value (specified in microns),
@@ -138,7 +140,7 @@ An example header comment including optional headings:
         % 'eccBasedConeDensity' param is  set to true, the 'customLambda' param
         % is ignored.
 
-        customInnerSegmentDiameter   * 2.5;
+        customInnerSegmentDiameter = 2.5;
         % If not passed (or set to []) @coneMosaiHex chooses the default
         % pigment.pdWidth, pigment.pdHeight values from its superclass. If it
         % set to a value (specified in microns) @coneMosaicHex sets
@@ -146,7 +148,7 @@ An example header comment including optional headings:
         % squareSizeFromCircularAperture(...
         % customInnerSegmentDiameter).
 
-        cMosaicHex   * coneMosaicHex(resamplingFactor, ...
+        cMosaicHex = coneMosaicHex(resamplingFactor, ...
         'name', 'the hex mosaic', ...
         'fovDegs', 0.35, ...
         'eccBasedConeDensity', eccBasedConeDensity, ...
