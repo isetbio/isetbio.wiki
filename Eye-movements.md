@@ -2,7 +2,7 @@
 The ISETBIO fixational eye movement model was implemented by Nicolas Cottaris, based on the published work from Engbert, Mergenthaler, Rucci and others cited at the end of this page.  The model comprises several components that each contribute to how the eye position is updated from time-step to time-step.
 
 <p align="center">
-<img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementModel.png" width="576" height="192">
+<img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementModel.png">
 </p>
 
 
