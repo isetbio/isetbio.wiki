@@ -68,7 +68,7 @@ cm.window;
 
 ### Implementation
 
-The fixational eye movement object is complex with many parameters.  Please visit the [fixational eye movement p0age](fixactionalEM) for more explanations.  A few highlights here:
+The fixational eye movement object is complex with many parameters.  Please visit the [fixational eye movement page](fixactionalEM) for more explanations.  A few highlights here:
 
 
 
