@@ -65,6 +65,13 @@ cm.compute(ois, ...
     'currentFlag', false);
 cm.window;
 ```
+
+### Implementation
+
+The fixational eye movement object is complex with many parameters.  Please visit the [fixational eye movement p0age](fixactionalEM) for more explanations.  A few highlights here:
+
+
+
 ### References
 
 1. Modeling the control of fixational eye movements with neurophysiological delays (2007).K Mergenthaler, R Engbert. _Physical Review Letters_ **98** (13), 138104
