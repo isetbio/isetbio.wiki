@@ -41,7 +41,7 @@ Notice that the coneMosaicHex has the S-cones absent in the center, but present 
 
 ### Eye movements in a cone mosaic
 
-This code makes a movie of a harmonic with eye movements.  When the rectangular cone mosaic window comes up, use the pulldown menu to view the move.
+This code makes a movie of a harmonic with eye movements, in this case for a rectangular cone mosaic.  When the cone mosaic window comes up, use the pulldown menu to view the move.
 
 ```
 % Here is a harmonic
