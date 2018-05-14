@@ -18,7 +18,7 @@ impulse = oisCreate('impulse', 'add', stimWeights, ...
 
 % Create a hex cone mosaic
 fovDegs = sparams.fov * 0.8;      % A little smaller than the stimulus
-cm = coneMosaicHex(4,'fovDegs', fovDegs);
+cm = coneMosaicHex(9,'fovDegs', fovDegs);
 cm.integrationTime = 1e-3;        % Secs
 
 % Calculate how many eye movements are needed for this oi sequence
