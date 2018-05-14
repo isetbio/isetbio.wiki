@@ -4,8 +4,8 @@ The ISETBIO fixational eye movement model was implemented by Nicolas Cottaris, b
 The script `t_fixationalEyeMovementsToIsomerizations` illustrates how to create eye movements and plot the eye movement path on the cone mosaic.
 
 <p align="center">
-<img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementModel.png" width = 512>
-<img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementExample.png" width = 512>
+<img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementModel.png" width = 384>
+<img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementExample.png" width = 384>
 </p>
 
 
