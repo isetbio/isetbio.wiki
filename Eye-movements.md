@@ -37,9 +37,9 @@ emPlot(fixEM,'emMosaic','cone mosaic',cm,'visualized trial',1);
 <img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementExample.png" width = 384>
 </p>
 
-### Put the eye movements into a rectangular cone mosaic
+### Eye movements in a cone mosaic
 
-Run this code to make a little movie of a harmonic with some eye movements.
+This code makes a movie of a harmonic with eye movements.  When the rectangular cone mosaic window comes up, use the pulldown menu to view the move.
 
 ```
 % Here is a harmonic
@@ -57,7 +57,7 @@ eyeMovementsPerTrial = ...
     ois.maxEyeMovementsNumGivenIntegrationTime(cm.integrationTime);
 
 % Build the mosaic and show
-cm = coneMosaic('fovDegs', fovDegs);
+cm = coneMosaic('fovDegs', 0.5);
 cm.integrationTime = 1e-3;   % Secs;
 cm.compute(ois, ...
     'emPaths', fixEM.emPos, ...
