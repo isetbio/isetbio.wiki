@@ -5,17 +5,27 @@ The ISETBIO fixational eye movement model was implemented by Nicolas Cottaris, b
 <img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementModel.png" width = 384>
 </p>
 
+### Fixational eye movement methods
+The basic steps to create the eye movements are to create the fixational eye movement object and a cone mosaic.
+
 The script `t_fixationalEyeMovementsToIsomerizations` illustrates how to calculate eye movements and plot the path on the cone mosaic.  This code snippet produces the image below
 ```
+% Create an oi sequence (an impulse)
 sparams.fov = .4;
 stimWeights = zeros(1, 50); stimWeights(2:4) = 1;
 impulse = oisCreate('impulse', 'add', stimWeights, ...
     'sceneParameters', sparams);
-fovDegs = sparams.fov* 0.8;
-cm = coneMosaicHex(4,'fovDegs', fovDegs);
-cm.integrationTime = 1e-3;   % Secs;
-eyeMovementsPerTrial = impulse.maxEyeMovementsNumGivenIntegrationTime(cm.integrationTime);
 
+% Create a hex cone mosaic
+fovDegs = sparams.fov * 0.8;      % A little smaller than the stimulus
+cm = coneMosaicHex(4,'fovDegs', fovDegs);
+cm.integrationTime = 1e-3;        % Secs
+
+% Calculate how many eye movements are needed for this oi sequence
+eyeMovementsPerTrial = ...
+   impulse.maxEyeMovementsNumGivenIntegrationTime(cm.integrationTime);
+
+% Plot the eye movements overlaid on the cone mosaic
 fixEM = fixationalEM();
 fixEM.computeForConeMosaic(cm, eyeMovementsPerTrial, ...
     'nTrials', 1, ...
@@ -27,11 +37,34 @@ emPlot(fixEM,'emMosaic','cone mosaic',cm,'visualized trial',1);
 <img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementExample.png" width = 384>
 </p>
 
-### Fixational eye movement methods
-The basic steps to create the eye movements are to create the fixational eye movement object and a cone mosaic.
+### Put the eye movements into a rectangular cone mosaic
 
+Run this code to make a little movie of a harmonic with some eye movements.
 
+```
+% Here is a harmonic
+hparams(2) = harmonicP;
+hparams(2).freq = 6;
+hparams(2).GaborFlag = .2;
+hparams(1) = hparams(2);
+hparams(1).contrast = 0;
+sparams.fov = 1;
+stimWeights = ieScale(fspecial('gaussian', [1, 50], 15), 0, 1);
+ois = oisCreate('harmonic', 'blend', stimWeights, ...
+    'testParameters', hparams, 'sceneParameters', sparams);
 
+eyeMovementsPerTrial = ...
+    ois.maxEyeMovementsNumGivenIntegrationTime(cm.integrationTime);
+
+% Build the mosaic and show
+cm = coneMosaic('fovDegs', fovDegs);
+cm.integrationTime = 1e-3;   % Secs;
+cm.compute(ois, ...
+    'emPaths', fixEM.emPos, ...
+    'seed', 1, ...
+    'currentFlag', false);
+cm.window;
+```
 ### References
 
 Modeling the control of fixational eye movements with neurophysiological delays (2007).K Mergenthaler, R Engbert. Physical Review Letters 98 (13), 138104
