@@ -8,7 +8,7 @@ stimWeights = zeros(1, 50); stimWeights(2:4) = 1;
 impulse = oisCreate('impulse', 'add', stimWeights, ...
     'sceneParameters', sparams);
 fovDegs = sparams.fov* 0.8;
-cm = coneMosaicHex(4,'fovDegs', fovDegs);
+cm = coneMosaicHex(9,'fovDegs', fovDegs);
 cm.integrationTime = 1e-3;   % Secs;
 eyeMovementsPerTrial = impulse.maxEyeMovementsNumGivenIntegrationTime(cm.integrationTime);
 
