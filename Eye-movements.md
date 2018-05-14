@@ -37,6 +37,8 @@ emPlot(fixEM,'emMosaic','cone mosaic',cm,'visualized trial',1);
 <img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementExample.png" width = 384>
 </p>
 
+Notice that the coneMosaicHex has the S-cones absent in the center, but present just outside.  Also, notice that the packing density starts to shift from center to periphery, as well.
+
 ### Eye movements in a cone mosaic
 
 This code makes a movie of a harmonic with eye movements.  When the rectangular cone mosaic window comes up, use the pulldown menu to view the move.
