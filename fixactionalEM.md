@@ -1,0 +1,1 @@
+In which we go into much more detail about the fixational eye movement implementation, as well as the App that Nicolas wrote.
