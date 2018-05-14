@@ -1,10 +1,13 @@
 ### Introduction
-The ISETBIO fixational eye movement model was implemented by Nicolas Cottaris, based on the published work from Engbert, Mergenthaler, Rucci and others cited at the end of this page.  The model comprises several components that each contribute to how the eye position is updated from time-step to time-step.
-
-The script `t_fixationalEyeMovementsToIsomerizations` illustrates how to create eye movements and plot the eye movement path on the cone mosaic.
+The ISETBIO fixational eye movement model was implemented by Nicolas Cottaris, based on the published work from Engbert, Mergenthaler, Rucci and others cited at the end of this page.  The fixational eye movement model comprises several components that each contribute to how the eye position is updated from time-step to time-step.  These are illustrated in the flow diagram.
 
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementModel.png" width = 384>
+</p>
+
+The script `t_fixationalEyeMovementsToIsomerizations` illustrates how to calculate eye movements and plot the path on the cone mosaic.
+
+<p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementExample.png" width = 384>
 </p>
 
