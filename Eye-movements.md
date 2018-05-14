@@ -44,12 +44,10 @@ This code makes a movie of a harmonic with eye movements.  When the rectangular 
 ```
 % Here is a harmonic
 hparams(2) = harmonicP;
-hparams(2).freq = 6;
-hparams(2).GaborFlag = .2;
-hparams(1) = hparams(2);
-hparams(1).contrast = 0;
-sparams.fov = 1;
-stimWeights = ieScale(fspecial('gaussian', [1, 50], 15), 0, 1);
+hparams(2).freq = 6; hparams(2).GaborFlag = .2; 
+hparams(1) = hparams(2); hparams(1).contrast = 0;
+stimWeights = ieScale(fspecial('gaussian', [1, 50], 15), 0, 1);  % Time series weights
+sparams.fov = 1;   % Scene field of view
 ois = oisCreate('harmonic', 'blend', stimWeights, ...
     'testParameters', hparams, 'sceneParameters', sparams);
 
@@ -57,7 +55,7 @@ eyeMovementsPerTrial = ...
     ois.maxEyeMovementsNumGivenIntegrationTime(cm.integrationTime);
 
 % Build the mosaic and show
-cm = coneMosaic('fovDegs', 0.5);
+cm.fov = sparams.fov * 0.6;      % A little smaller than the stimulus
 cm.integrationTime = 1e-3;   % Secs;
 cm.compute(ois, ...
     'emPaths', fixEM.emPos, ...
