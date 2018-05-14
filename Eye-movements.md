@@ -11,7 +11,8 @@ The script `t_fixationalEyeMovementsToIsomerizations` illustrates how to calcula
 <img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementExample.png" width = 384>
 </p>
 
-
+### Fixational eye movement methods
+The basic steps to create the eye movements are to create the fixational eye movement object and a cone mosaic.
 
 
 
