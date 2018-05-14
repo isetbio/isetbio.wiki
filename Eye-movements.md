@@ -5,7 +5,23 @@ The ISETBIO fixational eye movement model was implemented by Nicolas Cottaris, b
 <img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementModel.png" width = 384>
 </p>
 
-The script `t_fixationalEyeMovementsToIsomerizations` illustrates how to calculate eye movements and plot the path on the cone mosaic.
+The script `t_fixationalEyeMovementsToIsomerizations` illustrates how to calculate eye movements and plot the path on the cone mosaic.  This code snippet produces the image below
+```
+sparams.fov = .4;
+stimWeights = zeros(1, 50); stimWeights(2:4) = 1;
+impulse = oisCreate('impulse', 'add', stimWeights, ...
+    'sceneParameters', sparams);
+fovDegs = sparams.fov* 0.8;
+cm = coneMosaicHex(4,'fovDegs', fovDegs);
+cm.integrationTime = 1e-3;   % Secs;
+eyeMovementsPerTrial = impulse.maxEyeMovementsNumGivenIntegrationTime(cm.integrationTime);
+
+fixEM = fixationalEM();
+fixEM.computeForConeMosaic(cm, eyeMovementsPerTrial, ...
+    'nTrials', 1, ...
+    'rSeed', 1);
+emPlot(fixEM,'emMosaic','cone mosaic',cm,'visualized trial',1);
+```
 
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementExample.png" width = 384>
