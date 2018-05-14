@@ -67,12 +67,12 @@ cm.window;
 ```
 ### References
 
-Modeling the control of fixational eye movements with neurophysiological delays (2007).K Mergenthaler, R Engbert. Physical Review Letters 98 (13), 138104
+Modeling the control of fixational eye movements with neurophysiological delays (2007).K Mergenthaler, R Engbert. _Physical Review Letters_ **98** (13), 138104
 
 An integrated model of fixational eye movements and microsaccades (2011). R Engbert, K Mergenthaler, P Sinn, A Pikovsky
-Proceedings of the National Academy of Sciences 108 (39), E765-E770
+_Proceedings of the National Academy of Sciences_ 108 (39), E765-E770
 
-Precision of sustained fixation in trained and untrained observers (2012). C Cherici, X Kuang, M Poletti, M Rucci
-Journal of Vision 12 (6), 31-31
+[Precision of sustained fixation in trained and untrained observers](http://jov.arvojournals.org/article.aspx?articleid=2192348) (2012). C Cherici, X Kuang, M Poletti, M Rucci
+_Journal of Vision_ **12** (6)
 
-Contributions of fixational eye movements to the early encoding of visual information. (2012) M Rucci, M Poletti, J Victor, X Kuang Journal of Vision 12 (9), 1123-1123
+Contributions of fixational eye movements to the early encoding of visual information. (2012) M Rucci, M Poletti, J Victor, X Kuang _Journal of Vision_ **12** (9), 1123-1123
