@@ -34,7 +34,7 @@ emPlot(fixEM,'emMosaic','cone mosaic',cm,'visualized trial',1);
 ```
 
 <p align="center">
-<img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementExample.png" width = 384>
+<img src="https://github.com/isetbio/isetbio/wiki/images/fixationalEyeMovementExample.png" width = 800>
 </p>
 
 Notice that the coneMosaicHex has the S-cones absent in the center, but present just outside.  Also, notice that the packing density starts to shift from center to periphery, as well.
