@@ -4,7 +4,7 @@ The [scene eye model](3d-image-formation) uses the iset3d methods to trace rays 
 
 ## 3D Scenes  
 
-The ISETBIO repository includes a small number of scenes that are useful for testing the sceneEye object. Several scene parameters, such as the size and distances of planes, lighting, or textures can be changed by calling the scenes with different inputs. 
+The ISETBIO repository includes a small number of scenes that are useful for testing the sceneEye object. A couple of these scenes require you to have [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox) installed. Several scene parameters, such as the size and distances of planes, lighting, or textures can be changed by calling the scenes with different inputs. 
 
 * **numbersAtDepth**, 3D numbers placed at different distances from the eye. The value of the number indicates the distance, in millimeters.  
 * **chessSet**, a to-scale chess set with a ruler placed in the middle of the board. The default eye is placed near the edge of the board looking through the chess pieces. 
