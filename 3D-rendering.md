@@ -9,7 +9,7 @@ The ISETBIO repository includes a small number of scenes that are useful for tes
 * **numbersAtDepth**, 3D numbers placed at different distances from the eye. The value of the number indicates the distance, in millimeters.  
 * **chessSet**, a to-scale chess set with a ruler placed in the middle of the board. The default eye is placed near the edge of the board looking through the chess pieces. 
 * **texturedPlane**, a blank plane that is placed perpendicular to the optical axis so that it is facing the eye. Any arbitrary texture such as PNG image can be placed on the plane. 
-* **slantedBar** *, a square plane (1x1 m) that is split in half diagonally. The bottom left half is white while the top right half is black.
+* **slantedBar**, a square plane (1x1 m) that is split in half diagonally. The bottom left half is white while the top right half is black.
 
 ### Numbers at Depth
 
