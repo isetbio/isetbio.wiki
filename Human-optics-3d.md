@@ -10,7 +10,7 @@
 Installation instructions are have been tested extensively on OSX and Linux (Ubuntu), but little on Windows or Red Hat.
 
 # Tutorials
-We have a [few tutorial scripts](https://github.com/ISETCAM/iset3d/blob/master/sceneEyeTutorials) in the iset3d repo. The script [t_rayTracingIntroduction.m](https://github.com/ISETCAM/iset3d/blob/master/sceneEyeTutorials/t_rayTracingIntroduction.m) runs through the basics of using the sceneEye object.
+We have a [few tutorial scripts](https://github.com/ISET/iset3d/tree/master/tutorials/sceneEye) in the iset3d repo. The script [t_rayTracingIntroduction.m](https://github.com/ISET/iset3d/blob/master/tutorials/sceneEye/t_rayTracingIntroduction.m) runs through the basics of using the sceneEye object.
 
 The basic steps of the calculation are:
 
