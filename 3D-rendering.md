@@ -4,13 +4,14 @@ The [scene eye model](3d-image-formation) uses the iset3d methods to trace rays 
 
 ## 3D Scenes  
 
-The ISETBIO repository includes a small number of scenes that are useful for testing the sceneEye object.
+The ISETBIO repository includes a small number of scenes that are useful for testing the sceneEye object. Several scene parameters, such as the size and distances of planes, lighting, or textures can be changed by calling the scenes with different inputs. 
 
-* **numbersAtDepth**, 3D numbers placed at different distances from the eye. The value of the number indicates the distance, in millimeters. Each number is scaled in size based on its distance so that together, the numbers appear to be the same size on the retina. 
+* **numbersAtDepth**, 3D numbers placed at different distances from the eye. The value of the number indicates the distance, in millimeters.  
 * **chessSet**, a to-scale chess set with a ruler placed in the middle of the board. The default eye is placed near the edge of the board looking through the chess pieces. 
-* **texturedPlane**, a blank plane that is placed perpendicular to the optical axis so that it is facing the eye. 
+* **texturedPlane**, a blank plane that is placed perpendicular to the optical axis so that it is facing the eye. Any arbitrary texture such as PNG image can be placed on the plane. 
+* **slantedBar** *, a square plane (1x1 m) that is split in half diagonally. The bottom left half is white while the top right half is black.
 
-### numbersAtDepth
+### Numbers at Depth
 
 This example creates a sceneEye object and then invokes the render method to produce the optical image structure.
 ```
@@ -20,28 +21,28 @@ myOI    = myScene.render;
 ieAddObject(myOI); oiWindow;
 ```
 
-### textured plane
+### Textured plane
 
 An arbitrary texture can be "pasted" on to the plane and positioned with respect to the eye. This sceneEye requires several parameters:
 ```
 myScene = sceneEye('texturedPlane',...
-                   'planeDistance',[distance(mm)],...
-                   'planeSize',[width(mm) height(mm)],...
+                   'planeDistance',[distance(m)],...
+                   'planeSize',[width(m) height(m)],...
                    'planeTexture',[textureFilepath(xxx.exr)]);
 ```
-See [t_planarImage.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/sceneEyeTutorials/t_planarImage.m) for more information. 
+See [t_planarImage.m](https://github.com/ISET/iset3d/blob/master/tutorials/sceneEye/t_planarImage.m) for more information. 
 
 ### Slanted bar
 
 * **slantedBar**, a black plane and a white plane placed rotated in order to created a slanted bar. This scene is useful for measuring image quality using the ISO12233. Like the texturedPlane scene, this one must also be called with a distance parameter:
 ```
-myScene = sceneEye('slantedBar','planeDistance',[distance(mm)])
+myScene = sceneEye('slantedBar','planeDistance',[distance(m)])
 ```
-See [t_slantedBarMTF.m](https://github.com/RenderToolbox/pbrt2ISET/blob/master/sceneEyeTutorials/t_slantedBarMTF.m) for more information. 
+See [t_slantedBarMTF.m](https://github.com/ISET/iset3d/blob/master/tutorials/sceneEye/t_slantedBarMTF.m) for more information. 
 
 
-## PBRT-V2-Spectral Docker
-The critical rendering and optics calculations are within the source code [pbrt-v2-spectral](https://github.com/scienstanford/pbrt-v2-spectral), our modification of PBRT. This code is compiled in the docker container and contains the ray-tracing code that reads in parameters of the human eye and traces through them. The tracing is done through refraction of rays as they travel through each surface and medium and the Navarro model of the human eye.  The docker commands that build the container for [pbrt-v2-spectral are here](https://github.com/vistalab/docker/blob/master/utils/pbrt/Dockerfile). 
+## PBRT-V3-Spectral Docker
+The critical rendering and optics calculations are within the source code [pbrt-v3-spectral](https://github.com/scienstanford/pbrt-v3-spectral), our modification of PBRT. This code is compiled in the docker container and contains the ray-tracing code that reads in parameters of the human eye and traces through them. The tracing is done through refraction of rays as they travel through each surface and medium and the Navarro model of the human eye.  The docker commands that build the container for [pbrt-v3-spectral are here](https://github.com/vistalab/docker/blob/master/utils/pbrt/Dockerfile). 
 
 The implementation for the Navarro eye required both spherical and biconic surfaces.
 
