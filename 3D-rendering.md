@@ -60,6 +60,9 @@ We recommend rendering small images with a low number of rays before rendering y
 
 We are always looking for ways to speed up rendering; but, our primary focus is simulating realistic retinal images. As a result, we are not pursuing rendering engines that achieve a nice looking picture that is not physically accurate.  Instead, we are working on tools that render many images in parallel on Google Cloud.  This speeds up rendering small video sequences, stereo images, or images from camera arrays.
 
+## Rendering with Google Cloud
+In order to speed up rendering, we have set up our tools to work with Google Cloud. The toolbox we have written that handles this interface is called [isetcloud](https://github.com/ISET/isetcloud). When rendering on the cloud, we setup the sceneEye object identically to normal rendering. However, instead of calling the `render()` command, we instead call the function `sendToCloud` with the sceneEye object and a gcloud object from isetcloud. We then call the render command from the gcloud object. Once the rendering has finished, we call `downloadFromCloud` to pull the rendered images from the cloud. This process requires more steps than our normal rendering procedure; you can find example scripts to refer to here (xxx).
+
 ## History
 Starting with the [RenderToolbox project](https://github.com/RenderToolbox/RenderToolbox4/wiki), the Brainard Lab began using computer graphics to create controlled and yet realistic input for both psychophysical experiments and for simulation.  The Wandell Lab joined this effort, focusing on integrating [Physically Based Rendering](http://www.pbrt.org/) into the toolbox that could serve as quantitative three-dimensional scenes to serve as input to is now [ISETCAM](https://github.com/imageval/isetcam/wiki). 
 
