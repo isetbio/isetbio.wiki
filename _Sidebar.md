@@ -25,4 +25,5 @@
 * [Calculators](Numerical-calculators)
 * [For Developers](Developer-Information)
     * [Validation](Validation)
-    * [Documentation standards](Documentation-&-Formatting)
+    * [Documentation format](Documentation-&-Formatting)
+    * [Variable naming](Documentation-Variables)
