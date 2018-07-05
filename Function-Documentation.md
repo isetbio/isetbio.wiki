@@ -27,7 +27,7 @@ Example header comment with the required headings:
     % Return the difference of the provided variables
     %
     % Syntax:
-    %   myRes = calcDiff(var1, var2, signAgnostic)
+    %   myRes = calcDiff(var1, secondVar, signAgnostic)
     % 
     % Description:
     %    This function is intended to find the difference between two
@@ -80,7 +80,7 @@ An example header comment including optional headings:
      % Return the difference of the provided variables
      %
      % Syntax:
-     %   myRes = calcDiff(var1, var2, signAgnostic)
+     %   myRes = calcDiff(var1, secondVar, signAgnostic)
      % 
      % Description:
      %    This function is intended to find the difference between two
