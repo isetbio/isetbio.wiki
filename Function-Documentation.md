@@ -102,7 +102,9 @@ An example header comment including optional headings:
      %
      % Optional key/value pairs:
      %    'myKey'      - String (default 'house'). Allowable values are:
-     %                    'house', 'garage', 'vault'.
+     %                    'house' - open the house
+     %                    'garage' - open the garage.
+     %                    'vault' - open the vault.
      %
      % Examples are included within the code.
      %
