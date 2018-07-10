@@ -76,7 +76,7 @@ This section is for references to other MATLAB functions/classes by name. The sp
 
 An example header comment including optional headings:
 ```
-     function myRes = calcDiff(var1, secondVar, signAgnostic)
+     function myRes = calcDiff(var1, secondVar, signAgnostic, varargin)
      % Return the difference of the provided variables
      %
      % Syntax:
