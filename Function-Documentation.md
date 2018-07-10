@@ -30,9 +30,8 @@ Example header comment with the required headings:
     %   myRes = calcDiff(var1, secondVar, signAgnostic)
     % 
     % Description:
-    %    This function is intended to find the difference between two
-    %    integer variables, and return the value. If signAgnostic is
-    %    true, then the function will return the absolute value of the
+    %    Find the difference between two integer variables, and return the value. 
+    %    If signAgnostic is true, then the function will return the absolute value of the
     %    subtraction of the second variable from the first. Else, a
     %    negative value may be returned if the second variable is
     %    larger than the first.
