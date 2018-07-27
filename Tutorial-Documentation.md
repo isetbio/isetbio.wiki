@@ -16,20 +16,20 @@ These headings and their content are intended to clarify the purpose of the tuto
 
 Example header comment with the required headings:
 
-`%% t_conesMosaicAbsorptionNoise
-% Illustrate noise generation for the coneMosaic object
-%
-% Description:
-%    Illustrates the various ways to generate noise using the coneMosaic
-%    object. We set coneMosaic.noiseFlag to 'random', 'frozen', and 'none'.
-%
-%    This tutorial also illustrates how to access some of the key fields of
-%    the coneMosaic object programatically and make some plots of what is
-%    in there.
-%
-%    It does not yet illustrate controlling the 'seed' for the 'frozen'
-%    noise case.
-%`
+    %% t_conesMosaicAbsorptionNoise
+    % Illustrate noise generation for the coneMosaic object
+    %
+    % Description:
+    %    Illustrates the various ways to generate noise using the coneMosaic
+    %    object. We set coneMosaic.noiseFlag to 'random', 'frozen', and 'none'.
+    %
+    %    This tutorial also illustrates how to access some of the key fields of
+    %    the coneMosaic object programatically and make some plots of what is
+    %    in there.
+    %
+    %    It does not yet illustrate controlling the 'seed' for the 'frozen'
+    %    noise case.
+    %
 
 ### Optional Headings in the Header Comment
 These headings are nice to have, but not required.
@@ -41,27 +41,27 @@ These headings are nice to have, but not required.
 
 An example header comment including optional headings:
 
-`%% t_conesMosaicHexReg`
-`% Create/use hex. mosaic w/ custom fixed cone spacing & inner segment diam.`
-`%`
-`% Description:`
-`%    Generate and use a hexagonal mosaic with fixed (but custom) cone`
-`%    spacing and inner segment diameter.`
-`%`
-`%    This shows how to generate a custom regular hexagonal mosaic, `
-`%    including a desired cone spacing and inner segment diameter. Here we`
-`%    allow S-cones even at the foveola, and a 4-fold spacing between L/M`
-`%    cones. Then show how to compute the isomerizations for this mosaic to`
-`%    a simple stimulus.`
-`%`
-`% See Also:`
-`%    t_coneMosaicHex`
-`%`
+    %% t_conesMosaicHexReg
+    % Create/use hex. mosaic w/ custom fixed cone spacing & inner segment diam.
+    %
+    % Description:
+    %    Generate and use a hexagonal mosaic with fixed (but custom) cone
+    %    spacing and inner segment diameter.
+    %
+    %    This shows how to generate a custom regular hexagonal mosaic, 
+    %    including a desired cone spacing and inner segment diameter. Here we
+    %    allow S-cones even at the foveola, and a 4-fold spacing between L/M
+    %    cones. Then show how to compute the isomerizations for this mosaic to
+    %    a simple stimulus.
+    %
+    % See Also:
+    %    t_coneMosaicHex
+    %
 
-`% History:`
-`%    xx/xx/16  NPC  ISETBIO Team, Copyright 2016`
-`%    08/08/17  NPC  Fixed and cleaned up for updated @coneMosaicHex class`
-`%    07/23/18  JNM  Formatting`
+    % History:
+    %    xx/xx/16  NPC  ISETBIO Team, Copyright 2016
+    %    08/08/17  NPC  Fixed and cleaned up for updated @coneMosaicHex class
+    %    07/23/18  JNM  Formatting
 
 
 # Function Style Tutorials
