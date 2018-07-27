@@ -69,14 +69,14 @@ Tutorials written as functions will be commented and treated as functions, with 
 
 
 # Header spacing requirements summary:
-## General:
-Line length is capped at 75 characters.
-All section headers are one space offset from the comment marker, and with the exception of the Optional key/value pairs section, follow Title casing. (First letter of all words is capitalized).
-## Required Sections:
-Short description has no header, is one space offset from comment marker
-Description body text is 4 spaces offset from comment marker
-## Optional Sections:
-References body text is 4 spaces offset from comment marker
-Notes, typically a bulleted list, with the asterisk marker 4 spaces offset from comment marker. The Text is one space offset from that. Individual notes follow the format [Note: XXX - Body] where XXX are the initials of the note's author and Body is the body text of the notes.
-See Also body text is 3 spaces offset from comment marker
-History has dates in the format MM/DD/YY offset from the comment marker by 4 spaces, then commenting individual's initials offset by 2 spaces, and the body of the change summary offset by an additional 2 spaces.
+* General:
+   * Line length is capped at 75 characters.
+   * All section headers are one space offset from the comment marker, and with the exception of the Optional key/value pairs section, follow Title casing. (First letter of all words is capitalized).
+* Required Sections:
+   * Short description has no header, is one space offset from comment marker
+   * Description body text is 4 spaces offset from comment marker
+* Optional Sections:
+   * References body text is 4 spaces offset from comment marker
+   * Notes, typically a bulleted list, with the asterisk marker 4 spaces offset from comment marker. The Text is one space offset from that. Individual notes follow the format [Note: XXX - Body] where XXX are the initials of the note's author and Body is the body text of the notes.
+   * See Also body text is 3 spaces offset from comment marker
+   * History has dates in the format MM/DD/YY offset from the comment marker by 4 spaces, then commenting individual's initials offset by 2 spaces, and the body of the change summary offset by an additional 2 spaces.
