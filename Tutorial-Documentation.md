@@ -1,6 +1,6 @@
 
 # Introduction
-There are a large number of tutorials for nearly all of the isetbio components. This page covers documentation guidelines for the tutorials in the following styles: Function and Script. 
+There are a large number of tutorials for nearly all of the isetbio components. This page covers documentation guidelines for the script-written tutorials and leverages the Functions documentation for tutorials of that style.
 
 See [Documentation & Formatting](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting) for links to documentation for other code types (functions, classes, etc.)
 
