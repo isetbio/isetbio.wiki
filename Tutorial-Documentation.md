@@ -17,19 +17,19 @@ These headings and their content are intended to clarify the purpose of the tuto
 Example header comment with the required headings:
 
 `%% t_conesMosaicAbsorptionNoise
-`% Illustrate noise generation for the coneMosaic object
-`%
-`% Description:
-`%    Illustrates the various ways to generate noise using the coneMosaic
-`%    object. We set coneMosaic.noiseFlag to 'random', 'frozen', and 'none'.
-`%
-`%    This tutorial also illustrates how to access some of the key fields of
-`%    the coneMosaic object programatically and make some plots of what is
-`%    in there.
-`%
-`%    It does not yet illustrate controlling the 'seed' for the 'frozen'
-`%    noise case.
-`%
+% Illustrate noise generation for the coneMosaic object
+%
+% Description:
+%    Illustrates the various ways to generate noise using the coneMosaic
+%    object. We set coneMosaic.noiseFlag to 'random', 'frozen', and 'none'.
+%
+%    This tutorial also illustrates how to access some of the key fields of
+%    the coneMosaic object programatically and make some plots of what is
+%    in there.
+%
+%    It does not yet illustrate controlling the 'seed' for the 'frozen'
+%    noise case.
+%`
 
 ### Optional Headings in the Header Comment
 These headings are nice to have, but not required.
