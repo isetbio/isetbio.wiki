@@ -4,44 +4,9 @@ The [scene eye model](3d-image-formation) uses the iset3d methods to trace rays 
 
 ## 3D Scenes  
 
-**WARNING: The following section may be outdated. Hopefully it will be updated in the upcoming days.**
-
 The ISETBIO repository includes a small number of scenes that are useful for testing the sceneEye object. A couple of these scenes require you to have [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox) installed. Several scene parameters, such as the size and distances of planes, lighting, or textures can be changed by calling the scenes with different inputs. 
 
-* **numbersAtDepth**, 3D numbers placed at different distances from the eye. The value of the number indicates the distance, in millimeters.  
-* **chessSet**, a to-scale chess set with a ruler placed in the middle of the board. The default eye is placed near the edge of the board looking through the chess pieces. 
-* **texturedPlane**, a blank plane that is placed perpendicular to the optical axis so that it is facing the eye. Any arbitrary texture such as PNG image can be placed on the plane. 
-* **slantedBar**, a square plane (1x1 m) that is split in half diagonally. The bottom left half is white while the top right half is black.
-
-### Numbers at Depth
-
-This example creates a sceneEye object and then invokes the render method to produce the optical image structure.
-```
-if ~piDockerExists, piDockerConfig; end   % Make sure docker is installed on your path
-myScene = sceneEye('numbersAtDepth');
-myOI    = myScene.render;
-ieAddObject(myOI); oiWindow;
-```
-
-### Textured plane
-
-An arbitrary texture can be "pasted" on to the plane and positioned with respect to the eye. This sceneEye requires several parameters:
-```
-myScene = sceneEye('texturedPlane',...
-                   'planeDistance',[distance(m)],...
-                   'planeSize',[width(m) height(m)],...
-                   'planeTexture',[textureFilepath(xxx.exr)]);
-```
-See [t_planarImage.m](https://github.com/ISET/iset3d/blob/master/tutorials/sceneEye/t_planarImage.m) for more information. 
-
-### Slanted bar
-
-* **slantedBar**, a black plane and a white plane placed rotated in order to created a slanted bar. This scene is useful for measuring image quality using the ISO12233. Like the texturedPlane scene, this one must also be called with a distance parameter:
-```
-myScene = sceneEye('slantedBar','planeDistance',[distance(m)])
-```
-See [t_slantedBarMTF.m](https://github.com/ISET/iset3d/blob/master/tutorials/sceneEye/t_slantedBarMTF.m) for more information. 
-
+To see a full list of the currently available scenes as well as examples for parameters that can be modified, see [t_renderAllScenes.](https://github.com/ISET/iset3d/blob/master/tutorials/sceneEye/t_renderAllScenes.m).
 
 ## PBRT-V3-Spectral Docker
 The critical rendering and optics calculations are within the source code [pbrt-v3-spectral](https://github.com/scienstanford/pbrt-v3-spectral), our modification of PBRT. This code is compiled in the docker container and contains the ray-tracing code that reads in parameters of the human eye and traces through them. The tracing is done through refraction of rays as they travel through each surface and medium and the Navarro model of the human eye.  The docker commands that build the container for [pbrt-v3-spectral are here](https://github.com/vistalab/docker/blob/master/utils/pbrt/Dockerfile). 
