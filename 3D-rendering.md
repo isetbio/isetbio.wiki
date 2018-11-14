@@ -4,9 +4,7 @@ The [scene eye model](3d-image-formation) uses the iset3d methods to trace rays 
 
 ## 3D Scenes  
 
-WARNING: The following is outdated. Hopefully it will be updated in the upcoming days.
-
-***
+WARNING: The following section may be outdated. Hopefully it will be updated in the upcoming days.
 
 The ISETBIO repository includes a small number of scenes that are useful for testing the sceneEye object. A couple of these scenes require you to have [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox) installed. Several scene parameters, such as the size and distances of planes, lighting, or textures can be changed by calling the scenes with different inputs. 
 
