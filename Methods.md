@@ -111,7 +111,7 @@ Illustrate a number of ways to create plots of the wvf structure using the wvfPl
 ### t_wvfZernike
 
 This tutorial explains a method of representing the wavefront aberration function using a set of functions known as Zernike polynomials. The wavefront aberration function models the effect of the human cornea, lens, and pupil on the optical wavefront propagating through them. Absorption is modeled by an amplitude < 1, and phase aberrations are modeled by a complex phasor of the form
-	exp(i### 2### pi### [summation of Zernike polynomials] / wavelength).
+	exp(i * 2 * pi * [summation of Zernike polynomials] / wavelength)
 From Fourier optics, the eye's point spread function (PSF) can be computed from the wavefront aberration function, or pupil function, by taking the Fourier transform: PSF = fft2(pupil function). We tend to do this through PsfToOtf, however, so that we can keep all the fftshift and ifftshift information consistent across routines. See also OtfToPsf.
 The Zernike polynomials form an orthogonal basis set over a unit disk. They are useful because they can isolate aberrations into separate components, each of which is given a weight and has potential for being corrected. For example, rather than seeing an entire aberrated wavefront, we can instead look at the amount of astigmatism in the 45 degree direction and how it contributes to the PSF on its own by knowing the measured Zernike coefficient associated with it.
 The tutorial:
