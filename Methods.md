@@ -29,10 +29,19 @@ This is a more in-depth tutorial on modeling displays. In this script, we first 
 
 ## Optics
 
+[UNDER CONSTRUCTION 7/14/19]
+
+Note: Maybe replace the following with a human focused tutorials? Perhaps start with t_humanLineSpreadOI.m and move into some of the wvf introduction scripts. And then an optional look into the camera optics.  
+
+[Include a note here on history and optional start with the camera optics]
+
+### t_humanLineSpreadOI.m
+
+This function is intended to illustrate the retinal irradiance of a line stimuli at different wavelengths. 
+
 ### t_oiIntroduction
 
-ISET is organized around several key objects (scene, optics, sensor and processor) that reflect the important parts of the image acquisition pipeline. The ISET methods generally rely on calculating with these objects. By using these objects properly, the code and analysis are much easier to understand.
-This tutorial introduces the ISET object "optical image" or OI. The OI describes the irradiance field at the sensor surface. It is computed from the scene (radiance), and the optics. The optics object is stored in a slot within the optical image.
+This tutorial introduces the ISET object "optical image" or OI. The OI describes the irradiance field at the retina surface. It is computed from the scene (radiance), and the optics. The optics object is typically stored in a slot within the optical image.
 
 ### t_oiCompute
 
