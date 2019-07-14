@@ -21,14 +21,11 @@ this introductory tutorial we  work with a simple planar radiance image, such as
 
 ### t_sceneRGB2Radiance
 
-Tutorial for how to generate ISET scene for any given bitmap
-This tutorial will including following part
+This very short tutorial demonstrates how to create an ISET scene for a given bitmap using a specified display. This is equivalent to displaying an image on a given monitor and converting the display's radiance into an ISET scene object. For a more in-depth look at displays, see the next tutorial. 
 
- 	1. Generate ISET scene from RGB file
- 	2. Adjust the illumimant from the scene
- 	3. Do it for a second OLED.
+### t_displayIntroduction
 
-## (Optional) Displays
+This is a more in-depth tutorial on modeling displays. In this script, we first demonstrate how to create a display object. Next we show you how to set, get and plot certain parameters such as the gamma table, the white point, or the display primaries. Lastly, we use the display and a JPG image to create a ISET scene object. This ISET scene models the scene radiance emitted from the monitor when displaying the given image.   
 
 ## Optics
 
