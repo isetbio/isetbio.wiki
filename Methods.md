@@ -16,6 +16,8 @@ For scene and oi representations there are six fundamental operations:
 	4. Plot
 	5. A Window Function.
 
+This tutorial demonstrates how to setup a simple ISET scene, which describes a spectral radiance field.  For the
+this introductory tutorial we  work with a simple planar radiance image, such as the image on a display surface. Going through this tutorial will introduce you to some of the get, set, and plot commands of the scene object.   
 
 ### t_sceneRGB2Radiance
 
