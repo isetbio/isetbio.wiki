@@ -28,6 +28,8 @@ This tutorial will including following part
  	2. Adjust the illumimant from the scene
  	3. Do it for a second OLED.
 
+## (Optional) Displays
+
 ## Optics
 
 ### t_oiIntroduction
