@@ -43,7 +43,7 @@ This short starting tutorial calculates the retinal irradiance of a line stimuli
 
 ### t_wvfZernickeSet
 
-This tutorial calculates the retinal irradiance of a scene using wavefront aberration data. As shown in the script, the wavefront starts off as its own object, but is eventually "pushed" into the optical image. We also demonstrate how to adjust Zernicke coefficients after loading wavefront aberration data. The effects of changing defocus and adding astigmatism can be seen on the retinal irradiance.
+This tutorial calculates the retinal irradiance of a scene using wavefront aberration data. As shown in the script, the wavefront starts off as its own object, but is eventually "pushed" into the optical image. We also demonstrate how to adjust Zernicke coefficients after creating the wavefront object. The effects of changing defocus and adding astigmatism can be seen on the retinal irradiance.
 
 ### t_wvfThibosModel
 
