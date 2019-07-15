@@ -29,11 +29,9 @@ This is a more in-depth tutorial on modeling displays. In this script, we first 
 
 ## Optics
 
-[UNDER CONSTRUCTION 7/14/19]
-
 This next section introduces the ISET object "optical image" or OI. The OI describes the irradiance field at the retina surface. It is computed from the scene (radiance), and the optics. The optics object is typically stored in a slot within the optical image.
 
-#### A note on ISETCam v. ISETBio
+**A note on ISETCam v. ISETBio**
 
 ISETBio is a variation of an older toolbox called ISETCam (historically called ISET). While ISETBio models the human eye from scene radiance to cone absorptions, ISETCam models cameras and imaging systems from scene radiance to raw sensor data and beyond. We note this here, because ISETBio and ISETCam begin to branch from each other as we start to model the optics. 
 
@@ -41,19 +39,15 @@ Some of the optical image tutorials were originally from ISETCam. As a result, y
 
 ### t_humanLineSpreadOI.m
 
-This short tutorial script calculates the retinal irradiance of a line stimuli over different wavelengths. We use an estimated human optics model from Marimont and Wandell in this tutorial. Tutorials that use more recent wavefront aberration data can be found in the following script. 
-
-### t_wvfHuman
-
-This tutorial introduces the use of wavefront aberration data to model human optics. In this script we do a simple comparison of retinal irradiance modeled through the Marimont-Wandell model and a model created with wavefront aberration data from Larry Thibos.  
+This short starting tutorial calculates the retinal irradiance of a line stimuli over different wavelengths. We use an estimated human optics model from Marimont and Wandell in this tutorial. We use more recent wavefront aberration data in the next tutorial. 
 
 ### t_wvfZernickeSet
 
-This tutorial illustrates how to adjust Zernicke coefficients after loading wavefront aberration data. We demonstrate the effects of changing defocus and adding astigmatism on the retinal irradiance.
+This tutorial calculates the retinal irradiance of a scene using wavefront aberration data. As shown in the script, the wavefront starts off as its own object, but is eventually "pushed" into the optical image. We also demonstrate how to adjust Zernicke coefficients after loading wavefront aberration data. The effects of changing defocus and adding astigmatism can be seen on the retinal irradiance.
 
 ### t_wvfThibosModel
 
-Lastly, we go into more detail on wavefront aberration data. This tutorial shows you how to load aberration data from Larry Thibos' statistical model and plots several PSF's from one random individual generated from the model. 
+Next, we go into more detail on wavefront aberration data. This tutorial shows you how to load aberration data from Larry Thibos' statistical model and plots several PSF's from one random individual generated from the model. In a manner similar to the previous tutorial, wavefront objects created with the Thibos data can also be converted into an optical image and used to calculate the retinal irradiance from a scene.
 
 ## Cones
 
