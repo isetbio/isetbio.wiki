@@ -7,7 +7,7 @@ Simulations that account for the properties of lenses and pigments require descr
 The ISETBIO scene is a Matlab structure. For many applications, we model the scene as if it is presented on a 2D display. The scene structure can be created and added to the ISETBIO database to be visualized using the commands.
 
     scene = sceneCreate('rings rays');
-    ieAddObject(scene); sceneWindow;
+    sceneWindow(scene);
 
 We treat the 2D scene radiance (photons/sr/sec/nm/m^2) as Lambertian (emitting uniformly in all directions); we do not represent the bidirectional spectral radiance from each point. This is a reasonable assumption when viewing a display from a single point of view. The retinal irradiance (photons/sec/nm/m^2) structure is derived from the scene radiance.  Both are typically stored in the database using the `ieAddObject()` function. 
 
