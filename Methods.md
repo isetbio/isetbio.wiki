@@ -31,22 +31,29 @@ This is a more in-depth tutorial on modeling displays. In this script, we first 
 
 [UNDER CONSTRUCTION 7/14/19]
 
-Note: Maybe replace the following with a human focused tutorials? Perhaps start with t_humanLineSpreadOI.m and move into some of the wvf introduction scripts. And then an optional look into the camera optics.  
+This next section introduces the ISET object "optical image" or OI. The OI describes the irradiance field at the retina surface. It is computed from the scene (radiance), and the optics. The optics object is typically stored in a slot within the optical image.
 
-[Include a note here on history and optional start with the camera optics]
+#### A note on ISETCam v. ISETBio
+
+ISETBio is a variation of an older toolbox called ISETCam (historically called ISET). While ISETBio models the human eye from scene radiance to cone absorptions, ISETCam models cameras and imaging systems from scene radiance to raw sensor data and beyond. We note this here, because ISETBio and ISETCam begin to branch from each other as we start to model the optics. 
+
+Some of the optical image tutorials were originally from ISETCam. As a result, you may see references to camera lens terminology when browsing through the scripts in t_optics. These ISETCam tutorials are still relevant because of the overlap between human optics and camera optics. However, to start, we've listed only human optics tutorials below.
 
 ### t_humanLineSpreadOI.m
 
-This function is intended to illustrate the retinal irradiance of a line stimuli at different wavelengths. 
+This short tutorial script calculates the retinal irradiance of a line stimuli over different wavelengths. We use an estimated human optics model from Marimont and Wandell in this tutorial. Tutorials that use more recent wavefront aberration data can be found in the following script. 
 
-### t_oiIntroduction
+### t_wvfHuman
 
-This tutorial introduces the ISET object "optical image" or OI. The OI describes the irradiance field at the retina surface. It is computed from the scene (radiance), and the optics. The optics object is typically stored in a slot within the optical image.
+This tutorial introduces the use of wavefront aberration data to model human optics. In this script we do a simple comparison of retinal irradiance modeled through the Marimont-Wandell model and a model created with wavefront aberration data from Larry Thibos.  
 
-### t_oiCompute
+### t_wvfZernickeSet
 
-Walk through the calculations in oiCompute.
-This illustrates how scene radiance is converted through a lens to an optical image (irradiance)
+This tutorial illustrates how to adjust Zernicke coefficients after loading wavefront aberration data. We demonstrate the effects of changing defocus and adding astigmatism on the retinal irradiance.
+
+### t_wvfThibosModel
+
+Lastly, we go into more detail on wavefront aberration data. This tutorial shows you how to load aberration data from Larry Thibos' statistical model and plots several PSF's from one random individual generated from the model. 
 
 ## Cones
 
