@@ -6,7 +6,7 @@ As you begin utilizing ISETBio and other ISET* repositories, it can feel overwhe
 ### t_sceneIntroduction
 
 ISETBIO is structured around a few key objects. Conceptually, the first two are  the scene (spectral radiance) and the optical image (spectral irradiance at the retina). The next objects are the cone mosaic, the bipolar layer, and then the retinal ganglion cell layer.
-This script illustrates the ISETBIO  scene and describes how to program with the ISETBIO style. Using ISETBIO objects properly will make your code and analysis are much easier to understand.
+This script illustrates the ISETBIO  scene and describes how to program with the ISETBIO style. Using ISETBIO objects properly will make your code and analysis much easier to understand and maintain.
 For scene and oi representations there are six fundamental operations:
 
 	Create
@@ -21,25 +21,25 @@ this introductory tutorial we  work with a simple planar radiance image, such as
 
 ### t_sceneRGB2Radiance
 
-This very short tutorial demonstrates how to create an ISET scene for a given bitmap using a specified display. This is equivalent to displaying an image on a given monitor and converting the display's radiance into an ISET scene object. For a more in-depth look at displays, see the next tutorial. 
+This very short tutorial demonstrates how to create an ISET scene for a given RGB image using a specified display. The approach is to simulate displaying the image on a monitor and then converting the display spectral radiance into an ISET scene object. For a more in-depth look at displays, see the next tutorial. 
 
 ### t_displayIntroduction
 
-This is a more in-depth tutorial on modeling displays. In this script, we first demonstrate how to create a display object. Next we show you how to set, get and plot certain parameters such as the gamma table, the white point, or the display primaries. Lastly, we use the display and a JPG image to create a ISET scene object. This ISET scene models the scene radiance emitted from the monitor when displaying the given image.   
+This script demonstrates how to create a display object. It illustrates how to set, get and plot display parameters such as the gamma table, the white point, or the display primaries. Lastly, we use the display and a JPG image to create a ISET scene object. This ISET scene models the scene radiance emitted from the display for a specific image.   
 
 ## Optics
 
-This next section introduces the ISET object "optical image" or OI. The OI describes the irradiance field at the retina surface. It is computed from the scene (radiance), and the optics. The optics object is typically stored in a slot within the optical image.
+The ISET "optical image" or OI describes the irradiance field at the retinal surface. It is computed from the scene (radiance), and the optics. The optics object is specified in a slot within the optical image structure.
 
 **A note on ISETCam v. ISETBio**
 
-ISETBio is a variation of an older toolbox called ISETCam (historically called ISET). While ISETBio models the human eye from scene radiance to cone absorptions, ISETCam models cameras and imaging systems from scene radiance to raw sensor data and beyond. We note this here, because ISETBio and ISETCam begin to branch from each other as we start to model the optics. 
+ISETBio is a variation of an older toolbox called ISETCam (historically called ISET). While ISETBio models the human eye from scene radiance to cone absorptions, ISETCam models cameras and imaging systems from scene radiance to raw sensor data and beyond. We note this here, because ISETBio and ISETCam differ slightly throughout, they diverge significantly from one another when modeling the optics. 
 
-Some of the optical image tutorials were originally from ISETCam. As a result, you may see references to camera lens terminology when browsing through the scripts in t_optics. These ISETCam tutorials are still relevant because of the overlap between human optics and camera optics. However, to start, we've listed only human optics tutorials below.
+Some of the optical image tutorials were originally from ISETCam. As a result, you may see references to camera lens terminology when browsing through the scripts in t_optics. These ISETCam tutorials are still relevant because of the overlap between human optics and camera optics. Here we list only human optics tutorials.
 
 ### t_humanLineSpreadOI.m
 
-This short starting tutorial calculates the retinal irradiance of a line stimuli over different wavelengths. We use an estimated human optics model from Marimont and Wandell in this tutorial. We use more recent wavefront aberration data in the next tutorial. 
+This short tutorial calculates the retinal spectral irradiance of a line stimulus. We use an estimated human optics model from Marimont and Wandell in this tutorial. We use more recent wavefront aberration data in the next tutorial. 
 
 ### t_wvfZernickeSet
 
