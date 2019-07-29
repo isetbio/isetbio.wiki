@@ -33,7 +33,7 @@ The ISET "optical image" or OI describes the irradiance field at the retinal sur
 
 **A note on ISETCam v. ISETBio**
 
-ISETBio is a variation of an older toolbox called ISETCam (historically called ISET). While ISETBio models the human eye from scene radiance to cone absorptions, ISETCam models cameras and imaging systems from scene radiance to raw sensor data and beyond. We note this here, because ISETBio and ISETCam differ slightly throughout, they diverge significantly from one another when modeling the optics. 
+ISETBio is a variation of an older toolbox called ISETCam (historically called ISET). While ISETBio models the human eye from scene radiance to cone absorptions, ISETCam models cameras and imaging systems from scene radiance to raw sensor data and beyond. We note this here, because although ISETBio and ISETCam differ slightly throughout, they diverge significantly from one another when modeling the optics. 
 
 Some of the optical image tutorials were originally from ISETCam. As a result, you may see references to camera lens terminology when browsing through the scripts in t_optics. These ISETCam tutorials are still relevant because of the overlap between human optics and camera optics. Here we list only human optics tutorials.
 
