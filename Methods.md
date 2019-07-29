@@ -71,19 +71,20 @@ The following tutorials explore eye movements in more detail.
 
 This tutorial demonstrates how to generate fixational eye movements. It first generates 50 different eye movements sequences, each over the specified duration and temporal sampling. These 50 eye movements are displayed in a figure. Next, the eye movements are re-generated and re-plotted, but this time spatially sampled on a cone mosaic. Lastly, one of the eye movement sequences is chosen and used to generate a movie of cone excitations from a simple example scene.
 
+
+### t_fixationalEyeMovementsTypes
+
+This analysis script shows the difference between eye movement paths generated using different 'microSaccadeType' parameters. The fixation maps are slightly different for microsaccades that are generated using the 'heatmap/fixation based' strategy vs. the 'stats based' strategy. The heatmap/fixation strategy results in fixation maps that are a bit wider along the horizontal and vertical axes.
+
 ### t_fixationalEyeMovementsCharacterize
 
-Computes key characteristics of emPaths and explores how these differ for different micro-saccade strategies the @fixationalEM object.
-This function can take a while to run. You can flip useparfor to true and speed up the calculation - if your machine is set up to run in that mode. To do that, your startup must execute without a response!
+This analysis script  computes key characteristics of emPaths and explores how these differ for different micro-saccade strategies the @fixationalEM object.
+_This function can take a while to run._ You can flip useparfor to true and speed up the calculation - if your machine is set up to run in that mode. To do that, your startup must execute without a response!
 The examined characteristics of the emPaths are:
 *  velocity
 *  fixation span
 *  power spectal density
 *  displacement analysis
-
-### t_fixationalEyeMovementsTypes
-
-Examine eye movement paths using different 'microSaccadeType' parameters. The fixation maps are a bit different for microsaccades that are generated using the 'heatmap/fixation based' strategy vs. the 'stats based' strategy. The heatmap/fixation strategy results in fixation maps that are a bit wider along the horizontal and vertical axes.
 
 # Next steps:
 ## oiSequences
