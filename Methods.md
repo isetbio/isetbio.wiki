@@ -51,14 +51,15 @@ Next, we go into more detail on wavefront aberration data. This tutorial shows y
 
 ## Cones
 
+Next, we show how to calculate the cone excitations corresponding to any optical image. ISETBio has two types of cone mosaics: a rectangular mosaic and a hex mosaic. The former has cones laid out in a rectangular grid with a fixed density for each cone type. The latter has cones that change aperture size, overall density, and relative density with eccentricity. The hex mosaic is physiologically more accurate, but is computationally expensive to generate. 
+
 ### t_conesMosaicBasic
 
-Show how to create a cone mosaic object and compute cone isomerizatoins across a set of small eye movements. This lets you look at the result in the coneMosaic window. (Note: Does not show programmatic field access.)
+This short tutorial script demonstrates how to create a cone mosaic object and compute cone isomerizations across a set of small eye movements. You can see the results of this calculation in the coneMosaic window. From the drop down tab on the top of the Cone Mosaic window you can switch between the mosaic (colored red, green and blue for the cone types), the mean number of absorptions over the current integration time, and a movie of the absorptions over the generated fixational eye movements. 
 
-### t_conesMosaicHexReg
+### t_conesMosaicHex
 
-Generate and use a hexagonal mosaic with fixed (but custom) cone spacing and inner segment diameter.
-This shows how to generate a custom regular hexagonal mosaic, including a desired cone spacing and inner segment diameter. Here we allow S-cones even at the foveola, and a 4-fold spacing between L/M cones. Then show how to compute the isomerizations for this mosaic to a simple stimulus.
+This tutorial demonstrates how to generate and use a hexagonal mosaic with an eccentricity based cone spacing including an S-cone free region, and a desired S-cone spacing. Because the hex mosaic is significantly more complex than the rectangular mosaic, we introduce a large number of parameters to set and customize the mosaic. You can find short definitions for all parameters by running `edit edit coneMosaicHex.m`. Near the end, the tutorial shows how to compute the isomerizations for this mosaic to a simple stimulus.
 
 ## Eye Movements
 
