@@ -63,14 +63,13 @@ This tutorial demonstrates how to generate and use a hexagonal mosaic with an ec
 
 ## Eye Movements
 
-As shown in `t_conesMosaicBasic`, ISETBio can generate fixational eye movements that can be applied when calculating cone isomerizations. Eye movements are created in their own class (`fixationalEM`) and eye positions are generated using `em.compute` or `em.computeForConeMosaic`. If the sequence of positions were generated for a cone mosaic, they can be slotted into the `emPositions` parameter in the cone mosaic object. When running the cone mosaic's `compute` function with an optical image, the resulting absorptions have a temporal dimension corresponding to the sampled positions during the eye movement. 
+ISETBio can generate fixational eye movements that can be applied when calculating cone isomerizations. Eye movements are created in their own class (`fixationalEM`) and eye positions are generated using the class' `compute` function. If the sequence of positions were generated for a cone mosaic, they can be slotted into the `emPositions` parameter in the cone mosaic object. When running the cone mosaic's `compute` function with an optical image, the resulting absorptions have a temporal dimension corresponding to the sampled positions during the eye movement. 
 
 The following tutorials explore eye movements in more detail. 
 
 ### t_fixationalEM
 
-Demonstrate how to generate fixational eye movements and how to do this for a cone mosaic.
-
+This tutorial demonstrates how to generate fixational eye movements. It first generates 50 different eye movements sequences, each over the specified duration and temporal sampling. These 50 eye movements are displayed in a figure. Next, the eye movements are re-generated and re-plotted, but this time spatially sampled on a cone mosaic. Lastly, one of the eye movement sequences is chosen and used to generate a movie of cone excitations from a simple example scene.
 
 ### t_fixationalEyeMovementsCharacterize
 
