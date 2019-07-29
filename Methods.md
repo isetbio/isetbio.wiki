@@ -59,7 +59,7 @@ This short tutorial script demonstrates how to create a cone mosaic object and c
 
 ### t_conesMosaicHex
 
-This tutorial demonstrates how to generate and use a hexagonal mosaic with an eccentricity based cone spacing including an S-cone free region, and a desired S-cone spacing. Because the hex mosaic is significantly more complex than the rectangular mosaic, we introduce a large number of parameters to set and customize the mosaic. You can find short definitions for all parameters by running `edit edit coneMosaicHex.m`. Near the end, the tutorial shows how to compute the isomerizations for this mosaic to a simple stimulus.
+This tutorial demonstrates how to generate and use a hexagonal mosaic with an eccentricity based cone spacing including an S-cone free region, and a desired S-cone spacing. Because the hex mosaic is significantly more complex than the rectangular mosaic, we introduce a large number of parameters to set and customize the mosaic. You can find short definitions for all parameters by running `edit coneMosaicHex.m`. Near the end, the tutorial shows how to compute the isomerizations for this mosaic to a simple stimulus.
 
 ## Eye Movements
 
