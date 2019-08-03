@@ -116,17 +116,17 @@ Note the different current scales for foveal and peripheral responeses. The fove
 
 ### t_wvfHuman
 
-Use the WVF methods to create an approximation to human optics in isetbio, and compare to Marimont and Wandell model.
+Models the retinal image from a flat grid scene using both the wavefront methods and the Marimont and Wandell model. 
 
 ### t_wvfPlot
 
-Illustrate a number of ways to create plots of the wvf structure using the wvfPlot call.
+Illustrate a number of ways to create plots of the wavefront structure using the wvfPlot call.
 
 ### t_wvfZernike
 
 This tutorial explains a method of representing the wavefront aberration function using a set of functions known as Zernike polynomials. The wavefront aberration function models the effect of the human cornea, lens, and pupil on the optical wavefront propagating through them. Absorption is modeled by an amplitude < 1, and phase aberrations are modeled by a complex phasor of the form
 	exp(i * 2 * pi * [summation of Zernike polynomials] / wavelength)
-From Fourier optics, the eye's point spread function (PSF) can be computed from the wavefront aberration function, or pupil function, by taking the Fourier transform: PSF = fft2(pupil function). We tend to do this through PsfToOtf, however, so that we can keep all the fftshift and ifftshift information consistent across routines. See also OtfToPsf.
+From Fourier optics, the eye's point spread function (PSF) can be computed from the wavefront aberration function, or pupil function, by taking the Fourier transform: PSF = fft2(pupil function). We tend to do this through the function PsfToOtf, so that we can keep all the fftshift and ifftshift information consistent across routines. See also OtfToPsf.
 The Zernike polynomials form an orthogonal basis set over a unit disk. They are useful because they can isolate aberrations into separate components, each of which is given a weight and has potential for being corrected. For example, rather than seeing an entire aberrated wavefront, we can instead look at the amount of astigmatism in the 45 degree direction and how it contributes to the PSF on its own by knowing the measured Zernike coefficient associated with it.
 The tutorial:
 *  Introduces the concept of Zernike polynomials
@@ -136,15 +136,3 @@ The tutorial:
 *  Demonstrates and explains Stiles-Crawford effect
 *  Looks at measured human data and shows how eyeglasses only allow us to correct certain wavefront aberrations.
 The fact that for an aberrated eye, the best optical quality does not occur when nominal defocus wl matches the calculated wavelength is not considered here, but can be quite important when thinking about real optical quality. An interesting extension of this tutorial would be to use a figure of merit for the optical quality (e.g., the Strehl ratio) and show how it varies as a function of defocus.
-
--------
-Structures and classes
-
-Organization of scene and oi calculations
-Compute, Set, Get, Plot, Window
-
-Cone mosaic, bipolar, RGC objects
-Compute, Set, Get, Plot, Window
-
-
-
