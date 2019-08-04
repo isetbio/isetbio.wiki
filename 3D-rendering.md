@@ -2,7 +2,7 @@ Simulating three-dimensional scenes enables us to learn more about the impact of
 
 The [scene eye model](3d-image-formation) uses the iset3d methods to trace rays through a model of the human optics optical image, extending the basic _scene_ and _oi_ methods. The sceneEye class contains the parameters necessary to use [iset3d](https://github.com/isetcam/iset3d/wiki) to render a 3D scene spectral radiance through a lens model of the human eye and produce a retinal spectral irradiance (optical image). That spectral irradiance image is in a format to compute the cone mosaic absorptions. 
 
-A full description of these tools can be found [in the following paper.](https://www.biorxiv.org/content/10.1101/589234v1)
+A full description of these tools can be found in our paper: [Ray tracing 3D spectral scenes through human optics models.](https://www.biorxiv.org/content/10.1101/589234v1)
 
 ## 3D Scenes  
 
