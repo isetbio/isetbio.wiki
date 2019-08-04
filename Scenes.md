@@ -1,5 +1,5 @@
 * The script [t_sceneIntroduction.m](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/t_sceneIntroduction.m) contains example code.
-* For more information see [scene data and methods](scene-pages)
+
 ***
 Simulations that account for the properties of lenses and pigments require descriptions of the scene spectral radiance. For some purposes, testing with 2D scene spectral radiance is adequate. For some applications, we must create a 3D spectral radiance data set ([iset3d](https://github.com/isetcam/iset3d/wiki)).
 
