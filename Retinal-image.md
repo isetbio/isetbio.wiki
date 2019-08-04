@@ -1,6 +1,6 @@
 * A general introduction to the scene structure and functions is in the live script _tls_oiIntroduction.mlx_ and the script 
 [t_oiIntroduction](https://github.com/isetbio/isetbio/blob/master/tutorials/t_optics/t_oiIntroduction.m) 
-* For more information see [retinal image data and functions](retinal-image-pages).
+* _(This page is under construction.) _For more information see [retinal image data and functions](retinal-image-pages).
 ***
 
 ISETBIO represents the image incident at the retinal surface (the spectral irradiance image) in a structure. The code  typically refers to the retinal image as the **optical image(oi)**, because of the historical roots of ISETBIO.  
@@ -21,6 +21,8 @@ The yellowish appearance of the retinal irradiance image arises from the human l
 ## Optics models 
 
 By default, the retinal image is calculated using shift-invariant but wavelength-dependent optics. Two sets of shift-invariant parameters are easily incorporated: diffraction-limited optics and Zernike polynomials that define lens wavefront aberrations. 
+
+_This page rest of this page is under construction._
 
 ## Optical image computing
 
