@@ -8,7 +8,7 @@ A full description of these tools can be found in our paper: [_Ray tracing 3D sp
 
 The ISETBIO repository includes a small number of scenes that are useful for testing the sceneEye object. A couple of these scenes require you to have [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox) installed. Several scene parameters, such as the size and distances of planes, lighting, or textures can be changed by calling the scenes with different inputs. 
 
-To see a full list of the currently available scenes as well as examples for parameters that can be modified, see [t_renderAllScenes.](https://github.com/ISET/iset3d/blob/master/tutorials/sceneEye/t_renderAllScenes.m).
+To see a full list of the currently available scenes as well as examples for parameters that can be modified, see [t_renderAllScenes.](https://github.com/ISET/iset3d/blob/master/tutorials/sceneEye/t_renderAllScenes.m)
 
 ## PBRT-V3-Spectral Docker
 The critical rendering and optics calculations are within the source code [pbrt-v3-spectral](https://github.com/scienstanford/pbrt-v3-spectral), our modification of PBRT. This code is compiled in the docker container and contains the ray-tracing code that reads in parameters of the human eye and traces through them. The tracing is done through refraction of rays as they travel through each surface and medium and the Navarro model of the human eye.  The docker commands that build the container for [pbrt-v3-spectral are here](https://github.com/vistalab/docker/blob/master/utils/pbrt/Dockerfile). 
