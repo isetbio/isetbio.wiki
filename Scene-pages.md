@@ -1,3 +1,5 @@
+_(This page is under construction.)_
+
 The scene (spectral radiance) structure
 
 * [Scene creation](scene-creation)
