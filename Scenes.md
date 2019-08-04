@@ -1,4 +1,7 @@
-Simulations that account for the properties of lenses and pigments require descriptions of the scene spectral radiance. For some purposes, testing with 2D scene spectral radiance is adequate. For some applications, we must create a 3D spectral radiance data set ([iset3d](https://github.com/isetcam/iset3d/wiki)). The script [t_sceneIntroduction.m](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/t_sceneIntroduction.m) contains example code on creating ISETBio scenes. 
+* The script [t_sceneIntroduction.m](https://github.com/isetbio/isetbio/blob/master/tutorials/t_scene/t_sceneIntroduction.m) contains example code.
+* For more information see [scene data and methods](scene-pages)
+***
+Simulations that account for the properties of lenses and pigments require descriptions of the scene spectral radiance. For some purposes, testing with 2D scene spectral radiance is adequate. For some applications, we must create a 3D spectral radiance data set ([iset3d](https://github.com/isetcam/iset3d/wiki)).
 
 ## 2D scenes
 The ISETBIO scene is a Matlab structure. For many applications, we model the scene as if it is presented on a 2D display. The scene structure can be created and added to the ISETBIO database to be visualized using the commands.
@@ -26,7 +29,7 @@ Scenes can also be create by [reading in RGB image data](http://imageval.com/Scr
 
 ### Scene parameters
 
-Scene parameters are read and written using the `sceneGet(scene, ...)` and `scene = sceneSet(scene, ...)` functions. You will be tempted to just set the values in the structs. Resist.
+Scene parameters are read and written using the `sceneGet(scene, ...)` and `scene = sceneSet(scene, ...)` functions. You will be tempted to just set the values in the structs.  Resist.
 
 ### Scene plotting
 
