@@ -1,6 +1,6 @@
 To help you use ISETBio and other ISET* repositories, we include many tutorials (both m-files and live scripts). This page recommends basic m-file tutorials to help you learn about the key ISETBio objects: Scene, Optics, Cones, and Eye Movements. 
 
-The tutorials listed on this page were selected to guide you in the beginning. Explore the Contents.m files in the tutorials folders for quick descriptions of what these and many other tutorials cover. The tutorials named **t_(topic)Introduction** are usually a good place to start for each topic.
+The tutorials listed on this page were selected to guide you in the beginning. Explore the Contents.m files in the tutorials folders for quick descriptions of what these and many other tutorials cover. For each topic, the tutorial named **t_(topic)Introduction** is a good place to start.
 
 ## Scene
 
