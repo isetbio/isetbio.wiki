@@ -5,7 +5,7 @@
    * [General methods](Methods)
    * [Compute methods](Compute-overview)
    * [Time](Time)
-   * [Live Script Tutorials](Live-Scripts)
+   * [Live Script Tutorials](https://github.com/isetbio/ISETBioLiveScript/wiki)
 * [Scenes and stimuli](Scenes)
    * [2D scenes](2D-scenes)
    * [3D rendering](3D-rendering)
