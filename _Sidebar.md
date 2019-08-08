@@ -2,7 +2,7 @@
 * [Installation](Installation) 
 * [Getting Started](Getting-Started)
    * [Architecture](Architecture)
-   * [Guided tutorials](Guided-tutorials)
+   * [M-file tutorials](Guided-tutorials)
    * [Live Script Tutorials](https://github.com/isetbio/ISETBioLiveScript/wiki)
 * [Compute methods](Compute-overview)
 * [Scenes and stimuli](Scenes)
