@@ -16,11 +16,6 @@
 * [Cone mosaic](Cone-mosaic)
 * [Eye movements](Eye-movements)
 ***
-* [UNDER DEVELOPMENT Bipolar cells](bipolar)
-* [UNDER DEVELOPMENT Retinal ganglion cells](Retinal-ganglion-cells)
-   * [Retinal overview](Retinal-overview)
-   * [Retina model comparisons](Retinal-model-comparison)
-***
 * [INDEX](Index)
 * [Data](ISETBIO-Data) 
 * [Videos](Videos)
@@ -29,3 +24,8 @@
     * [Validation](Validation)
     * [Documentation format](Documentation-&-Formatting)
     * [Variable naming](Documentation-Variables)
+***
+* [DEVELOPMENT Bipolar cells](bipolar)
+* [DEVELOPMENT Retinal ganglion cells](Retinal-ganglion-cells)
+   * [Retinal overview](Retinal-overview)
+   * [Retina model comparisons](Retinal-model-comparison)
