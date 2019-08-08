@@ -25,7 +25,7 @@
     * [Documentation format](Documentation-&-Formatting)
     * [Variable naming](Documentation-Variables)
 ***
-* [DEVELOPMENT Bipolar cells](bipolar)
-* [DEVELOPMENT Retinal ganglion cells](Retinal-ganglion-cells)
+* [DEVELOPMENT Bipolars](bipolar)
+* [DEVELOPMENT RGCs](Retinal-ganglion-cells)
    * [Retinal overview](Retinal-overview)
    * [Retina model comparisons](Retinal-model-comparison)
