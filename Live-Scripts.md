@@ -1,7 +1,9 @@
 
 _TODO: Flesh out mini-summaries_
 
-We have a number of detailed [MATLAB live scripts](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-live-script-or-function.html) that illustrate the usage of ISETBio. These are contained in a sister repository called [ISETBioLiveScript](https://github.com/isetbio/ISETBioLiveScript). We recommend these tutorials for users who want to see ISETBio in action with specific analyses. The following is a list of currently available live scripts:
+The repository [ISETBioLiveScript](https://github.com/isetbio/ISETBioLiveScript) includes [MATLAB live scripts](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-live-script-or-function.html) that document ISETBio usage. We recommend these tutorials to see documented examples of ISETBio analyses. 
+
+The following is a list of live scripts:
 
 ## Human
 ### Cone Mosaic
