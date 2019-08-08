@@ -13,10 +13,11 @@
 * [Retinal image (OI)](Retinal-image)
    * [Human optics 2D](OI-Sequences)
    * [Human optics 3D](Human-optics-3d)
-* [Eye movements](Eye-movements)
 * [Cone mosaic](Cone-mosaic)
-* [Bipolar cells](bipolar)
-* [Retinal ganglion cells](Retinal-ganglion-cells)
+* [Eye movements](Eye-movements)
+***
+* [UNDER DEVELOPMENT Bipolar cells](bipolar)
+* [UNDER DEVELOPMENT Retinal ganglion cells](Retinal-ganglion-cells)
    * [Retinal overview](Retinal-overview)
    * [Retina model comparisons](Retinal-model-comparison)
 ***
