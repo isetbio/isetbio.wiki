@@ -85,7 +85,6 @@ The examined characteristics of the emPaths are:
 *  power spectal density
 *  displacement analysis
 
-# Next steps:
 ## oiSequences
 
 ### t_oiSequence
