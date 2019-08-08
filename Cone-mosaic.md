@@ -1,4 +1,4 @@
-* This is a brief overview of rectangular mosaics; for more information see [cone mosaic pages](cone-mosaic-pages)
+* This is a brief overview of rectangular mosaics; for more information see [cone mosaic pages](cone-mosaic-methods)
 * The script [t_conesMosaicBasic.m](https://github.com/isetbio/isetbio/blob/master/tutorials/t_cones/t_conesMosaicBasic.m) contains example code.
 ***
 
