@@ -13,7 +13,6 @@
    * [Human optics 2D](OI-Sequences)
    * [Human optics 3D](Human-optics-3d)
 * [Cone mosaic](Cone-mosaic)
-* [Time](Time)
 * [Eye movements](Eye-movements)
 ***
 * [INDEX](Index)
@@ -25,6 +24,7 @@
     * [Documentation format](Documentation-&-Formatting)
     * [Variable naming](Documentation-Variables)
 ***
+* [DEVELOPMENT Time](Time)
 * [DEVELOPMENT Bipolars](bipolar)
 * [DEVELOPMENT RGCs](Retinal-ganglion-cells)
    * [Retinal overview](Retinal-overview)
