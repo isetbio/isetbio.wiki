@@ -2,7 +2,7 @@
 * [Installation](Installation) 
 * [Getting Started](Getting-Started)
    * [Architecture](Architecture)
-   * [General methods](Methods)
+   * [Guided tutorials](Methods)
    * [Compute methods](Compute-overview)
    * [Live Script Tutorials](https://github.com/isetbio/ISETBioLiveScript/wiki)
 * [Scenes and stimuli](Scenes)
