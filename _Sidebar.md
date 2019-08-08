@@ -8,12 +8,12 @@
 * [Scenes and stimuli](Scenes)
    * [2D scenes](2D-scenes)
    * [3D rendering](3D-rendering)
-   * [Time](Time)
    * [Cone isolation](Cone-isolating-stimuli)
 * [Retinal image (OI)](Retinal-image)
    * [Human optics 2D](OI-Sequences)
    * [Human optics 3D](Human-optics-3d)
 * [Cone mosaic](Cone-mosaic)
+* [Time](Time)
 * [Eye movements](Eye-movements)
 ***
 * [INDEX](Index)
