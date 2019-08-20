@@ -37,13 +37,13 @@ Example header comment with the required headings:
     %    larger than the first.
     %
     % Inputs:
-    %    var1         - First integer value for the calculation
-    %    secondVar    - Second integer value for the calculation
-    %    signAgnostic - Boolean indicating whether or not to ignore a
-    %                   possible negative resulting sign of the result
+    %    var1         - Integer. First integer value for the calculation
+    %    secondVar    - Integer. Second integer value for the calculation
+    %    signAgnostic - Boolean . A boolean indicating whether or not to ignore
+    %                   a possible negative resulting sign of the result.
     %
     % Outputs:
-    %    myRes        - The calculated difference between the two
+    %    myRes        - Integer. The calculated difference between the two
     %                   provided integer values. 
     %
     % Optional key/value pairs:
@@ -79,7 +79,7 @@ An example header comment including optional headings:
      % Return the difference of the provided variables
      %
      % Syntax:
-     %   myRes = calcDiff(var1, secondVar, signAgnostic)
+     %   myRes = calcDiff(var1, secondVar, signAgnostic, [varargin])
      % 
      % Description:
      %    This function is intended to find the difference between two
@@ -90,20 +90,18 @@ An example header comment including optional headings:
      %    larger than the first.
      %
      % Inputs:
-     %    var1         - First integer value for the calculation
-     %    secondVar    - Second integer value for the calculation
-     %    signAgnostic - Boolean indicating whether or not to ignore a
-     %                   possible negative resulting sign of the result
+     %    var1         - Integer. First integer value for the calculation
+     %    secondVar    - Integer. Second integer value for the calculation
+     %    signAgnostic - Boolean . A boolean indicating whether or not to ignore
+     %                   a possible negative resulting sign of the result.
      %
      % Outputs:
-     %    myRes        - The calculated difference between the two
+     %    myRes        - Integer. The calculated difference between the two
      %                   provided integer values. 
      %
      % Optional key/value pairs:
-     %    'myKey'      - String (default 'house'). Allowable values are:
-     %                    'house' - open the house
-     %                    'garage' - open the garage.
-     %                    'vault' - open the vault.
+     %    'noInt'      - Boolean. A boolean indicating if you want a double
+     %                   returned instead of an integer. Default is false.
      %
      % Examples are included within the code.
      %
@@ -129,6 +127,9 @@ An example header comment including optional headings:
      %}
      %{
          myDiff2 = calcDiff(4,5,true)  % returns 1
+     %}
+     %{
+         myDiff3 = calcDiff(4,5,true,'noInt',true)  % returns 1.00
      %}
 
     end
