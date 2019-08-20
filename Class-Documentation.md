@@ -43,7 +43,7 @@ Example header comment with the required headings:
     %    resamplingFactor      - Integer. The grid resampling factor.
     %
     % Outputs:
-    %    The created cone mosaic hex object.
+    %    cMosaicHex            - Object. The created cone mosaic hex object.
     %
     % Optional key/value pairs:
     %    Some of the possible key/value pairs are listed below:
@@ -104,7 +104,7 @@ An example header comment including optional headings:
     %    resamplingFactor      - Integer. The grid resampling factor.
     %
     % Outputs:
-    %    The created cone mosaic hex object.
+    %    cMosaicHex            - Object. The created cone mosaic hex object.
     %
     % Optional key/value pairs:
     %    Some of the possible key/value pairs are listed below:
