@@ -104,13 +104,13 @@ Implementing directly with the oiSequence() class is illustrated in the script t
 
 ### t_linearFilters
 
-Computes L-, M- and S-cone outer segment photocurrent responses to luminance step stimuli of fixed height presented on different backgrounds. Visualizes isomerization responses, outer segement impulse responses and outersegment photocurrent responses.
+Computes L-, M- and S-cone outer segment photocurrent responses to luminance step stimuli of fixed height presented on different backgrounds. Visualizes isomerization responses, outer segment impulse responses and outersegment photocurrent responses.
 This tutorial mainly shows how the background luminance (adapting stimulus) affects the cone outer-segment linear impulse response (luminance adaptation) and, thus, the ensuing cone photocurrent responses, and how this adaptation depends on cone type.
 
 ### t_osLinearize
 
-Illustrates foveal and peripheral cone outer segment temporal impulse responses using the osBioPhys object at different mean intensities. This has a some overlap with t_soFoveaPeriphery. The difference is that this calls through the os linearFilters methods, whereas t_osFoveaPeriphery exposes the underlying calls to the osBioPhys object. In t_osFoveaPeriphery the raw response to an incrmenet in the dark is shown. Here the impuluse response starts at zero and shows the differential response to a stimulus on a steady background.
-Note the different current scales for foveal and peripheral responeses. The foveal response is larger and slower.
+Illustrates foveal and peripheral cone outer segment temporal impulse responses using the osBioPhys object at different mean intensities. This has a some overlap with t_osFoveaPeriphery. The difference is that this calls through the os linearFilters methods, whereas t_osFoveaPeriphery exposes the underlying calls to the osBioPhys object. In t_osFoveaPeriphery the raw response to an increment in the dark is shown. Here the impulse response starts at zero and shows the differential response to a stimulus on a steady background.
+Note the different current scales for foveal and peripheral responses. The foveal response is larger and slower.
 
 ## Wavefront
 
@@ -130,7 +130,7 @@ From Fourier optics, the eye's point spread function (PSF) can be computed from 
 The Zernike polynomials form an orthogonal basis set over a unit disk. They are useful because they can isolate aberrations into separate components, each of which is given a weight and has potential for being corrected. For example, rather than seeing an entire aberrated wavefront, we can instead look at the amount of astigmatism in the 45 degree direction and how it contributes to the PSF on its own by knowing the measured Zernike coefficient associated with it.
 The tutorial:
 *  Introduces the concept of Zernike polynomials
-*  Shows pupil function & how it is formed using Zernkie polynomials
+*  Shows pupil function & how it is formed using Zernike polynomials
 *  Shows associated point-spread functions for given pupil functions
 *  Demonstrates and explains longitudinal chromatic aberration
 *  Demonstrates and explains Stiles-Crawford effect
