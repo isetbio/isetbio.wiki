@@ -7,6 +7,8 @@ ISETBIO uses methods from the following Matlab toolboxes
 * [Image Processing Toolbox](http://www.mathworks.com/products/image/)
 * [Signal Processing Toolbox](http://www.mathworks.com/products/signal/)
 
+No specific Matlab version is recommended, but the intention is to support three years back from the latest release in a best-effort basis. The code has been fairly thoroughly tested using Matlab 2015a.
+
 ## Installation options
 
 Using _git clone_ to download the repository on your machine is a simple way to install the toolbox and stay up-to-date. You can use _git pull_ the repository to stay up-to-date as we fix bugs and add new computations. If you find errors we should fix, or you wish to add a new function, you can make a git pull request.
