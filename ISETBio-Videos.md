@@ -1,12 +1,12 @@
 ## ISETBio and related video tutorials
 
-This is a compilation of ISETBio video tutorials, mostly on YouTube.   
+This page is a compilation of ISETBio video tutorials, mostly on YouTube.   
 
 * Here is another compilation of [video tutorials for ISETCam and its related repositories](https://github.com/ISET/isetcam/wiki/ISETCam-Videos).
 
 ## Overviews
 
-[Integration of ISETBio and ISET3d - Brian Wandell and Joyce Farrell](https://youtu.be/-OCGhhngSCs).  Brian Wandell and Joyce Farrell discuss how PBRT scenes rendered using ISET3d and be converted into retinal irradiance images and then cone observations.  The ISETBio tools reveal facts about the rates of cone excitations and sampling density as we measure from fovea to periphery.
+[Integration of ISETBio and ISET3d - Brian Wandell and Joyce Farrell](https://youtu.be/-OCGhhngSCs). High-level overview of computing from a 3D PBRT scene through physiological optics to retinal irradiance and then cone excitations. 
 <p align="left">
 <img src="https://github.com/isetbio/isetbio/wiki/images/iset3d/iset3d-isetbio-overview.png" width="801" height="250">
 </p>
