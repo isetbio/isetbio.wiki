@@ -5,7 +5,7 @@
 
 [Integration of ISETBio and ISET3d](https://youtu.be/-OCGhhngSCs)
 <p align="left">
-<img src="https://github.com/isetbio/isetbio/wiki/images/iset3d/iset3d-isetbio-overview.png" width="850" height="300">
+<img src="https://github.com/isetbio/isetbio/wiki/images/iset3d/iset3d-isetbio-overview.png" width="950" height="300">
 </p>
 
 ## ISETBio - For Gear Heads
