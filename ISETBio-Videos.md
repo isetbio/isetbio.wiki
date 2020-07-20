@@ -19,6 +19,10 @@
 * [Contrast sensitivity - David Brainard](https://youtu.be/uLamBSZWNEY) - Predicting contrast sensitivity of a spatially localized harmonic (Gabor patch)
 * [Depth of field for physiological optics - Brian Wandell](https://youtu.be/fUQXOf8l7DI)
 
+## Teaching
+
+* [Chromatic aberration: A critical element of human vision - Brian Wandell](https://youtu.be/Oyg_akujbwg)
+
 ## ISETBio - Images, examples, and other stuff
 
 [Hex Space-Varying Cone Mosaic Absorptions - Nicolas Cottaris](https://youtu.be/FJAG6QRjpOY).  A video of the space-varying, hexagonal cone lattice and the cone excitations in response to a harmonic stimulus.  Cool zooming in.
