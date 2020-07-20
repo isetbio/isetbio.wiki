@@ -3,8 +3,6 @@
 * This page is a compilation of ISETBio video tutorials and related repositories (including ISET3d). 
 * There is another compilation of [video tutorials for ISETCam and its related repositories](https://github.com/ISET/isetcam/wiki/ISETCam-Videos).
 
-[Historical description - Joyce Farrell and Brian Wandell](https://youtu.be/3py0LGPpC7s) - Why we built ISET
-
 ## Overviews
 
 [Integration of ISETBio and ISET3d - Brian Wandell and Joyce Farrell](https://youtu.be/-OCGhhngSCs). High-level overview of computing from a 3D PBRT scene through physiological optics to retinal irradiance and then cone excitations. 
