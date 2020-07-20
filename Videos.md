@@ -4,7 +4,7 @@
 ## ISETBio - Overviews
 
 [Integration of ISETBio and ISET3d](https://youtu.be/-OCGhhngSCs)
-<p align="center">
+<p align="left">
 <img src="https://github.com/isetbio/isetbio/wiki/images/iset3d/iset3d-isetbio-overview.png" width="576" height="192">
 </p>
 
