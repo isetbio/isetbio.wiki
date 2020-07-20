@@ -22,8 +22,7 @@ This is a compilation of ISETBio video tutorials, mostly on YouTube.
 
 ## ISETBio - Images, examples, and other stuff
 
-[Hex Space-Varying Cone Mosaic - Absorptions](https://youtu.be/FJAG6QRjpOY).  Nicolas Cottaris created this visualization of the hexagonal cone lattice and the rate of absorptions in response to a harmonic stimulus.  The video zooms in as the stimulus is presented.
-
+[Hex Space-Varying Cone Mosaic Absorptions - Nicolas Cottaris](https://youtu.be/FJAG6QRjpOY).  A video of the space-varying, hexagonal cone lattice and the cone excitations in response to a harmonic stimulus.  Cool zooming in.
 <p align="left">
 <img src="https://github.com/isetbio/isetbio/wiki/images/coneMosaicHex-Video.png" width="420" height="300">
 </p>
