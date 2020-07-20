@@ -14,7 +14,7 @@
 
 [Cone Mosaic - Absorptions in response to a stimulus](https://youtu.be/FJAG6QRjpOY).  (Nicolas Cottaris). 
 <p align="left">
-<img src="https://github.com/isetbio/isetbio/wiki/images/coneMosaicHex-Video.png" width="850" height="450">
+<img src="https://github.com/isetbio/isetbio/wiki/images/coneMosaicHex-Video.png" width="850" height="633">
 </p>
 
 A visualization of the hexagonal cone lattice and the rate of absorptions in response to a harmonic stimulus.  The video zooms in as the stimulus plays.
