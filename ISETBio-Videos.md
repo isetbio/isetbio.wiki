@@ -21,7 +21,7 @@
 
 ## Teaching
 
-* [Chromatic aberration: A critical element of human vision - Brian Wandell](https://youtu.be/Oyg_akujbwg)
+* [Chromatic aberration: A critical element of human vision - Brian Wandell](https://youtu.be/Oyg_akujbwg) - Some days, Dave and Brian say to one another that chromatic aberration - inescapable because or eyes are made of water - is critical to a huge amount of visual neuroscience.
 
 ## ISETBio - Images, examples, and other stuff
 
