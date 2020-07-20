@@ -2,7 +2,7 @@
 
 This is a compilation of ISETBio video tutorials, mostly on YouTube.   
 
-* Here is another compilation of video tutorials for ISETCam and its related repositories.
+* Here is another compilation of [video tutorials for ISETCam and its related repositories](https://github.com/ISET/isetcam/wiki/ISETCam-Videos).
 
 ## Overviews
 
