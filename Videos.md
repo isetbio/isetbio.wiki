@@ -10,9 +10,7 @@
 
 ## ISETBio - For Gear Heads
 
-## Glam shots
-
-[Cone Mosaic - Absorptions in response to a stimulus](https://youtu.be/FJAG6QRjpOY).  (Nicolas Cottaris). 
+[Hex Space-Varying Cone Mosaic - Absorptions](https://youtu.be/FJAG6QRjpOY).  (Nicolas Cottaris). 
 <p align="left">
 <img src="https://github.com/isetbio/isetbio/wiki/images/coneMosaicHex-Video.png" width="560" height="400">
 </p>
