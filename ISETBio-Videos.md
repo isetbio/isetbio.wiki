@@ -4,7 +4,7 @@
 * There is another compilation of [video tutorials for ISETCam and its related repositories](https://github.com/ISET/isetcam/wiki/ISETCam-Videos).
 
 ## Overviews
-* [ISETBio and ISET3d OSA Webinar - David and Brian](https://osa.zoom.us/rec/play/7MZ-dL2q_Dw3HNfA5ASDAf56W43pK6isgHUd-6YKykjjUSUEZ1GkZbsSNLCijLV_SPFxtXDbxkCePFVR)
+* [ISETBio and ISET3d OSA Webinar - David Brainard and Brian Wandell](https://osa.zoom.us/rec/play/7MZ-dL2q_Dw3HNfA5ASDAf56W43pK6isgHUd-6YKykjjUSUEZ1GkZbsSNLCijLV_SPFxtXDbxkCePFVR)
 * [Integration of ISETBio and ISET3d - Brian Wandell and Joyce Farrell](https://youtu.be/-OCGhhngSCs). Computing from a 3D PBRT scene through physiological optics to retinal irradiance and then cone excitations. 
 <p align="left">
 <img src="https://github.com/isetbio/isetbio/wiki/images/iset3d/iset3d-isetbio-overview.png" width="801" height="250">
