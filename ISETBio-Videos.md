@@ -19,8 +19,9 @@
 * [Depth of field for physiological optics - Brian Wandell](https://youtu.be/fUQXOf8l7DI)
 
 ## Teaching
-* [Color matching - David Brainard](https://www.dropbox.com/s/3zolw5xguawjx3e/ConeFundamentalsLinearTransform.pptx?dl=0) - Lecture on color matching developing matrix-vector representation.  Shows that cone fundamentals are a linear transformation of color matching functions. This video will play at higher resolution if you download and play locally rather than watch the dropbox preview. [Download video.](https://www.dropbox.com/s/3zolw5xguawjx3e/ConeFundamentalsLinearTransform.pptx?dl=1)
-* [Rendering a spectrum - David Brainard](https://www.dropbox.com/s/v0ylynxteh7jc2j/RenderASpectrum.Orig.mp4?dl=0) - Rendering a spectrum on a three primary display, using a Matlab tutorial.  See header comments at start of video for location of code and its dependencies. This video will play at higher resolution if you download and play locally rather than watch the dropbox preview. [Download video.](https://www.dropbox.com/s/v0ylynxteh7jc2j/RenderASpectrum.Orig.mp4?dl=1)
+* [Color matching functions and cone fundamentals - David Brainard](https://www.youtube.com/watch?v=LJ_6E7PrXTs&list=PLr6PuubdQrtSvESYFKEWZlKpWmesYd8le&index=2&t=0s) - Lecture on color matching developing matrix-vector representation.  Shows that cone fundamentals are a linear transformation of color matching functions.
+* [
+* [Rendering a spectrum - David Brainard](https://www.youtube.com/watch?v=aSyEQwfSB1U&list=PLr6PuubdQrtSvESYFKEWZlKpWmesYd8le&index=6&t=0s) - Rendering a spectrum on a three primary display, using a Matlab tutorial.  See header comments at start of video for location of code and its dependencies.
 * [Chromatic aberration: A critical element of human vision - Brian Wandell](https://youtu.be/Oyg_akujbwg) - Some days, Dave and Brian say to one another that chromatic aberration - inescapable because or eyes are made of water - is critical to a huge amount of visual neuroscience.
 
 ## ISETBio - Images, examples, and other stuff
