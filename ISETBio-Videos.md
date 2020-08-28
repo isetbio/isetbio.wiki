@@ -18,7 +18,7 @@
 * [Contrast sensitivity - David Brainard](https://youtu.be/uLamBSZWNEY) - Predicting contrast sensitivity of a spatially localized harmonic (Gabor patch)
 * [Depth of field for physiological optics - Brian Wandell](https://youtu.be/fUQXOf8l7DI)
 
-## Teaching
+## Color Science
 * [Lecture on color matching functions and cone fundamentals - David Brainard](https://youtu.be/LJ_6E7PrXTs) - Lecture on color matching developing matrix-vector representation.  Shows that cone fundamentals are a linear transformation of color matching functions.
 * [Matlab tutorial on color matching functions, cone fundamentals, cone isolating stimuli, and color space transformations - David Brainard](https://youtu.be/8064AaPQCnw) - This is Part 1 of 4.  It goes through a Matlab tutorial to illustrate these ideas. See header comments at start of video for location of code and its dependencies. We recommend you first watch the lecture above as background for this.
 * [Matlab tutorial on color matching functions, cone fundamentals, cone isolating stimuli, and color space transformations - David Brainard](https://youtu.be/6Z9Z31aUexw) - This is Part 2 of 4.
