@@ -25,7 +25,7 @@
 * [Matlab tutorial on color matching functions, cone fundamentals, cone isolating stimuli, and color space transformations - David Brainard](https://youtu.be/EDZymqeza1Y) - This is Part 3 of 4.
 * [Matlab tutorial on color matching functions, cone fundamentals, cone isolating stimuli, and color space transformations - David Brainard](https://youtu.be/HQE0w1HrXdk) - This is Part 4 of 4. This part closes the series with explanation of how to derive cone fundamentals from dichromatic confusion lines, the so-called Konig fundamentals.
 * [Rendering a spectrum - David Brainard](https://youtu.be/aSyEQwfSB1U) - Rendering a spectrum on a three primary display, using a Matlab tutorial.  See header comments at start of video for location of code and its dependencies.
-* [Chromatic aberration: A critical element of human vision - Brian Wandell](https://youtu.be/Oyg_akujbwg) - Some days, Dave and Brian say to one another that chromatic aberration - inescapable because or eyes are made of water - is critical to a huge amount of visual neuroscience.
+* [Chromatic aberration: A critical element of human vision - Brian Wandell](https://youtu.be/Oyg_akujbwg) - Some days, Dave and Brian say to one another that chromatic aberration - inescapable because our eyes are made of water - is critical to a huge amount of visual neuroscience.
 
 ## ISETBio - Images, examples, and other stuff
 
