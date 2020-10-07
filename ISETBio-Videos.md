@@ -16,10 +16,10 @@
 * [Computing the cone excitations - David Brainard](https://youtu.be/tIFI9k_hwIs) 
 * [Eye movements and photocurrents - David Brainard](https://youtu.be/njXonN-kAbQ) - Fixational eye movements and cone photocurrent
 * [Contrast sensitivity - David Brainard](https://youtu.be/uLamBSZWNEY) - Predicting contrast sensitivity of a spatially localized harmonic (Gabor patch)
-* [https://youtu.be/mW8CG6Klvdc](Tools for contrast threshold computations - David Brainard) - Introduction to tools for generating contrast sensitivity functions and other threshold predictions in a flexible manner.
+* [Intro to tools for contrast threshold calculations - David Brainard](https://youtu.be/mW8CG6Klvdc) - Introduction to tools for generating contrast sensitivity functions and other threshold predictions in a flexible manner.
 * [Depth of field for physiological optics - Brian Wandell](https://youtu.be/fUQXOf8l7DI)
 
-[Intro to tools for contrast threshold calculations - David Brainard](https://youtu.be/mW8CG6Klvdc)
+
 
 ## Color Science
 * [Lecture on color matching functions and cone fundamentals - David Brainard](https://youtu.be/LJ_6E7PrXTs) - Lecture on color matching developing matrix-vector representation.  Shows that cone fundamentals are a linear transformation of color matching functions.
