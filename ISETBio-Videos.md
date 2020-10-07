@@ -16,7 +16,7 @@
 * [Computing the cone excitations - David Brainard](https://youtu.be/tIFI9k_hwIs) 
 * [Eye movements and photocurrents - David Brainard](https://youtu.be/njXonN-kAbQ) - Fixational eye movements and cone photocurrent
 * [Contrast sensitivity - David Brainard](https://youtu.be/uLamBSZWNEY) - Predicting contrast sensitivity of a spatially localized harmonic (Gabor patch)
-* [Contrast threshold computations - David Brainard)(https://youtu.be/mW8CG6Klvdc) - Tools for generating contrast sensitivity functions and other threshold predictions in a flexible manner.
+* [https://youtu.be/mW8CG6Klvdc](Tools for contrast threshold computations - David Brainard) - Introduction to tools for generating contrast sensitivity functions and other threshold predictions in a flexible manner.
 * [Depth of field for physiological optics - Brian Wandell](https://youtu.be/fUQXOf8l7DI)
 
 ## Color Science
