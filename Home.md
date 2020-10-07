@@ -1,9 +1,9 @@
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/isetbioIcon.png" width="576" height="192">
 </p>
-The Image System Engineering Toolbox for Biology (ISETBio) supports vision science calculations. The Matlab software enables you to create spectral radiance scenes and use these scenes as input to estimate the effects of human optics, eye movements, cone absorptions and photocurrent, and retinal cell properties. We hope to expand the software to model visual responses in thalamus and cortex. In addition to this wiki, we have recorded some [videos](https://github.com/isetbio/isetbio/wiki/ISETBio-Videos) that introduce various aspects of ISETBio, and also that introduce basic vision science concepts.
+The Image System Engineering Toolbox for Biology (ISETBio) supports vision science calculations. The Matlab software enables you to create spectral radiance scenes and use these scenes as input to estimate the effects of human optics, eye movements, cone absorptions and photocurrent, and retinal cell properties. We hope to expand the software to model visual responses in thalamus and cortex. In addition to this wiki, we have recorded some  
 
-
+[videos](https://github.com/isetbio/isetbio/wiki/ISETBio-Videos) that introduce various aspects of ISETBio, and also that introduce basic vision science concepts.
 
 ### Goals
 
