@@ -15,7 +15,7 @@ No specific Matlab version is recommended, but the intention is to support three
 
 We have found the [GitHub Desktop applications](https://desktop.github.com/) to be a very effective method for downloading and managing GitHub repositories.  Some of us like using [Git-Tower](https://www.git-tower.com/)
 
-Here are some notes for those of you who prefer using the command line interface.
+For those of you who prefer using the command line interface:
 
 Using _git clone_ to download the repository on your machine is a simple way to install the toolbox and stay up-to-date. You can use _git pull_ the repository to stay up-to-date as we fix bugs and add new computations. If you find errors we should fix, or you wish to add a new function, you can make a git pull request.
 
