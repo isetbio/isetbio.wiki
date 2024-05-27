@@ -1,5 +1,5 @@
-* Download from [the ISETCam github repository](https://github.com/iset/isetcam). 
-* Download from [the ISETBIO github repository](https://github.com/isetbio/isetbio). 
+* Download the [ISETCam toolbox](https://github.com/iset/isetcam). 
+* Download the [ISETBIO toolbox](https://github.com/isetbio/isetbio). 
 
 Add both toolboxes to your Matlab path.
 
@@ -10,6 +10,8 @@ ISETBIO uses methods from the following Matlab toolboxes
 * [Signal Processing Toolbox](http://www.mathworks.com/products/signal/)
 
 No specific Matlab version is recommended, but the intention is to support three years back from the latest release in a best-effort basis. 
+
+To check that you have installed the repositories, try running one of the tutorials (e.g., t_sceneIntroduction, or the LiveScript t_oiIntroduction).
 
 ## Installation options
 
