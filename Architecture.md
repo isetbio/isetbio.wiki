@@ -15,9 +15,6 @@ We note that in addition to the **optics** and **cone mosaic** other critical en
 
 In addition to the pigment absorptions and isomerizations, the **cone outer segment current** is calculated.  There are several models for calculating the current, ranging from simple and fast linear approximations to a more sophisticated biophysical difference-equation-based model.  
 
-### Bipolar
-The **bipolar cells** transform the photocurrent signal from the cone mosaic to a continuous bipolar current.  This signal is input to the retinal ganglion cells.  There are two models implemented:  a linear model and a model with nonlinear subunits.
-
 ### Retinal ganglion cells
 There are several **retinal ganglion cell** models, including linear, LNP, and a coupled-GLM.  These convert the bipolar current into ganglion cell spikes. The parameters of the RGC mosaics can be selected to match different eccentricities and different ganglion cells classes. 
 
