@@ -19,7 +19,6 @@ Downloading a zipped copy of the distribution (see Download ZIP button on gitHub
 
 If you are comfortable with git, and you want to develop extensively, you might fork the repository.  You can still pull from our repository to stay in sync with our developing code, and when you have suggestions about changes you can submit pull requests.
 
-If you use the [Toolbox Toolbox](https://github.com/toolboxhub/ToolboxToolbox), just type tbUse('isetbio') at the Matlab prompt to install and configure isetbio as with the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox) and [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox).
 
 ## Related toolboxes
 
