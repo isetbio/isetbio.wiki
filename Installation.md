@@ -1,6 +1,7 @@
 * Download from [the ISETCam github repository](https://github.com/iset/isetcam). 
 * Download from [the ISETBIO github repository](https://github.com/isetbio/isetbio). 
-Add the toolbox to your Matlab path.
+
+Add both toolboxes to your Matlab path.
 
 ISETBIO uses methods from the following Matlab toolboxes
 
@@ -8,7 +9,7 @@ ISETBIO uses methods from the following Matlab toolboxes
 * [Image Processing Toolbox](http://www.mathworks.com/products/image/)
 * [Signal Processing Toolbox](http://www.mathworks.com/products/signal/)
 
-No specific Matlab version is recommended, but the intention is to support three years back from the latest release in a best-effort basis. The code has been fairly thoroughly tested using Matlab 2015a.
+No specific Matlab version is recommended, but the intention is to support three years back from the latest release in a best-effort basis. 
 
 ## Installation options
 
