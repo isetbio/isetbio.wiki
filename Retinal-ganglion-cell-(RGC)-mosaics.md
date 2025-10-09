@@ -4,7 +4,7 @@ synthesizes continuously-varying receptive fields (RFs) by integrating published
 Currently, only ON-center midget RGC mosaic models are implemented. 
 ***
 
-# midget RGC (mRGC) mosaics
+## midget RGC (mRGC) mosaics
 
 The first RGC mosaic we modeled is that of ON-center midget RGCs. The current mRGC mosaic model is a linear spatial pooling model, in which signals from the cone mosaic are pooled directly by the RF center and surround mechanisms of cells in the mRGC mosaic. This model is a useful approximation for stimuli comprised of modest contrast perturbations around a background. Additional aspects that shape the responses of midget RGCs, such as the nonlinear effects of phototransduction at the cones, spatial and static nonlinearities, temporal dynamics, and physiologically-calibrated noise are coming soon.
 
