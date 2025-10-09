@@ -14,7 +14,7 @@
    * [Human optics 3D](Human-optics-3d)
 * [Cone mosaic](Cone-mosaic)
 * [Eye movements](Eye-movements)
-* [Retinal ganglion cell (RGC) mosaics](Retinal ganglion cell (RGC) mosaics)
+* [Retinal ganglion cell (RGC) mosaics](Retinal-ganglion-cell-(RGC)-mosaics)
 ***
 * [INDEX](Index)
 * [Data](ISETBIO-Data) 
