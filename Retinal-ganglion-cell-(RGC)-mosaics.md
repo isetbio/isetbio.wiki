@@ -24,4 +24,5 @@ Tutorial code relevant to these tasks is available in a collection of scripts, l
 | [t_mRGCmosaicBasicValidationAgainstCronerAndKaplan.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCmosaicBasicValidationAgainstCronerAndKaplan.m) | How to validate a synthesized mRGC mosaic against the in-vivo macaque data of Croner & Kaplan '95 |
 
 ### Loading a previously-generated mRGC mosaic
-
+One can see which previously-generated mRGC mosaics are available as follows:
+`[themRGCmosaicFileNames, prebakedMRGCMosaicDir] = mRGCMosaic.listPrebakedMosaics('type', 'ONmRGCmosaics')`
