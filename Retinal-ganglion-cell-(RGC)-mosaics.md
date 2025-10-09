@@ -12,7 +12,7 @@ Here we describe how one can:
 * use previously synthesized mRGC mosaics to compute stimulus responses at the level of ON-center mRGCs, and
 * synthesize mRGC mosaic models from scratch
 
-Code relevant to these tasks is available in a collection of tutorials scripts, located in `https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc`.
+Tutorial code relevant to these tasks is available in a collection of scripts, located in `https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc`.
 
 
 | tutorial      | Description |
@@ -23,4 +23,5 @@ Code relevant to these tasks is available in a collection of tutorials scripts, 
 | [t_generateMRGCmosaicAtStage3.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_generateMRGCmosaicAtStage3.m) | Synthesize an mRGC mosaic at different phases of connectivity between the cone mosaic and mRGC RF surrounds of the mRGC mosaic(stage 3)|
 | [t_mRGCmosaicBasicValidationAgainstCronerAndKaplan.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCmosaicBasicValidationAgainstCronerAndKaplan.m) | How to validate a synthesized mRGC mosaic against the in-vivo macaque data of Croner & Kaplan '95 |
 
+## Loading a previously-generated mRGC mosaic
 
