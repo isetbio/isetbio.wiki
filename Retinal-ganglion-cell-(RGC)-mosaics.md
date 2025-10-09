@@ -9,7 +9,7 @@ Currently, only ON-center midget RGC mosaic models are implemented.
 The first RGC mosaic we modeled is that of ON-center midget RGCs. The current mRGC mosaic model is a linear spatial pooling model, in which signals from the cone mosaic are pooled directly by the RF center and surround mechanisms of cells in the mRGC mosaic. This model is a useful approximation for stimuli comprised of modest contrast perturbations around a background. Additional aspects that shape the responses of midget RGCs, such as the nonlinear effects of phototransduction at the cones, spatial and static nonlinearities, temporal dynamics, and physiologically-calibrated noise are coming soon.
 
 Here we describe how one can:
-* previously synthesized mRGC mosaics to compute stimulus responses at the level of ON-center mRGCs, and
+* use previously synthesized mRGC mosaics to compute stimulus responses at the level of ON-center mRGCs, and
 * synthesize mRGC mosaic models from scratch
 
 Code relevant to these tasks is available in a collection of tutorials scripts, located in `https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc`.
