@@ -8,5 +8,21 @@ synthesizes continuously-varying receptive fields (RFs) by integrating published
 
 ## The midget RGC (mRGC) mosaic model
 
-The current ISETBio represents 
-The script [t_conesMosaicBasic.m](https://github.com/isetbio/isetbio/blob/master/tutorials/t_cones/t_conesMosaicBasic.m) contains example code.
+The first RGC mosaic we modeled is that of ON-center midget RGCs. The current mRGC mosaic model is a linear spatial pooling model, which is a useful approximation for stimuli comprised of modest contrast perturbations around a background. Additional aspects that shape the responses of midget RGCs, such as the nonlinear effects of phototransduction at the cones, spatial and static nonlinearities, temporal dynamics, and physiologically-calibrated noise are coming soon.
+
+Here we describe how one can
+* use pre-built mRGC mosaics to compute stimulus responses at the level of ON-center mRGCs, and
+* synthesize mRGC mosaic models from scratch
+
+Code relevant to these tasks is available in a collection of tutorials scripts, located in `https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc`.
+
+
+| tutorial      | Description |
+| ----------- | ----------- |
+| [t_mRGCMosaicInspect.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicInspect.m) | Ways to visualize properties of a previously generated mRGC mosaic  |
+| [t_mRGCMosaicBasicComputation.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicBasicComputation.m) | Perform a simple computation using a previously generated mRGC mosaic  |
+| [t_generateMRGCmosaicAtStage2.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_generateMRGCmosaicAtStage2.m) | Synthesize an mRGC mosaic at different stages of cone-to-mRGC RF center connectivity |
+| [t_generateMRGCmosaicAtStage3.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_generateMRGCmosaicAtStage3.m) | Synthesize an mRGC mosaic at different stages of cone-to-mRGC RF surround connectivity |
+| [t_mRGCmosaicBasicValidationAgainstCronerAndKaplan.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCmosaicBasicValidationAgainstCronerAndKaplan.m) | How to validate a synthesized mRGC mosaic against the in-vivo macaque data of Croner & Kaplan '95 |
+
+
