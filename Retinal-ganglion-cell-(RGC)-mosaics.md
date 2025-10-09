@@ -25,4 +25,8 @@ Tutorial code relevant to these tasks is available in a collection of scripts, l
 
 ### Loading a previously-generated mRGC mosaic
 One can see which previously-generated mRGC mosaics are available as follows:
-`[themRGCmosaicFileNames, prebakedMRGCMosaicDir] = mRGCMosaic.listPrebakedMosaics('type', 'ONmRGCmosaics')`
+
+```
+   [theAvailableRGCmosaicFileNames, theSubDir] = mRGCMosaic.listPrebakedMosaics('type', 'ONcenterLinear')
+```
+
