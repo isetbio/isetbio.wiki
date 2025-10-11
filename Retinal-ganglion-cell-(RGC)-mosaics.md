@@ -12,8 +12,8 @@ Here we describe how one can use the developed functionality to:
 * to compute estimates of responses of the mosaic of ON-center mRGCs using mRGC mosaics synthesized for select eccentricities and available in ISETBio, and
 * synthesize from scratch mRGC mosaics at any eccentricity within the central 60 degrees
 
-Tutorials relevant to these tasks can be found in `https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc`.
-
+A number of mRGC mosaic tutorials can be found in `https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc`.
+The following tables provides a brief description of each one.
 
 | Tutorial name      | Description |
 | ----------- | ----------- |
