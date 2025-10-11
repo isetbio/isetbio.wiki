@@ -15,10 +15,14 @@ Here we describe how one can use the developed functionality to:
 Tutorials relevant to these tasks can be found in `https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc`.
 
 
-| tutorial      | Description |
+| Tutorial name      | Description |
 | ----------- | ----------- |
+| **Basic tutorials using prebaked mRGC mosaics** |
 | [t_mRGCMosaicInspect.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicInspect.m) | Ways to visualize properties of a previously generated mRGC mosaic  |
 | [t_mRGCMosaicBasicComputation.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicBasicComputation.m) | Perform a simple computation using a previously generated mRGC mosaic  |
+| **Advanced tutorials using prebaked mRGC mosaics** |
+| [t_mRGCMosaicEnableSurroundSconeInputs.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicEnableSurroundSconeInputs.m) | Enable surround S-cone pooling in select mRGC cells |
+| **mRGC mosaic synthesis and validation tutorials** |
 | [t_generateMRGCmosaicAtStage2.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_generateMRGCmosaicAtStage2.m) | Synthesize an mRGC mosaic at different phases of connectivity between the cone mosaic and mRGC RF centers of the mRGC mosaic (stage 2)|
 | [t_generateMRGCmosaicAtStage3.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_generateMRGCmosaicAtStage3.m) | Synthesize an mRGC mosaic at different phases of connectivity between the cone mosaic and mRGC RF surrounds of the mRGC mosaic(stage 3)|
 | [t_mRGCmosaicBasicValidationAgainstCronerAndKaplan.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCmosaicBasicValidationAgainstCronerAndKaplan.m) | How to validate a synthesized mRGC mosaic against the in-vivo macaque data of Croner & Kaplan '95 |
