@@ -12,6 +12,7 @@ Here we describe how one can use the developed functionality to:
 * to compute estimates of responses of the mosaic of ON-center mRGCs using mRGC mosaics synthesized for select eccentricities and available in ISETBio, and
 * synthesize from scratch mRGC mosaics at any eccentricity within the central 60 degrees
 
+***
 A number of mRGC mosaic tutorials can be found in `https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc`.
 The following tables provides a brief description of each one.
 
@@ -27,6 +28,7 @@ The following tables provides a brief description of each one.
 | [t_generateMRGCmosaicAtStage3.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_generateMRGCmosaicAtStage3.m) | Synthesize an mRGC mosaic at different phases of connectivity between the cone mosaic and mRGC RF surrounds of the mRGC mosaic(stage 3)|
 | [t_mRGCmosaicBasicValidationAgainstCronerAndKaplan.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCmosaicBasicValidationAgainstCronerAndKaplan.m) | How to validate a synthesized mRGC mosaic against the in-vivo macaque data of Croner & Kaplan '95 |
 
+***
 ## Loading a previously-generated mRGC mosaic
 One can see which previously-generated mRGC mosaics are available as follows:
 
