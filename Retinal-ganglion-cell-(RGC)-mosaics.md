@@ -34,7 +34,10 @@ The following table provides a brief description of each one.
 A list of available prebaked mRGC mosaics and their directory within the ISETBio repository can be obtained as follows:
 
 ```
-   [theAvailableRGCmosaicFileNames, prebakedMRGCMosaicDir] = mRGCMosaic.listPrebakedMosaics('type', 'ONcenterLinear')
+   [theAvailableRGCmosaicFileNames, prebakedMRGCMosaicDir] = mRGCMosaic.listPrebakedMosaics('type', 'ONcenterLinear');
+```
+which returns a list of filenames for all  mRGC mosaics that are currently existing in ISETBio, e.g.:
+```
 ```
 
 A prebaked mRGC mosaic can be loaded as follows:
