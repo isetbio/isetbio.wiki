@@ -57,20 +57,20 @@ Another way of selecting a prebaked mRGC mosaic, other than providing its full n
 ```
 % mRGC mosaic design parameters
 
-% coneMosaicSpecies: either 'human', or 'macaque'. 
+% (1) coneMosaicSpecies: either 'human', or 'macaque'. 
 % The difference is in the relative ratios of cones in the input cone mosaic, 
 % which is 2:1 for 'human' and 1:1 for 'macaque';
 coneMosaicSpecies = 'human';
 
-% rgcMosaicName: this specifier encodes the eccentricity, 
+% (2) rgcMosaicName: this specifier encodes the eccentricity, 
 % size and a number of eccentricity-dependent design choices 
 % that were used to optimize the RFs of the mosaic 
 rgcMosaicName = 'PLOSpaperTemporal7DegsMosaic';
 
-% opticsSubjectName: the optics subject that was used to optimize the mosaic
+% (3) opticsSubjectName: the optics subject that was used to optimize the mosaic
 opticsSubjectName = 'PLOSpaperSecondSubject';
 
-% targetVisualSTFdescriptor: the visual STF characteristics that was targeted. 
+% (4) targetVisualSTFdescriptor: the visual STF characteristics that was targeted. 
 % 'default' indicates that the optimization targeted the mean value 
 % of the STF characteristics of the population of macaque mRGCs recorded by Croner & Kaplan
 targetVisualSTFdescriptor = 'default';
@@ -155,3 +155,8 @@ The  bottom left plot depicts the light weighting functions of the RF center (re
 Similarly, the top right plot depicts the light weighting functions of the RF center (red histogram) and of the RF surround (teal histograms), with weights now integrated along the x-axis.
 
 Finally, the bottom right plot depicts the 2D distribution of weights by which cones are pooled by the RF surround mechanism.
+
+***
+## Computing with  mRGC mosaics
+
+Computing
