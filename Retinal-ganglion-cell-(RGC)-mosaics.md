@@ -44,6 +44,9 @@ The mosaic filenames have the following format:
 </p>
 which encodes several design choices that went into its synthesis, for example its location on the retina and its size, the optics that were employed to optimize its surround cone pooling, the surround cone pooling optimization method, etc.
 
+\
+\
+
 A prebaked mRGC mosaic can be loaded as follows:
 ```
 load(fullfile(prebakedMRGCMosaicDir, mRGCMosaicFilename), 'theMRGCMosaic');
