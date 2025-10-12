@@ -81,4 +81,18 @@ which also generates a depiction of the optical point spread function (PSF) that
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/zoomedInMRGCmosaicWithPSFminCenterConeWeight_0.364.png">
 </p>
-in which L-, M-, and S-cones are depicted in magenta, green and purple colors, and line segments from the cones to the mRGC RF centers indicate which cones are pooled by each RF center with a weight >=  mRGCMosaic.sensitivityAtPointOfOverlap. The superimposed contour at the middle of the mosaic depicts the PSF.
+in which L-, M-, and S-cones are depicted in magenta, green and purple colors, and line segments from the cones to the mRGC RF centers indicate which cones are pooled by each RF center with a weight >= 0.364. The superimposed contour at the middle of the mosaic depicts the PSF.
+
+We can finally zoom-in further, visualizing aspects of the cone pooling maps within individual mRGCs using the following command:
+```
+theMRGCmosaic.visualizeCenterSurroundConePoolingMap(targetRGCindex, ...
+    'minConeWeightForVisualizingRFcenterPooling', mRGCMosaic.sensitivityAtPointOfOverlap, ...
+    'minConeWeightForVisualizingRFsurroundPooling', 0.001, ...
+    'withLineWeightingFunctions', true);
+```
+
+which produces the following visualization:
+<p align="center">
+<img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/RFmap490WithLineWeightingFunctions.png">
+</p>
+
