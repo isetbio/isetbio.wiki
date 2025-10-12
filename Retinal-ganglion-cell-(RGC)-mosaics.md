@@ -46,3 +46,12 @@ The mosaic filenames encode several choices that went into its synthesis, for ex
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/mRGCMosaicNameEncoding.png">
 </p>
+
+Once a mosaic is loaded, we can visualize by calling the `visualize` method:
+```
+theMRGCMosaic.visualize();
+```
+which produces a depiction of the RF centers of all cells in the mosaic as illustrated below:
+<p align="center">
+<img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/fullMRGCmosaicMinCenterConeWeight_0.364.png">
+</p>
