@@ -205,3 +205,8 @@ customRefractiveErrorDiopters = [];
         customRefractiveErrorDiopters, ...
         visualizePSFonTopOfConeMosaic);
 ```
+
+Once `theOpticsAtTheMosaicEccentricity` is computed using either of the above methods, `theStimulusRetinalImage` is computed from `theStimulusScene` using the following standard ISETBio call:
+```
+theStimulusRetinalImage = oiCompute(theOpticsAtTheMosaicEccentricity, theStimulusScene);
+```
