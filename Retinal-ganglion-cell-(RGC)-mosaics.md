@@ -68,3 +68,11 @@ which produces the following visualization of RF centers:
 <img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/fullMRGCmosaicMinCenterConeWeight_0.010.png">
 </p>
 and in which one can see how RF center overlap as we move towards more peripheral regions from the right portion of the image to the left.
+
+We can zoom in the mosaic, visualizing the input cones to the RF center of individual RGCs using the following command:
+
+which produced the following visualization:
+<p align="center">
+<img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/zoomedInMRGCmosaicWithPSFminCenterConeWeight_0.364.png">
+</p>
+
