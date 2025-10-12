@@ -14,6 +14,8 @@ Here we describe how one can use the developed mRGC mosaic model to:
 
 ***
 Various mRGC mosaic tutorials can be found in `https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc`.
+
+\
 The following table provides a brief description of each one.
 
 | Tutorial name      | Description |
@@ -63,6 +65,7 @@ which produces a depiction of the RF centers of all cells in the mosaic as illus
 </p>
 
 In this depiction each green ellipse represents the spatial extent of the RF center of each cell in the mosaic. The spatial extent is computed based on the cones whose pooling weight is above a user-defined value, the default being 0.364, which depicts RF centers in a similar way as they are depicted in typical in-vitro studies. 
+
 \
 To visualize the full extent of RF center overlap, a lower value of minimum pooling weight can be passed, for example
 ```
