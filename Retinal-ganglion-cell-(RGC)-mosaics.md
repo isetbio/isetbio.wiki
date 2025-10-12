@@ -55,3 +55,5 @@ which produces a depiction of the RF centers of all cells in the mosaic as illus
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/fullMRGCmosaicMinCenterConeWeight_0.364.png">
 </p>
+
+In this depiction each green ellipse represents the spatial extent of the RF center of each cell in the mosaic. The spatial extent is computed based on the cones whose pooling weight is above a user-defined value (0.364 in the above depiction). 
