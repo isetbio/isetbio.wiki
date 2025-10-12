@@ -113,3 +113,10 @@ which produces the following visualization:
 <img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/RFmap490WithLineWeightingFunctions.png">
 </p>
 
+Here, the top left plot depicts, in red and green disks, the L- and M-cones, respectively, that are being pooled by the RF center (outlined by the solid black line) and by the RF surround (outlined by the dashed line). Cones that are not pooled, or whose pooling weights are below the specificed min weights are depicted by the gray disks.
+
+The  bottom left plot depicts the light weighting functions of the RF center (red histogram) and of the RF surround (teal histograms), with weights integrated along the y-axis.
+
+Similarly, the top right plot depicts the light weighting functions of the RF center (red histogram) and of the RF surround (teal histograms), with weights now integrated along the x-axis.
+
+Finally, the bottom right plot depicts the 2D distribution of weights by which cones are pooled by the RF surround mechanism.
