@@ -70,7 +70,7 @@ rgcMosaicName = 'PLOSpaperTemporal7DegsMosaic';
 % opticsSubjectName: the optics subject that was used to optimize the mosaic
 opticsSubjectName = 'PLOSpaperSecondSubject';
 
-% The visual STF characteristics that was targeted. 
+% targetVisualSTFdescriptor: the visual STF characteristics that was targeted. 
 % 'default' indicates that the optimization targeted the mean value 
 % of the STF characteristics of the population of macaque mRGCs recorded by Croner & Kaplan
 targetVisualSTFdescriptor = 'default';
