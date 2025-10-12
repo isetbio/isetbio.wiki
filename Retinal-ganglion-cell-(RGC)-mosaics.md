@@ -282,3 +282,8 @@ The following figure depicts the activation of the input cone mosaic on the left
 </p>
 
 
+***
+## Denovo synthesis of mRGCmosaics
+Users can synthesize mRGCmosaics at any eccentricity within the central 60 degrees, using different optimization choices.
+
+
