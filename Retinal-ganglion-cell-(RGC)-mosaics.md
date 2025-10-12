@@ -56,7 +56,9 @@ which produces a depiction of the RF centers of all cells in the mosaic as illus
 <img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/fullMRGCmosaicMinCenterConeWeight_0.364.png">
 </p>
 
-In this depiction each green ellipse represents the spatial extent of the RF center of each cell in the mosaic. The spatial extent is computed based on the cones whose pooling weight is above a user-defined value, the default being 0.364, which depicts RF centers in a similar way as they are depicted in typical in-vitro studies. To visualize the extent of RF center overlap, a lower value of minimum pooling weight can be passed, for example
+In this depiction each green ellipse represents the spatial extent of the RF center of each cell in the mosaic. The spatial extent is computed based on the cones whose pooling weight is above a user-defined value, the default being 0.364, which depicts RF centers in a similar way as they are depicted in typical in-vitro studies. 
+
+To visualize the full extent of RF center overlap, a lower value of minimum pooling weight can be passed, for example
 ```
 theMRGCMosaic.visualize(...
    'minConeWeightVisualized', mRGCMosaic.minSensitivityForInclusionOfDivergentConeConnections);
@@ -65,3 +67,4 @@ which produces the following visualization of RF centers:
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/fullMRGCmosaicMinCenterConeWeight_0.010.png">
 </p>
+and in which one can see how RF center overlap as we move towards more peripheral regions from the right portion of the image to the left.
