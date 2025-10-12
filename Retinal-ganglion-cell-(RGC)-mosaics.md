@@ -44,5 +44,5 @@ load(fullfile(prebakedMRGCMosaicDir, mRGCMosaicFilename), 'theMRGCMosaic');
 
 The name encodes several choices that define different stages of synthesis of the mosaic, such as .... as illustrated in the following depiction.
 <p align="center">
-<img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCMosaicNameEncoding.pdf">
+<img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/mRGCMosaicNameEncoding.png">
 </p>
