@@ -36,19 +36,18 @@ A list of available prebaked mRGC mosaics and their directory within the ISETBio
 ```
    [theAvailableRGCmosaicFileNames, prebakedMRGCMosaicDir] = mRGCMosaic.listPrebakedMosaics('type', 'ONcenterLinear');
 ```
-which returns a list of filenames for all  mRGC mosaics that are currently existing in ISETBio, e.g.:
-```
-```
+which returns a list of filenames for all  mRGC mosaics that are currently existing in ISETBio.
+
+The mosaic filenames have the following format:
+<p align="center">
+<img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/mRGCMosaicNameEncoding.png">
+</p>
+which encodes several design choices that went into its synthesis, for example its location on the retina and its size, the optics that were employed to optimize its surround cone pooling, the surround cone pooling optimization method, etc.
 
 A prebaked mRGC mosaic can be loaded as follows:
 ```
 load(fullfile(prebakedMRGCMosaicDir, mRGCMosaicFilename), 'theMRGCMosaic');
 ```
-
-The mosaic filenames encode several choices that went into its synthesis, for example its location on the retina and size, the optics that were employed to optimize its RF, and several other choices that are described in the following graphic.
-<p align="center">
-<img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/mRGCMosaicNameEncoding.png">
-</p>
 
 
 ***
