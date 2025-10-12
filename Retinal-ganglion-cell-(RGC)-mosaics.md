@@ -31,9 +31,18 @@ The following table provides a brief description of each one.
 
 ***
 ## Loading a previously-generated mRGC mosaic
-One can see which previously-generated mRGC mosaics are available as follows:
+A list of available prebaked mRGC mosaics and their directory within the ISETBio repository can be obtained as follows:
 
 ```
-   [theAvailableRGCmosaicFileNames, theSubDir] = mRGCMosaic.listPrebakedMosaics('type', 'ONcenterLinear')
+   [theAvailableRGCmosaicFileNames, prebakedMRGCMosaicDir] = mRGCMosaic.listPrebakedMosaics('type', 'ONcenterLinear')
 ```
 
+A prebaked mRGC mosaic can be loaded as follows:
+```
+load(fullfile(prebakedMRGCMosaicDir, mRGCMosaicFilename), 'theMRGCMosaic');
+```
+
+The name encodes several choices that went into the synthesis of the mosaic as shown in the following diagram.
+<p align="center">
+<img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/rgcMosaicNameEncoding.pdf">
+</p>
