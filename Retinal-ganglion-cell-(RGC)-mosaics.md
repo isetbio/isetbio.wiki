@@ -159,4 +159,30 @@ Finally, the bottom right plot depicts the 2D distribution of weights by which c
 ***
 ## Computing with  mRGC mosaics
 
-Computing
+The basic command for computing the (noise-free) response of an mRGC mosaic is:
+```
+theNoiseFreeSpatioTemporalMRCMosaicResponse = theMRGCmosaic.compute( ...
+            theNoiseFreeConeMosaicExcitationsResponse, ...
+            theConeMosaicResponseTemporalSupportSeconds);
+```
+where
+\
+`theNoiseFreeConeMosaicExcitationsResponse` is the noise-free response of the mRGC mosaic's input cone mosaic to some retinal image and
+\
+`theConeMosaicResponseTemporalSupportSeconds` is the temporal support of the input cone mosaic's response.
+
+\
+The noise-free response of the input cone mosaic and its temporal support can be computed as:
+```
+[theNoiseFreeConeMosaicExcitationsResponse, ~, ~, ~, ...
+ theConeMosaicResponseTemporalSupportSeconds] = theMRGCmosaic.inputConeMosaic.compute(...
+    theStimulusRetinalImage, ...
+    'opticalImagePositionDegs', theMRGCmosaic.eccentricityDegs);
+```
+
+\
+To compute `theStimulusRetinalImage` we need a stimulus and the optics under which the retinal image of the stimulus is computed. The optics can be set to whatever optics the user is interested in. One special case is the optics under which the mRGC mosaic was synthesized. These optics can be obtained as follows:
+```
+optics
+```
+
