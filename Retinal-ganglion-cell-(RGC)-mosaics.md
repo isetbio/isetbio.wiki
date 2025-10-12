@@ -63,5 +63,5 @@ theMRGCMosaic.visualize(...
 ```
 which produces the following visualization of RF centers:
 <p align="center">
-<img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/fullMRGCmosaicMinCenterConeWeight_0.01.png">
+<img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/fullMRGCmosaicMinCenterConeWeight_0.010.png">
 </p>
