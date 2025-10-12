@@ -47,6 +47,9 @@ The mosaic filenames encode several choices that went into its synthesis, for ex
 <img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/mRGCMosaicNameEncoding.png">
 </p>
 
+
+***
+## Visualizing mRGC mosaics
 Once a mosaic is loaded, we can visualize by calling the `visualize` method:
 ```
 theMRGCMosaic.visualize();
