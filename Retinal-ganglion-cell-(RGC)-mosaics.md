@@ -14,7 +14,7 @@ Here we describe how one can use the developed mRGC mosaic model to:
 
 ***
 Various mRGC mosaic tutorials can be found in `https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc`.
-The following tables provides a brief description of each one.
+The following table provides a brief description of each one.
 
 | Tutorial name      | Description |
 | ----------- | ----------- |
