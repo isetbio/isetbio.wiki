@@ -46,6 +46,19 @@ The mosaic filenames have the following format:
 </p>
 which encodes several design choices that went into its synthesis, for example its location on the retina and its size, the optics that were employed to optimize its surround cone pooling, the surround cone pooling optimization method, etc.
 
+Another way of selecting a prebaked mRGC mosaic, other than providing its full name, is by specifying the values of the design choices that were used to synthesize it, as follows:
+```
+coneMosaicSpecies = 'human';
+rgcMosaicName = 'PLOSpaperTemporal7DegsMosaic';
+opticsSubjectName = 'PLOSpaperSecondSubject';
+targetVisualSTFdescriptor = 'default';
+
+% Load the mRGCmosaic specified by the design specifier parameters:
+theMRGCmosaic = mRGCMosaic.loadPrebakedMosaic(...
+        coneMosaicSpecies, opticsSubjectName, rgcMosaicName, targetVisualSTFdescriptor);
+```
+
+
 \
 A prebaked mRGC mosaic can be loaded as follows:
 ```
