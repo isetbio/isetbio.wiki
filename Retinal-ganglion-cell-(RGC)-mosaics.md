@@ -219,3 +219,52 @@ The response of an mRGCmosaic can be visualized using the following command:
 theMRGCmosaic.visualize(...
    'activation', theNoiseFreeSpatioTemporalMRCMosaicResponse);
 ```
+
+***
+## Recipe for computing the response of an mRGC mosaic to a static stimulus
+A quick recipe for computing the response of an mRGCmosaic to a checkerboard stimulus is provided below:
+```
+
+% Load the mRGCMosaic and its native optics (optics used to synthesis the mosaic)
+[theMRGCmosaic, theNativeOptics] = mRGCMosaic.loadPrebakedMosaic(...
+        coneMosaicSpecies, opticsSubjectName, rgcMosaicName, targetVisualSTFdescriptor, ...
+        'computeTheMosaicOptics', true);
+
+% Specify parameters of the test stimulus
+pixelsPerCheck = 128;
+numberOfChecks = 3;
+
+% Generate the stimulus scene
+theStimulusScene = sceneCreate(...
+     'checkerboard', ...
+      pixelsPerCheck, ...
+      numberOfChecks);
+
+% Set the stimulus FOV matching its size to the input cone mosaic
+% of the employed mRGC mosaic
+theStimulusScene = sceneSet(...
+     theStimulusScene, ...
+    'fov', max(theMRGCmosaic.inputConeMosaic.sizeDegs));
+
+% Compute the retinal image of the stimulus under the mRGCmosaic's native optics
+theStimulusRetinalImage = oiCompute(theNativeOptics, theStimulusScene);
+
+% Compute the response of the input cone mosaic to the retinal image of the stimulus
+[theNoiseFreeConeMosaicExcitationsResponse, ~, ~, ~, ...
+ theConeMosaicResponseTemporalSupportSeconds] = theMRGCmosaic.inputConeMosaic.compute(...
+    theStimulusRetinalImage, ...
+    'opticalImagePositionDegs', theMRGCmosaic.eccentricityDegs);
+
+% Compute the response of the mRGCmosaic
+theNoiseFreeSpatioTemporalMRCMosaicResponse = theMRGCmosaic.compute( ...
+            theNoiseFreeConeMosaicExcitationsResponse, ...
+            theConeMosaicResponseTemporalSupportSeconds);
+
+% Visualize the response of the mRGCmosaic
+theMRGCmosaic.visualize(...
+   'activation', theNoiseFreeSpatioTemporalMRCMosaicResponse);
+
+% Visualize the response of the input cone mosaic
+theMRGCmosaic.inputConeMosaic.visualize(...
+   'activation', theNoiseFreeConeMosaicExcitationsResponse);
+```
