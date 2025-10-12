@@ -72,11 +72,15 @@ To visualize the full extent of RF center overlap, a lower value of minimum pool
 theMRGCMosaic.visualize(...
    'minConeWeightVisualized', mRGCMosaic.minSensitivityForInclusionOfDivergentConeConnections);
 ```
+
+\
 which produces the following visualization of RF centers:
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/fullMRGCmosaicMinCenterConeWeight_0.010.png">
 </p>
-and in which one can see how RF center overlap as we move towards more peripheral regions from the right portion of the image to the left.
+
+\
+In this visualization, we can  see how RF center overlap as we move towards more peripheral regions from the right portion of the image to the left.
 
 \
 We can zoom-in in the mosaic, visualizing the cones pooled by the RF centers of individual RGCs using the following command:
@@ -87,7 +91,9 @@ theMRGCMosaic.visualize(...
    'withSuperimposedPSF', thePSF, ...
    'minConeWeightVisualized', mRGCMosaic.sensitivityAtPointOfOverlap);
 ```
-which also generates a depiction of the optical point spread function (PSF) that was used during the synthesis of the mosaic, and which corresponds to optics from a human observer at the eccentricity of the synthesized mosaic. Issuing the command above produces the following visualization:
+
+\
+This visualization also generates a depiction of the optical point spread function (PSF) that was used during the synthesis of the mosaic, and which corresponds to optics from a human observer at the eccentricity of the synthesized mosaic. Issuing the command above produces the following visualization:
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/zoomedInMRGCmosaicWithPSFminCenterConeWeight_0.364.png">
 </p>
