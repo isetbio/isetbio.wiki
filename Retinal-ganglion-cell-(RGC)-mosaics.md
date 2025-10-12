@@ -42,7 +42,7 @@ A prebaked mRGC mosaic can be loaded as follows:
 load(fullfile(prebakedMRGCMosaicDir, mRGCMosaicFilename), 'theMRGCMosaic');
 ```
 
-The name encodes several choices that went into the synthesis of the mosaic as shown in the following diagram.
+The name encodes several choices that define different stages of synthesis of the mosaic, such as .... as illustrated in the following depiction.
 <p align="center">
-<img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/rgcMosaicNameEncoding.pdf">
+<img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCMosaicNameEncoding.pdf">
 </p>
