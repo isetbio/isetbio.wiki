@@ -58,8 +58,11 @@ theMRGCmosaic = mRGCMosaic.loadPrebakedMosaic(...
         coneMosaicSpecies, opticsSubjectName, rgcMosaicName, targetVisualSTFdescriptor);
 ```
 \
-The available options for the four design specifier parameters can be found by looking at the `RGCMosaicConstructor.helper.utils.initializeRGCMosaicGenerationParameters()` function.
-Users can define new values for these parameters to synthesize custom mosaics.
+The available options for the four design specifier parameters can be found in the
+\
+`RGCMosaicConstructor.helper.utils.initializeRGCMosaicGenerationParameters()` 
+\
+function. Users can edit this function and enter new values for these parameters to synthesize custom mosaics.
 
 \
 A prebaked mRGC mosaic can be loaded as follows:
