@@ -53,9 +53,9 @@ load(fullfile(prebakedMRGCMosaicDir, mRGCMosaicFilename), 'theMRGCMosaic');
 ```
 
 
-Another way of selecting a prebaked mRGC mosaic, other than providing its full name, is by specifying the values of the design choices that were used to synthesize it, as follows:
+Another way of selecting a prebaked mRGC mosaic, other than providing its full name, is by providing the values of the four design specifier parameter values that were used to synthesize it, as follows:
 ```
-% mRGC mosaic design parameters
+% mRGC mosaic design specifier parameters
 
 % (1) coneMosaicSpecies: either 'human', or 'macaque'. 
 % The difference is in the relative ratios of cones in the input cone mosaic, 
@@ -181,8 +181,27 @@ The noise-free response of the input cone mosaic and its temporal support can be
 ```
 
 \
-To compute `theStimulusRetinalImage` we need a stimulus and the optics under which the retinal image of the stimulus is computed. The optics can be set to whatever optics the user is interested in. One special case is the optics under which the mRGC mosaic was synthesized. These optics can be obtained as follows:
+To compute `theStimulusRetinalImage` we need a stimulus and the optics under which the retinal image of the stimulus is computed. The optics can be set to whatever optics the user is interested in. One special case is the optics under which the mRGC mosaic was synthesized. 
+
+When an mRGCmosaic is loaded based on its four design specifier parameter values, the optics at the mosaic's eccentricity, for the optics subject that was used during synthesis of the mosaic can be obtained as follows:
 ```
-optics
+[theMRGCmosaic, theOpticsAtTheMosaicEccentricity, thePSFatTheMosaicEccentricity] = ...
+    mRGCMosaic.loadPrebakedMosaic(...
+        coneMosaicSpecies, opticsSubjectName, rgcMosaicName, targetVisualSTFdescriptor, ...
+        'computeTheMosaicOptics', true);
 ```
 
+\
+Alternatively, when we load a precomputed mRGCMosaic directly, using its filename instead of providing its design specifier parameters, the optics at the mosaic's eccentricity can be obtained as follows:
+```
+visualizePSFonTopOfConeMosaic = ~true;
+whichOptics = 'nativeOptics';
+customRefractiveErrorDiopters = [];
+
+[theOpticsAtTheMosaicEccentricity, thePSFatTheMosaicEccentricity] = ...
+    RGCMosaicAnalyzer.compute.opticsForResponses(...
+        theMRGCMosaic, ...
+        whichOptics, ...
+        customRefractiveErrorDiopters, ...
+        visualizePSFonTopOfConeMosaic);
+```
