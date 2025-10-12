@@ -268,3 +268,11 @@ theMRGCmosaic.visualize(...
 theMRGCmosaic.inputConeMosaic.visualize(...
    'activation', theNoiseFreeConeMosaicExcitationsResponse);
 ```
+
+\
+The following figure depicts the activation of the input cone mosaic on the left and of the mRGC mosaic on the right.
+<p align="center">
+<img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/checkerboardMosaicActivation.png">
+</p>
+
+
