@@ -225,6 +225,12 @@ theMRGCmosaic.visualize(...
 A quick recipe for computing the response of an mRGCmosaic to a checkerboard stimulus is provided below:
 ```
 
+% mRGC mosaic design specifier parameters
+coneMosaicSpecies = 'human';
+rgcMosaicName = 'PLOSpaperTemporal7DegsMosaic';
+opticsSubjectName = 'PLOSpaperSecondSubject';
+targetVisualSTFdescriptor = 'default';
+
 % Load the mRGCMosaic and its native optics (optics used to synthesis the mosaic)
 [theMRGCmosaic, theNativeOptics] = mRGCMosaic.loadPrebakedMosaic(...
         coneMosaicSpecies, opticsSubjectName, rgcMosaicName, targetVisualSTFdescriptor, ...
