@@ -75,6 +75,7 @@ which produces the following visualization of RF centers:
 </p>
 and in which one can see how RF center overlap as we move towards more peripheral regions from the right portion of the image to the left.
 
+\
 We can zoom-in in the mosaic, visualizing the cones pooled by the RF centers of individual RGCs using the following command:
 ```
 theMRGCMosaic.visualize(...
@@ -89,6 +90,7 @@ which also generates a depiction of the optical point spread function (PSF) that
 </p>
 in which L-, M-, and S-cones are depicted in magenta, green and purple colors, and line segments from the cones to the mRGC RF centers indicate which cones are pooled by each RF center with a weight >= 0.364. The superimposed contour at the middle of the mosaic depicts the PSF.
 
+\
 We can finally zoom-in further, visualizing aspects of the cone pooling maps within individual mRGCs using the following command:
 ```
 theMRGCmosaic.visualizeCenterSurroundConePoolingMap(targetRGCindex, ...
