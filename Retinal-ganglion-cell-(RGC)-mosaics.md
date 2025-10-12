@@ -210,3 +210,12 @@ Once `theOpticsAtTheMosaicEccentricity` is computed using either of the above me
 ```
 theStimulusRetinalImage = oiCompute(theOpticsAtTheMosaicEccentricity, theStimulusScene);
 ```
+
+***
+## Visualizing the response of an mRGC mosaic
+
+The response of an mRGCmosaic can be visualized using the following command:
+```
+theMRGCmosaic.visualize(...
+   'activation', theNoiseFreeSpatioTemporalMRCMosaicResponse);
+```
