@@ -55,21 +55,36 @@ load(fullfile(prebakedMRGCMosaicDir, mRGCMosaicFilename), 'theMRGCMosaic');
 
 Another way of selecting a prebaked mRGC mosaic, other than providing its full name, is by specifying the values of the design choices that were used to synthesize it, as follows:
 ```
+% mRGC mosaic design parameters
+
+% coneMosaicSpecies: either 'human', or 'macaque'. 
+% The difference is in the relative ratios of cones in the input cone mosaic, 
+% which is 2:1 for 'human' and 1:1 for 'macaque';
 coneMosaicSpecies = 'human';
+
+% rgcMosaicName: this specifier encodes the eccentricity, 
+% size and a number of eccentricity-dependent design choices 
+% that were used to optimize the RFs of the mosaic 
 rgcMosaicName = 'PLOSpaperTemporal7DegsMosaic';
+
+% opticsSubjectName: the optics subject that was used to optimize the mosaic
 opticsSubjectName = 'PLOSpaperSecondSubject';
+
+% The visual STF characteristics that was targeted. 
+% 'default' indicates that the optimization targeted the mean value 
+% of the STF characteristics of the population of macaque mRGCs recorded by Croner & Kaplan
 targetVisualSTFdescriptor = 'default';
 
-% Load the mRGCmosaic specified by the design specifier parameters:
+% Load the mRGCmosaic specified by its design specifier parameters:
 theMRGCmosaic = mRGCMosaic.loadPrebakedMosaic(...
         coneMosaicSpecies, opticsSubjectName, rgcMosaicName, targetVisualSTFdescriptor);
 ```
 \
-The available options for the four design specifier parameters can be found in the
+The available options for the four design specifier parameters can be found in:
 \
 `RGCMosaicConstructor.helper.utils.initializeRGCMosaicGenerationParameters()` 
 \
-function. Users can edit this function and enter new values for these parameters to synthesize custom mosaics.
+Users can edit this function and enter new values for these parameters to synthesize custom mosaics.
 
 
 
