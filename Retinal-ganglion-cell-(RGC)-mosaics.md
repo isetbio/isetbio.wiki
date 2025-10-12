@@ -44,7 +44,14 @@ The mosaic filenames have the following format:
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/mRGCMosaicNameEncoding.png">
 </p>
-which encodes several design choices that went into its synthesis, for example its location on the retina and its size, the optics that were employed to optimize its surround cone pooling, the surround cone pooling optimization method, etc.
+which encodes several design choices that went into its synthesis, for example its location on the retina and its size, the optics that were employed to optimize its surround cone pooling, the surround cone pooling optimization method, etc. 
+
+\
+Then a prebaked mRGC mosaic can be loaded directly as follows:
+```
+load(fullfile(prebakedMRGCMosaicDir, mRGCMosaicFilename), 'theMRGCMosaic');
+```
+
 
 Another way of selecting a prebaked mRGC mosaic, other than providing its full name, is by specifying the values of the design choices that were used to synthesize it, as follows:
 ```
@@ -64,11 +71,6 @@ The available options for the four design specifier parameters can be found in t
 \
 function. Users can edit this function and enter new values for these parameters to synthesize custom mosaics.
 
-\
-A prebaked mRGC mosaic can be loaded as follows:
-```
-load(fullfile(prebakedMRGCMosaicDir, mRGCMosaicFilename), 'theMRGCMosaic');
-```
 
 
 ***
