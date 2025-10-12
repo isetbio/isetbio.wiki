@@ -77,10 +77,8 @@ theMRGCMosaic.visualize(...
    'withSuperimposedPSF', thePSF, ...
    'minConeWeightVisualized', mRGCMosaic.sensitivityAtPointOfOverlap);
 ```
-which also generates a depiction of the optical point spread function (PSF) that was used during the synthesis of the mosaic, and which corresponds to optics from a human observer at the eccentricity of the synthesized mosaic.
-
-Issuing the command above produces the following visualization:
+which also generates a depiction of the optical point spread function (PSF) that was used during the synthesis of the mosaic, and which corresponds to optics from a human observer at the eccentricity of the synthesized mosaic. Issuing the command above produces the following visualization:
 <p align="center">
 <img src="https://github.com/isetbio/isetbio/wiki/images/rgcMosaics/mRGCs/zoomedInMRGCmosaicWithPSFminCenterConeWeight_0.364.png">
 </p>
-
+in which L-, M-, and S-cones are depicted in magenta, green and purple colors, and line segments from the cones to the mRGC RF centers indicate which cones are pooled by each RF center with a weight >=  mRGCMosaic.sensitivityAtPointOfOverlap. The superimposed contour at the middle of the mosaic depicts the PSF.
