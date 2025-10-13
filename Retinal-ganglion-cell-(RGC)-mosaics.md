@@ -32,6 +32,37 @@ The following table provides a brief description of each one.
 | [t_mRGCMosaicBasicValidationAgainstCronerAndKaplan.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicBasicValidationAgainstCronerAndKaplan.m) | Validate a synthesized mRGC mosaic against the in-vivo data of Croner&Kaplan '95 |
 
 ***
+## Configuring ISETBio to access RGC resources and run RGC simulations
+Users must set their local isetbio prefs to run RGC code. 
+There prefs are:
+* the directory path to which intermediate computation results will be saved 
+* the directory path to which generated graphics will be saved
+
+\
+To do so edit` RGCMosaicConstructor.helper.utils.generateLocalPrefs` and populate the `case 'YOUR_COMPUTER_NAME'` switch case as follows:
+```
+   % Paths to the root directory of the RGC resources/figures
+   rgcResourcesRootDir = 'path to a root directory ';
+            
+   % Directory where all the mosaic generation intermediate data will be stored
+   intermediateDataDir = fullfile(rgcResourcesRootDir,'IBIO_rgcMosaicResources/denovo/intermediateFiles/ONcenterMidgetRGCmosaics');
+            
+   % Directory where generated figures will be saved
+   figurePDFsDir = fullfile(rgcResourcesRootDir,'ManuscriptSupportMaterials/denovo/PLOS2024/figures');
+
+   % Whether the code should stop and ask the user if it is OK to generate a missing directory
+   queryUserBeforeGeneratingMissingDir = false;
+```
+
+\
+Next execute
+```
+RGCMosaicConstructor.helper.utils.generateLocalPrefs()
+```
+
+You should now be all set to go!
+
+***
 ## Loading a previously-generated mRGC mosaic
 A list of available prebaked mRGC mosaics and their directory within the ISETBio repository can be obtained as follows:
 
