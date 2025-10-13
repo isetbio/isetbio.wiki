@@ -40,7 +40,7 @@ To run RGC code, users must update their local isetbio prefs with the following 
 \
 To do so edit` RGCMosaicConstructor.helper.utils.generateLocalPrefs` and populate the `case 'YOUR_COMPUTER_NAME'` switch case as follows:
 ```
-   % Paths to the root directory of the RGC resources/figures
+   % Paths to the root directory in your computer where you want the RGC resources/figures to be saved
    rgcResourcesRootDir = 'path to a root directory ';
             
    % Directory where all the mosaic generation intermediate data will be stored
