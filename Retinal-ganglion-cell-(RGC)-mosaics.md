@@ -33,8 +33,7 @@ The following table provides a brief description of each one.
 
 ***
 ## Configuring ISETBio to access RGC resources and run RGC simulations
-Users must set their local isetbio prefs to run RGC code. 
-There prefs are:
+To run RGC code, users must update their local isetbio prefs with the following information: 
 * the directory path to which intermediate computation results will be saved 
 * the directory path to which generated graphics will be saved
 
