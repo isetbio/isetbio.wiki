@@ -21,9 +21,9 @@ The following table provides a brief description of each one.
 | Tutorial name      | Description |
 | ----------- | ----------- |
 | **Basic tutorials using prebaked mRGC mosaics** |
-| [t_mRGCMosaicVisualizeWithOptics.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicVisualizeWithOptics.m) | Visualize a prebaked mRGC mosaic and the optics used for its synthesis |
-| [t_mRGCMosaicInspect.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicInspect.m) | Visualize prebaked mRGCMosaics and the cone pooling maps of individual cells |
-| [t_mRGCMosaicBasicComputation.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicBasicComputation.m) | Perform a basic computation with a prebaked mRGC mosaic |
+| [t_mRGCMosaicVisualizeWithOptics.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicVisualizeWithOptics.m) | Visualize a previously synthesized mRGC mosaic and the optics that were used for its synthesis |
+| [t_mRGCMosaicInspect.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicInspect.m) | Visualize an mRGCMosaic and cone pooling maps of individual cells |
+| [t_mRGCMosaicBasicComputation.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicBasicComputation.m) | Perform a basic computation with an mRGC mosaic |
 | **Advanced tutorials using prebaked mRGC mosaics** |
 | [t_mRGCMosaicEnableSurroundSconeInputs.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicEnableSurroundSconeInputs.m) | Enable S-cone input to mRGC surrounds which are built with L/M-only input |
 | **mRGC mosaic synthesis and validation tutorials** |
