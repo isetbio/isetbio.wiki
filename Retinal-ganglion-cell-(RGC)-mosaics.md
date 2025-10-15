@@ -27,6 +27,7 @@ The following table provides a brief description of each one.
 | **Advanced tutorials using prebaked mRGC mosaics** |
 | [t_mRGCMosaicEnableSurroundSconeInputs.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicEnableSurroundSconeInputs.m) | Enable S-cone input to mRGC surrounds which are built with L/M-only input |
 | **mRGC mosaic synthesis and validation tutorials** |
+| [t_mRGCMosaicSynthesizeAtStage1.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicSynthesizeAtStage1.m) | Denovo synthesis of the spatial position lattices of cones and mRGC RF centers (stage 1)|
 | [t_mRGCMosaicSynthesizeAtStage2.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicSynthesizeAtStage2.m) | Denovo synthesis of an mRGC mosaic at different sub-stages of cone-to-mRGC RF center connectivity (stage 2)|
 | [t_mRGCMosaicSynthesizeAtStage3.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicSynthesizeAtStage3.m) | Denovo synthesis of an mRGC mosaic at different sub-stages of cone-to-mRGC RF surround connectivity (stage 3)|
 | [t_mRGCMosaicBasicValidationAgainstCronerAndKaplan.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicBasicValidationAgainstCronerAndKaplan.m) | Validate a synthesized mRGC mosaic against the in-vivo data of Croner&Kaplan '95 |
