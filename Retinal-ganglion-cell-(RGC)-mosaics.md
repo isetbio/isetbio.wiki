@@ -26,7 +26,7 @@ The following table provides a brief description of each one.
 | [t_mRGCMosaicBasicComputation.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicBasicComputation.m) | Perform a basic computation with an mRGC mosaic |
 | **Advanced tutorials using prebaked mRGC mosaics** |
 | [t_mRGCMosaicEnableSurroundSconeInputs.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicEnableSurroundSconeInputs.m) | Enable S-cone input to mRGC surrounds which are built with L/M-only input |
-| **mRGC mosaic synthesis and validation tutorials** |
+| **Synthesis and validation tutorials** |
 | [t_mRGCMosaicSynthesizeAtStage1.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicSynthesizeAtStage1.m) | Denovo synthesis of the spatial position lattices of cones and/or mRGC RF center positions (stage 1)|
 | [t_mRGCMosaicSynthesizeAtStage2.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicSynthesizeAtStage2.m) | Denovo synthesis of an mRGC mosaic at different sub-stages of cone-to-mRGC RF center connectivity (stage 2)|
 | [t_mRGCMosaicSynthesizeAtStage3.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicSynthesizeAtStage3.m) | Denovo synthesis of an mRGC mosaic at different sub-stages of cone-to-mRGC RF surround connectivity (stage 3)|
