@@ -1,18 +1,26 @@
-To extend the functionality of ISETBio beyond the representation provided by the cone mosaic, we are building image-computable models of RGC mosaics. These mosaics are generated using a novel computational framework which
-synthesizes continuously-varying receptive fields (RFs) by integrating published anatomical, physiological, and optical quality measurements, all of which are available as a function of eccentricity. This approach allows us to synthesize mosaics of RGCs across the retina, from the fovea out to 30 degrees along the four principal meridians, whose visual and retinal space referred properties are constrained by multiple data sources. The developed RGC models are designed so as to separate the impact of the optics and the encoding by the cones from that of post-receptoral retinal circuitry.
+## Overall approach
+We are building image-computable models of RGC mosaics to extend the ability of ISETBio to compute estimates of neural representations beyond that at the cone mosaic. We have several goals for this effort.
 
-Currently, only ON-center midget RGC mosaic models are implemented, but we plan to extend to more types of RGC mosaics soon. 
+1. The models must distinguish the contributions of the eye’s optics and photoreceptors from the subsequent post-receptoral retinal circuitry. This is crucial for incorporating key physiological measurements, some of which are made in vitro without the eye’s optics while others are made in vivo under the influence of physiological optics.
+ 
+2. The models must capture responses across a large portion of central retina. This is important because we are interested in how the retinal representation shapes performance not just in the fovea but also for peripheral viewing. 
+
+3. Third, the model must integrate diverse data types, including optical, anatomical, and  physiological measurements. This is necessary because RGC responses are shaped by all three of these factors. 
+
+4. The model must be based on an extensible framework which allows to incorporate additional features to improve the model’s accuracy over time as more data become available.
+
+## Current state
+We have developed a computational framework that achieves these goals and which currently synthesizes mosaics of ON mRGCs across the retina, from the fovea out to 30 degrees along the four principal meridians, whose visual and retinal space referred properties are constrained by multiple data sources. 
+
+At its present state, the model captures the linear spatiochromatic RF properties of ON mRGCs. The derived model provides a useful approximation for mRGC responses to stimuli comprised of modest contrast perturbations around a background.
+
+
+## Plans for model augmentation and expansion
+We plan to augment the current linear spatio-chromatic model to incorporate (a) phototransduction nonlinearities, (b) static and spatial nonlinearities, (c) temporal dynamics, and (d) physiological noise. We also plan to extend to more types of RGCs, specifically OFF mRGCs, ON and OFF parasols, and bistratified RGCs.
 ***
 
-## Midget RGC (mRGC) mosaics
+## Tutorials
 
-The first RGC mosaic we modeled is that of the linear spatiochromatic receptive field (RF) of ON-center midget RGCs. The synthetic mRGC RFs spatially pool signals from the cone mosaic directly, within their center and surround mechanisms which are derived by integrating (a) anatomical data, specifically the eccentricity varying density of cones and mRGC RFs across the retina, (b) physiological data, specifically, in-vitro characterizations of RF center overlap in the periphery, and in-vivo characterizations of the spatial transfer function of mRGCs across eccentricity, and (c) physiological optics data, specifically, wavefront-aberration derived polychromatic optical point spread functions, which also vary across eccentricity. The derived mRGC RF model is a useful approximation for mRGC responses to stimuli comprised of modest contrast perturbations around a background. Additional aspects that shape the responses of midget RGCs, such as the nonlinear effects of phototransduction at the cones, spatial and static nonlinearities, temporal dynamics, and physiologically-calibrated noise are coming.
-
-Here we describe how one can use the developed mRGC mosaic model to:
-* compute estimates of responses of the mosaic of ON-center mRGCs using precomputed mRGC mosaics that are synthesized at a range of eccentricities and which are available in ISETBio, and
-* synthesize denovo mRGC mosaics at any eccentricity within the central 60 degrees
-
-***
 Various mRGC mosaic tutorials can be found in `https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc`.
 
 \
@@ -61,6 +69,13 @@ RGCMosaicConstructor.helper.utils.generateLocalPrefs()
 ```
 
 You should now be all set to go!
+
+## Demos
+Here we describe how one can use the developed mRGC mosaic model to:
+* compute estimates of responses of the mosaic of ON-center mRGCs using precomputed mRGC mosaics that are synthesized at a range of eccentricities and which are available in ISETBio, and
+* synthesize denovo mRGC mosaics at any eccentricity within the central 60 degrees
+
+***
 
 ***
 ## Loading a previously-generated mRGC mosaic
