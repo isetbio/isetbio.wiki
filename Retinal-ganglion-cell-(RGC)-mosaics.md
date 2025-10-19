@@ -17,7 +17,7 @@ At its present state, the model captures the linear spatiochromatic RF propertie
 
 ## Plans for model augmentation and expansion
 We plan to augment the current linear spatio-chromatic model to incorporate (a) phototransduction nonlinearities, (b) static and spatial nonlinearities, (c) temporal dynamics, and (d) physiological noise. We also plan to extend to more types of RGCs, specifically OFF mRGCs, ON and OFF parasols, and bistratified RGCs.
-***
+
 
 ## Tutorials
 
@@ -41,7 +41,7 @@ The following table provides a brief description of each one.
 | [t_mRGCMosaicBasicValidationAgainstCronerAndKaplan.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicBasicValidationAgainstCronerAndKaplan.m) | Validate a synthesized mRGC mosaic against the in-vivo data of Croner&Kaplan '95 |
 
 ***
-## Configuring ISETBio to access RGC resources and run RGC simulations
+### Configuring ISETBio to access RGC resources and run RGC simulations
 To run RGC code, users must update their local isetbio prefs with the following information: 
 * the directory path to which intermediate computation results will be saved 
 * the directory path to which generated graphics will be saved
@@ -69,6 +69,8 @@ RGCMosaicConstructor.helper.utils.generateLocalPrefs()
 ```
 
 You should now be all set to go!
+***
+
 
 ## Demos
 Here we describe how one can use the developed mRGC mosaic model to:
