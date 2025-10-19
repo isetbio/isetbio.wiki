@@ -77,7 +77,7 @@ You should now be all set to go!
 
 Here we describe and demo basic functionality of the developed `@mRGCmosaic` object.
 
-## Loading a previously-generated mRGC mosaic
+### - Loading a previously-generated mRGC mosaic
 A list of available prebaked mRGC mosaics and their directory within the ISETBio repository can be obtained as follows:
 
 ```
@@ -133,8 +133,7 @@ Users can edit this function and enter new values for these parameters to synthe
 
 
 
-***
-## Visualizing mRGC mosaics
+### - Visualizing mRGC mosaics
 Once a mosaic is loaded, we can visualize by calling the `visualize` method:
 ```
 theMRGCMosaic.visualize();
@@ -201,8 +200,7 @@ Similarly, the top right plot depicts the light weighting functions of the RF ce
 
 Finally, the bottom right plot depicts the 2D distribution of weights by which cones are pooled by the RF surround mechanism.
 
-***
-## Computing with  mRGC mosaics
+### - Computing with  mRGC mosaics
 
 The basic command for computing the (noise-free) response of an mRGC mosaic is:
 ```
