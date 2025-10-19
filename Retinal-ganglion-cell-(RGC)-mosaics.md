@@ -73,11 +73,11 @@ You should now be all set to go!
 ***
 
 
-## Working with the `@mRGCMosaic` object
+#  Working with the `@mRGCMosaic` object
 
 Here we describe and demo basic functionality of the developed `@mRGCmosaic` object.
 
-### Loading a previously-generated mRGC mosaic
+## Loading a previously-generated mRGC mosaic
 A list of available prebaked mRGC mosaics and their directory within the ISETBio repository can be obtained as follows:
 
 ```
