@@ -254,8 +254,7 @@ Once `theOpticsAtTheMosaicEccentricity` is computed using either of the above me
 theStimulusRetinalImage = oiCompute(theOpticsAtTheMosaicEccentricity, theStimulusScene);
 ```
 
-***
-## Visualizing the response of an mRGC mosaic
+### - Visualizing the response of an mRGC mosaic
 
 The response of an mRGCmosaic can be visualized using the following command:
 ```
@@ -263,8 +262,7 @@ theMRGCmosaic.visualize(...
    'activation', theNoiseFreeSpatioTemporalMRCMosaicResponse);
 ```
 
-***
-## Recipe for computing the response of an mRGC mosaic to a static stimulus
+### - Recipe for computing the response of an mRGC mosaic to a static stimulus
 A quick recipe for computing the response of an mRGCmosaic to a checkerboard stimulus is provided below:
 ```
 
