@@ -73,7 +73,7 @@ You should now be all set to go!
 ***
 
 
-#  Working with the `@mRGCMosaic` object
+##  Working with the `@mRGCMosaic` object
 
 Here we describe and demo basic functionality of the developed `@mRGCmosaic` object.
 
