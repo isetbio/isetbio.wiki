@@ -69,10 +69,12 @@ RGCMosaicConstructor.helper.utils.generateLocalPrefs()
 ```
 
 You should now be all set to go!
+
 ***
 
 
-## Demos
+## Working with the `@mRGCMosaic` object
+
 Here we describe and demo basic functionality of the developed `@mRGCmosaic` object.
 
 ### Loading a previously-generated mRGC mosaic
