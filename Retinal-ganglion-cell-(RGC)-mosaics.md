@@ -73,11 +73,7 @@ You should now be all set to go!
 
 
 ## Demos
-Here we describe how one can use the developed mRGC mosaic model to:
-* compute estimates of responses of the mosaic of ON-center mRGCs using precomputed mRGC mosaics that are synthesized at a range of eccentricities and which are available in ISETBio, and
-* synthesize denovo mRGC mosaics at any eccentricity within the central 60 degrees
-
-***
+Here we describe and demo basic functionality of the developed `@mRGCmosaic` object.
 
 ***
 ## Loading a previously-generated mRGC mosaic
