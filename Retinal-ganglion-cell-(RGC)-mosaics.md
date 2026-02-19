@@ -45,25 +45,12 @@ To run RGC code, users must update their local isetbio prefs with the following 
 * the directory path to which generated graphics will be saved
 
 \
-To do so edit` RGCMosaicConstructor.helper.utils.generateLocalPrefs` and populate the `case 'YOUR_COMPUTER_NAME'` switch case as follows:
+To do so call ` RGCMosaicConstructor.helper.utils.generateLocalPrefs` with key-value pairs that specify the full paths to local
+directories in your machine where you want the interemediate data and figure PDFs to be saved, e.g.
 ```
-   % Paths to the root directory in your computer where you want the RGC resources/figures to be saved
-   rgcResourcesRootDir = 'path to a root directory ';
-            
-   % Directory where all the mosaic generation intermediate data will be stored
-   intermediateDataDir = fullfile(rgcResourcesRootDir,'IBIO_rgcMosaicResources/denovo/intermediateFiles/ONcenterMidgetRGCmosaics');
-            
-   % Directory where generated figures will be saved
-   figurePDFsDir = fullfile(rgcResourcesRootDir,'ManuscriptSupportMaterials/denovo/PLOS2024/figures');
-
-   % Whether the code should stop and ask the user if it is OK to generate a missing directory
-   queryUserBeforeGeneratingMissingDir = false;
-```
-
-\
-Next execute
-```
-RGCMosaicConstructor.helper.utils.generateLocalPrefs()
+  RGCMosaicConstructor.helper.utils.generateLocalPrefs(...
+     'intermediateDataDir', '/Users/yourName/Desktop/tmpISETBioData', ...
+     'figurePDFsDir', '/Users/yourName/Desktop/tmpISETBioFigures');
 ```
 
 You should now be all set to go!
