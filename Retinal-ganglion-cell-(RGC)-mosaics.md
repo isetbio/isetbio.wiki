@@ -1,18 +1,26 @@
-To extend the functionality of ISETBio beyond the representation provided by the cone mosaic, we are building image-computable models of RGC mosaics. These mosaics are generated using a novel computational framework which
-synthesizes continuously-varying receptive fields (RFs) by integrating published anatomical, physiological, and optical quality measurements, all of which are available as a function of eccentricity. This approach allows us to synthesize mosaics of RGCs across the retina, from the fovea out to 30 degrees along the four principal meridians, whose visual and retinal space referred properties are constrained by multiple data sources. The developed RGC models are designed so as to separate the impact of the optics and the encoding by the cones from that of post-receptoral retinal circuitry.
+## Overall approach
+We are building image-computable models of RGC mosaics to extend the ability of ISETBio to compute estimates of neural representations beyond that at the cone mosaic. We have several goals for this effort.
 
-Currently, only ON-center midget RGC mosaic models are implemented, but we plan to extend to more types of RGC mosaics soon. 
-***
+1. The models must distinguish the contributions of the eye’s optics and photoreceptors from the subsequent post-receptoral retinal circuitry. This is crucial for incorporating key physiological measurements, some of which are made in vitro without the eye’s optics while others are made in vivo under the influence of physiological optics.
+ 
+2. The models must capture responses across a large portion of central retina. This is important because we are interested in how the retinal representation shapes performance not just in the fovea but also for peripheral viewing. 
 
-## Midget RGC (mRGC) mosaics
+3. Third, the model must integrate diverse data types, including optical, anatomical, and  physiological measurements. This is necessary because RGC responses are shaped by all three of these factors. 
 
-The first RGC mosaic we modeled is that of the linear spatiochromatic receptive field (RF) of ON-center midget RGCs. The synthetic mRGC RFs spatially pool signals from the cone mosaic directly, within their center and surround mechanisms which are derived by integrating (a) anatomical data, specifically the eccentricity varying density of cones and mRGC RFs across the retina, (b) physiological data, specifically, in-vitro characterizations of RF center overlap in the periphery, and in-vivo characterizations of the spatial transfer function of mRGCs across eccentricity, and (c) physiological optics data, specifically, wavefront-aberration derived polychromatic optical point spread functions, which also vary across eccentricity. The derived mRGC RF model is a useful approximation for mRGC responses to stimuli comprised of modest contrast perturbations around a background. Additional aspects that shape the responses of midget RGCs, such as the nonlinear effects of phototransduction at the cones, spatial and static nonlinearities, temporal dynamics, and physiologically-calibrated noise are coming.
+4. The model must be based on an extensible framework which allows to incorporate additional features to improve the model’s accuracy over time as more data become available.
 
-Here we describe how one can use the developed mRGC mosaic model to:
-* compute estimates of responses of the mosaic of ON-center mRGCs using precomputed mRGC mosaics that are synthesized at a range of eccentricities and which are available in ISETBio, and
-* synthesize denovo mRGC mosaics at any eccentricity within the central 60 degrees
+## Current state
+We have developed a computational framework that achieves these goals and which currently synthesizes mosaics of ON mRGCs across the retina, from the fovea out to 30 degrees along the four principal meridians, whose visual and retinal space referred properties are constrained by multiple data sources. 
 
-***
+At its present state, the model captures the linear spatiochromatic RF properties of ON mRGCs. The derived model provides a useful approximation for mRGC responses to stimuli comprised of modest contrast perturbations around a background.
+
+
+## Plans for model augmentation and expansion
+We plan to augment the current linear spatio-chromatic model to incorporate (a) phototransduction nonlinearities, (b) static and spatial nonlinearities, (c) temporal dynamics, and (d) physiological noise. We also plan to extend to more types of RGCs, specifically OFF mRGCs, ON and OFF parasols, and bistratified RGCs.
+
+
+## Tutorials
+
 Various mRGC mosaic tutorials can be found in `https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc`.
 
 \
@@ -20,49 +28,41 @@ The following table provides a brief description of each one.
 
 | Tutorial name      | Description |
 | ----------- | ----------- |
-| **Basic tutorials using prebaked mRGC mosaics** |
+| **Tutorials for computing using previously synthesized mRGC mosaics** |
 | [t_mRGCMosaicVisualizeWithOptics.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicVisualizeWithOptics.m) | Visualize a previously synthesized mRGC mosaic and the optics that were used for its synthesis |
 | [t_mRGCMosaicInspect.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicInspect.m) | Visualize an mRGCMosaic and cone pooling maps of individual cells |
 | [t_mRGCMosaicBasicComputation.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicBasicComputation.m) | Perform a basic computation with an mRGC mosaic |
-| **Advanced tutorials using prebaked mRGC mosaics** |
-| [t_mRGCMosaicEnableSurroundSconeInputs.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicEnableSurroundSconeInputs.m) | Enable S-cone input to mRGC surrounds which are built with L/M-only input |
-| **mRGC mosaic synthesis and validation tutorials** |
+| **Tutorials for synthesis and validation of mRGCmosaics** |
+| [t_mRGCMosaicSynthesizeAtStage1.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicSynthesizeAtStage1.m) | Denovo synthesis of the spatial position lattices of cones and/or mRGC RF center positions (stage 1)|
 | [t_mRGCMosaicSynthesizeAtStage2.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicSynthesizeAtStage2.m) | Denovo synthesis of an mRGC mosaic at different sub-stages of cone-to-mRGC RF center connectivity (stage 2)|
 | [t_mRGCMosaicSynthesizeAtStage3.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicSynthesizeAtStage3.m) | Denovo synthesis of an mRGC mosaic at different sub-stages of cone-to-mRGC RF surround connectivity (stage 3)|
 | [t_mRGCMosaicBasicValidationAgainstCronerAndKaplan.m](https://github.com/isetbio/isetbio/tree/main/tutorials/mrgc/t_mRGCMosaicBasicValidationAgainstCronerAndKaplan.m) | Validate a synthesized mRGC mosaic against the in-vivo data of Croner&Kaplan '95 |
 
 ***
-## Configuring ISETBio to access RGC resources and run RGC simulations
+### Configuring ISETBio to access RGC resources and run RGC simulations
 To run RGC code, users must update their local isetbio prefs with the following information: 
 * the directory path to which intermediate computation results will be saved 
 * the directory path to which generated graphics will be saved
 
 \
-To do so edit` RGCMosaicConstructor.helper.utils.generateLocalPrefs` and populate the `case 'YOUR_COMPUTER_NAME'` switch case as follows:
+To do so call ` RGCMosaicConstructor.helper.utils.generateLocalPrefs` with key-value pairs that specify the full paths to local
+directories in your machine where you want the interemediate data and figure PDFs to be saved, e.g.
 ```
-   % Paths to the root directory in your computer where you want the RGC resources/figures to be saved
-   rgcResourcesRootDir = 'path to a root directory ';
-            
-   % Directory where all the mosaic generation intermediate data will be stored
-   intermediateDataDir = fullfile(rgcResourcesRootDir,'IBIO_rgcMosaicResources/denovo/intermediateFiles/ONcenterMidgetRGCmosaics');
-            
-   % Directory where generated figures will be saved
-   figurePDFsDir = fullfile(rgcResourcesRootDir,'ManuscriptSupportMaterials/denovo/PLOS2024/figures');
-
-   % Whether the code should stop and ask the user if it is OK to generate a missing directory
-   queryUserBeforeGeneratingMissingDir = false;
-```
-
-\
-Next execute
-```
-RGCMosaicConstructor.helper.utils.generateLocalPrefs()
+  RGCMosaicConstructor.helper.utils.generateLocalPrefs(...
+     'intermediateDataDir', '/Users/yourName/Desktop/tmpISETBioData', ...
+     'figurePDFsDir', '/Users/yourName/Desktop/tmpISETBioFigures');
 ```
 
 You should now be all set to go!
 
 ***
-## Loading a previously-generated mRGC mosaic
+
+
+##  Working with the `@mRGCMosaic` object
+
+Here we introduce basic functionality of the developed `@mRGCmosaic` object.
+
+### - Loading a previously-generated mRGC mosaic
 A list of available prebaked mRGC mosaics and their directory within the ISETBio repository can be obtained as follows:
 
 ```
@@ -118,8 +118,7 @@ Users can edit this function and enter new values for these parameters to synthe
 
 
 
-***
-## Visualizing mRGC mosaics
+### - Visualizing mRGC mosaics
 Once a mosaic is loaded, we can visualize by calling the `visualize` method:
 ```
 theMRGCMosaic.visualize();
@@ -186,8 +185,7 @@ Similarly, the top right plot depicts the light weighting functions of the RF ce
 
 Finally, the bottom right plot depicts the 2D distribution of weights by which cones are pooled by the RF surround mechanism.
 
-***
-## Computing with  mRGC mosaics
+### - Computing with  mRGC mosaics
 
 The basic command for computing the (noise-free) response of an mRGC mosaic is:
 ```
@@ -241,8 +239,7 @@ Once `theOpticsAtTheMosaicEccentricity` is computed using either of the above me
 theStimulusRetinalImage = oiCompute(theOpticsAtTheMosaicEccentricity, theStimulusScene);
 ```
 
-***
-## Visualizing the response of an mRGC mosaic
+### - Visualizing the response of an mRGC mosaic
 
 The response of an mRGCmosaic can be visualized using the following command:
 ```
@@ -250,8 +247,7 @@ theMRGCmosaic.visualize(...
    'activation', theNoiseFreeSpatioTemporalMRCMosaicResponse);
 ```
 
-***
-## Recipe for computing the response of an mRGC mosaic to a static stimulus
+### - Recipe for computing the response of an mRGC mosaic to a static stimulus
 A quick recipe for computing the response of an mRGCmosaic to a checkerboard stimulus is provided below:
 ```
 
