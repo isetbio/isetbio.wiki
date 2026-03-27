@@ -95,10 +95,10 @@ coneMosaicSpecies = 'human';
 % (2) rgcMosaicName: this specifier encodes the eccentricity, 
 % size and a number of eccentricity-dependent design choices 
 % that were used to optimize the RFs of the mosaic 
-rgcMosaicName = 'PLOSpaperTemporal7DegsMosaic';
+rgcMosaicName = 'JCNpaperTemporal7DegsMosaic';
 
 % (3) opticsSubjectName: the optics subject that was used to optimize the mosaic
-opticsSubjectName = 'PLOSpaperSecondSubject';
+opticsSubjectName = 'JCNpaperSecondSubject';
 
 % (4) targetVisualSTFdescriptor: the visual STF characteristics that was targeted. 
 % 'default' indicates that the optimization targeted the mean value 
@@ -257,8 +257,8 @@ A quick recipe for computing the response of an mRGCmosaic to a checkerboard sti
 
 % mRGC mosaic design specifier parameters
 coneMosaicSpecies = 'human';
-rgcMosaicName = 'PLOSpaperTemporal7DegsMosaic';
-opticsSubjectName = 'PLOSpaperSecondSubject';
+rgcMosaicName = 'JCNpaperTemporal7DegsMosaic';
+opticsSubjectName = 'JCNpaperSecondSubject';
 targetVisualSTFdescriptor = 'default';
 
 % Load the mRGCMosaic and its native optics (optics used to synthesis the mosaic)
