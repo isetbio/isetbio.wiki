@@ -1,42 +1,7 @@
-To help you use ISETBio and other ISET* repositories, we include many tutorials (both m-files and live scripts). This page recommends basic m-file tutorials to help you learn about the key ISETBio objects: Scene, Optics, Cones, and Eye Movements. 
+To help you use ISETBio, ISETCam, and other ISET* repositories, we include many tutorials (both m-files and live scripts). This page recommends basic m-file tutorials to help you learn about the key ISETBio computations and data structures. To learn about the ISETCam computations and data structures, which ISETBio is based on, please visit the [ISETCam wiki](https://github.com/iset/isetcam/wiki).
 
 The tutorials listed on this page were selected to guide you in the beginning. Explore the Contents.m files in the tutorials folders for quick descriptions of what these and many other tutorials cover. For each topic, the tutorial named **t_(topic)Introduction** is a good place to start.
 
-## Scene
-
-### t_sceneIntroduction
-
-ISETBIO is structured around a few key objects. Conceptually, the first two are  the scene (spectral radiance) and the optical image (spectral irradiance at the retina). The next objects are the cone mosaic, the bipolar layer, and then the retinal ganglion cell layer.
-This script illustrates the ISETBIO  scene and describes how to program with the ISETBIO style. Using ISETBIO objects properly will make your code and analysis much easier to understand and maintain.
-For scene and oi representations there are six fundamental operations:
-
-	Create
-	1. Set Parameters
-	2. Get Parameters
-	3. Compute
-	4. Plot
-	5. A Window Function.
-
-This tutorial demonstrates how to setup a simple ISET scene, which describes a spectral radiance field.  For the
-this introductory tutorial we  work with a simple planar radiance image, such as the image on a display surface. Going through this tutorial will introduce you to some of the get, set, and plot commands of the scene object.   
-
-### t_sceneRGB2Radiance
-
-This very short tutorial demonstrates how to create an ISET scene for a given RGB image using a specified display. The approach is to simulate displaying the image on a monitor and then converting the display spectral radiance into an ISET scene object. For a more in-depth look at displays, see the next tutorial. 
-
-### t_displayIntroduction
-
-This script demonstrates how to create a display object. It illustrates how to set, get and plot display parameters such as the gamma table, the white point, or the display primaries. Lastly, we use the display and a JPG image to create a ISET scene object. This ISET scene models the scene radiance emitted from the display for a specific image.   
-
-## Optics
-
-The ISET "optical image" or OI describes the irradiance field at the retinal surface. It is computed from the scene (radiance), and the optics. The optics object is specified in a slot within the optical image structure.
-
-**A note on ISETCam v. ISETBio**
-
-ISETBio is a variation of an older toolbox called ISETCam (historically called ISET). While ISETBio models the human eye from scene radiance to cone absorptions, ISETCam models cameras and imaging systems from scene radiance to raw sensor data and beyond. We note this here, because although ISETBio and ISETCam differ slightly throughout, they diverge significantly from one another when modeling the optics. 
-
-Some of the optical image tutorials were originally from ISETCam. As a result, you may see references to camera lens terminology when browsing through the scripts in t_optics. These ISETCam tutorials are still relevant because of the overlap between human optics and camera optics. Here we list only human optics tutorials.
 
 ### t_humanLineSpreadOI.m
 
@@ -125,7 +90,9 @@ Illustrate a number of ways to create plots of the wavefront structure using the
 ### t_wvfZernike
 
 This detailed, teaching tutorial explains a method of representing the wavefront aberration function using a set of functions known as Zernike polynomials. The wavefront aberration function models the effect of the human cornea, lens, and pupil on the optical wavefront propagating through them. Absorption is modeled by an amplitude < 1, and phase aberrations are modeled by a complex phasor of the form
+
 	exp(i * 2 * pi * [summation of Zernike polynomials] / wavelength)
+
 From Fourier optics, the eye's point spread function (PSF) can be computed from the wavefront aberration function, or pupil function, by taking the Fourier transform: PSF = fft2(pupil function). We tend to do this through the function PsfToOtf, so that we can keep all the fftshift and ifftshift information consistent across routines. See also OtfToPsf.
 The Zernike polynomials form an orthogonal basis set over a unit disk. They are useful because they can isolate aberrations into separate components, each of which is given a weight and has potential for being corrected. For example, rather than seeing an entire aberrated wavefront, we can instead look at the amount of astigmatism in the 45 degree direction and how it contributes to the PSF on its own by knowing the measured Zernike coefficient associated with it.
 The tutorial:
