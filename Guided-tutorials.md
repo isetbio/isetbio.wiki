@@ -4,9 +4,9 @@ The tutorials listed on this page were selected to guide you in the beginning. E
 
 ## Human optics
 
-This section needs work.
+This section needs work. Some are out of date or moved. General optics, including wavefronts, are now in ISETCam.  
 
-General optics, including wavefronts, are now in ISETCam.  The specific human calculations should be described in more detail here.  
+The specific human calculations should be described here, with more examples.
 
 ### t_humanLineSpreadOI.m
 
@@ -20,17 +20,19 @@ This tutorial calculates the retinal irradiance of a scene using wavefront aberr
 
 Next, we go into more detail on wavefront aberration data. This tutorial shows you how to load aberration data from Larry Thibos' statistical model and plots several PSF's from one random individual generated from the model. In a manner similar to the previous tutorial, wavefront objects created with the Thibos data can also be converted into an optical image and used to calculate the retinal irradiance from a scene.
 
-## Wavefront
-
 ### t_wvfHuman
 
 Models the retinal image from a flat grid scene using both the wavefront methods and the Marimont and Wandell model. 
 
 ### t_wvfPlot
 
+Probably should just be in ISETCam.
+
 Illustrate a number of ways to create plots of the wavefront structure using the wvfPlot call.
 
 ### t_wvfZernike
+
+Probably should just be in ISETCam.
 
 This detailed, teaching tutorial explains a method of representing the wavefront aberration function using a set of functions known as Zernike polynomials. The wavefront aberration function models the effect of the human cornea, lens, and pupil on the optical wavefront propagating through them. Absorption is modeled by an amplitude < 1, and phase aberrations are modeled by a complex phasor of the form
 
