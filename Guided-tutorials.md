@@ -2,6 +2,11 @@ To help you use ISETBio, ISETCam, and other ISET* repositories, we include many 
 
 The tutorials listed on this page were selected to guide you in the beginning. Explore the Contents.m files in the tutorials folders for quick descriptions of what these and many other tutorials cover. For each topic, the tutorial named **t_(topic)Introduction** is a good place to start.
 
+## Human optics
+
+This section needs work.
+
+General optics, including wavefronts, are now in ISETCam.  The specific human calculations should be described in more detail here.  
 
 ### t_humanLineSpreadOI.m
 
@@ -15,17 +20,51 @@ This tutorial calculates the retinal irradiance of a scene using wavefront aberr
 
 Next, we go into more detail on wavefront aberration data. This tutorial shows you how to load aberration data from Larry Thibos' statistical model and plots several PSF's from one random individual generated from the model. In a manner similar to the previous tutorial, wavefront objects created with the Thibos data can also be converted into an optical image and used to calculate the retinal irradiance from a scene.
 
-## Cones
+## Wavefront
 
-Next, we show how to calculate the cone excitations corresponding to any optical image. ISETBio has two types of cone mosaics: a rectangular mosaic and a hex mosaic. The former has cones laid out in a rectangular grid with a fixed density for each cone type. The latter has cones that change aperture size, overall density, and relative density with eccentricity. The hex mosaic is physiologically more accurate, but is computationally expensive to generate. 
+### t_wvfHuman
 
-### t_conesMosaicBasic
+Models the retinal image from a flat grid scene using both the wavefront methods and the Marimont and Wandell model. 
 
-This short tutorial script demonstrates how to create a cone mosaic object and compute cone isomerizations across a set of small eye movements. You can see the results of this calculation in the coneMosaic window. From the drop down tab on the top of the Cone Mosaic window you can switch between the mosaic (colored red, green and blue for the cone types), the mean number of absorptions over the current integration time, and a movie of the absorptions over the generated fixational eye movements. 
+### t_wvfPlot
 
-### t_conesMosaicHex
+Illustrate a number of ways to create plots of the wavefront structure using the wvfPlot call.
 
-This tutorial demonstrates how to generate and use a hexagonal mosaic with an eccentricity based cone spacing including an S-cone free region, and a desired S-cone spacing. Because the hex mosaic is significantly more complex than the rectangular mosaic, we introduce a large number of parameters to set and customize the mosaic. You can find short definitions for all parameters by running `edit coneMosaicHex.m`. Near the end, the tutorial shows how to compute the isomerizations for this mosaic to a simple stimulus.
+### t_wvfZernike
+
+This detailed, teaching tutorial explains a method of representing the wavefront aberration function using a set of functions known as Zernike polynomials. The wavefront aberration function models the effect of the human cornea, lens, and pupil on the optical wavefront propagating through them. Absorption is modeled by an amplitude < 1, and phase aberrations are modeled by a complex phasor of the form
+
+	exp(i * 2 * pi * [summation of Zernike polynomials] / wavelength)
+
+From Fourier optics, the eye's point spread function (PSF) can be computed from the wavefront aberration function, or pupil function, by taking the Fourier transform: PSF = fft2(pupil function). We tend to do this through the function PsfToOtf, so that we can keep all the fftshift and ifftshift information consistent across routines. See also OtfToPsf.
+The Zernike polynomials form an orthogonal basis set over a unit disk. They are useful because they can isolate aberrations into separate components, each of which is given a weight and has potential for being corrected. For example, rather than seeing an entire aberrated wavefront, we can instead look at the amount of astigmatism in the 45 degree direction and how it contributes to the PSF on its own by knowing the measured Zernike coefficient associated with it.
+The tutorial:
+
+*  Introduces the concept of Zernike polynomials
+*  Shows pupil function & how it is formed using Zernike polynomials
+*  Shows associated point-spread functions for given pupil functions
+*  Demonstrates and explains longitudinal chromatic aberration
+*  Demonstrates and explains Stiles-Crawford effect
+*  Looks at measured human data and shows how eyeglasses only allow us to correct certain wavefront aberrations.
+
+The fact that for an aberrated eye, the best optical quality does not occur when nominal defocus wl matches the calculated wavelength is not considered here, but can be quite important when thinking about real optical quality. An interesting extension of this tutorial would be to use a figure of merit for the optical quality (e.g., the Strehl ratio) and show how it varies as a function of defocus.
+
+## Video sequences through the optics
+
+Needs updating here.
+
+### t_oiSequence
+
+This is a demonstration of the oi sequence class...
+An oiSequence describes a dynamic retinal image, essentially a retinal image video.  The oiSequence is not a general video, but it applies to the case in which there is one basic stimulus that is either mixed with a background or whose contrast is scaled over time.  Eye movements are also included.  This simplification enables us to compute many psychophysical stimuli efficiently; but it is not completely general.
+
+### t_oisCreate
+
+The oisCreate function produces some classic psychophysical stimuli as oiSequences. This script shows how to use that function.
+The script creates Gaussian envelope harmonic (Gabor) oiSequences for both monochrome and color, Vernier stimuli, and a flash.
+Implementing directly with the oiSequence() class is illustrated in the script t_oiSequence.m
+
+
 
 ## Eye Movements
 
@@ -52,20 +91,17 @@ The examined characteristics of the emPaths are:
 *  power spectal density
 *  displacement analysis
 
-## oiSequences
+## Cone mosaics
 
-### t_oiSequence
+Not up-to-date.
 
-This is a demonstration of the oi sequence class...
-An oiSequence describes a dynamic retinal image, essentially a retinal image video.  The oiSequence is not a general video, but it applies to the case in which there is one basic stimulus that is either mixed with a background or whose contrast is scaled over time.  Eye movements are also included.  This simplification enables us to compute many psychophysical stimuli efficiently; but it is not completely general.
+Next, we show how to calculate the cone excitations corresponding to any optical image. ISETBio has two types of cone mosaics: a rectangular mosaic and a hex mosaic. The former has cones laid out in a rectangular grid with a fixed density for each cone type. The latter has cones that change aperture size, overall density, and relative density with eccentricity. The hex mosaic is physiologically more accurate, but is computationally expensive to generate. 
 
-### t_oisCreate
+### t_conesMosaicBasic
 
-The oisCreate function produces some classic psychophysical stimuli as oiSequences. This script shows how to use that function.
-The script creates Gaussian envelope harmonic (Gabor) oiSequences for both monochrome and color, Vernier stimuli, and a flash.
-Implementing directly with the oiSequence() class is illustrated in the script t_oiSequence.m
+This short tutorial script demonstrates how to create a cone mosaic object and compute cone isomerizations across a set of small eye movements. You can see the results of this calculation in the coneMosaic window. From the drop down tab on the top of the Cone Mosaic window you can switch between the mosaic (colored red, green and blue for the cone types), the mean number of absorptions over the current integration time, and a movie of the absorptions over the generated fixational eye movements. 
 
-## outerSegment
+## Photocurrent in the outerSegment
 
 ### t_linearFilters
 
@@ -77,29 +113,3 @@ This tutorial mainly shows how the background luminance (adapting stimulus) affe
 Illustrates foveal and peripheral cone outer segment temporal impulse responses using the osBioPhys object at different mean intensities. This has a some overlap with t_osFoveaPeriphery. The difference is that this calls through the os linearFilters methods, whereas t_osFoveaPeriphery exposes the underlying calls to the osBioPhys object. In t_osFoveaPeriphery the raw response to an increment in the dark is shown. Here the impulse response starts at zero and shows the differential response to a stimulus on a steady background.
 Note the different current scales for foveal and peripheral responses. The foveal response is larger and slower.
 
-## Wavefront
-
-### t_wvfHuman
-
-Models the retinal image from a flat grid scene using both the wavefront methods and the Marimont and Wandell model. 
-
-### t_wvfPlot
-
-Illustrate a number of ways to create plots of the wavefront structure using the wvfPlot call.
-
-### t_wvfZernike
-
-This detailed, teaching tutorial explains a method of representing the wavefront aberration function using a set of functions known as Zernike polynomials. The wavefront aberration function models the effect of the human cornea, lens, and pupil on the optical wavefront propagating through them. Absorption is modeled by an amplitude < 1, and phase aberrations are modeled by a complex phasor of the form
-
-	exp(i * 2 * pi * [summation of Zernike polynomials] / wavelength)
-
-From Fourier optics, the eye's point spread function (PSF) can be computed from the wavefront aberration function, or pupil function, by taking the Fourier transform: PSF = fft2(pupil function). We tend to do this through the function PsfToOtf, so that we can keep all the fftshift and ifftshift information consistent across routines. See also OtfToPsf.
-The Zernike polynomials form an orthogonal basis set over a unit disk. They are useful because they can isolate aberrations into separate components, each of which is given a weight and has potential for being corrected. For example, rather than seeing an entire aberrated wavefront, we can instead look at the amount of astigmatism in the 45 degree direction and how it contributes to the PSF on its own by knowing the measured Zernike coefficient associated with it.
-The tutorial:
-*  Introduces the concept of Zernike polynomials
-*  Shows pupil function & how it is formed using Zernike polynomials
-*  Shows associated point-spread functions for given pupil functions
-*  Demonstrates and explains longitudinal chromatic aberration
-*  Demonstrates and explains Stiles-Crawford effect
-*  Looks at measured human data and shows how eyeglasses only allow us to correct certain wavefront aberrations.
-The fact that for an aberrated eye, the best optical quality does not occur when nominal defocus wl matches the calculated wavelength is not considered here, but can be quite important when thinking about real optical quality. An interesting extension of this tutorial would be to use a figure of merit for the optical quality (e.g., the Strehl ratio) and show how it varies as a function of defocus.
