@@ -381,6 +381,21 @@ produced from it belongs here.
   `oisCreate`/`oiSequence` without linking to it). Relabeled to "OI
   sequences - dynamic stimuli" in the sidebar and added cross-links from
   those three pages.
+- **For Developers section (2026-08-23):** decided that a single canonical
+  "For Developers" home should eventually live in the ISETCam wiki (not yet
+  written); ISETBio's wiki keeps only ISETBio-specific developer notes and
+  points to ISETCam's conventions (its `Programming` wiki page, which
+  already exists and is current) rather than duplicating them.
+  `Developer-Information.md` rewritten as a short landing page on this
+  basis. `Validation.md` rewritten around the current `isetbioUnitTest`/
+  `isetbioTutorialTest`/`isetbioExampleTest` runners (retiring the
+  RemoteDataToolbox/UnitTestToolbox/`ieValidateFullAll` content - confirmed
+  those functions no longer exist in the current source). `CommitHooks.md`
+  marked historical (2014-era paths) rather than rewritten, since a current
+  pre-commit setup was not verified. `Documentation-Variables.md` retired
+  as a redundant stub. `Class-Documentation.md`, `Function-Documentation.md`,
+  and `Tutorial-Documentation.md` were not reviewed today - still pending
+  for the "Developer and historical material" phase (section 10 below).
 
 ## Open decisions
 

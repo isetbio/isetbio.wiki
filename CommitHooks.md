@@ -1,5 +1,13 @@
 # Commit Hooks Isetbio Style
 
+**Historical note:** this page dates from ISETBio's 2014-era layout
+(hardcoded Matlab paths, a `utility/unit test/` directory and `unitTest.m`
+function that no longer exist). Current testing runs through
+`isetbioUnitTest` and the other runners in `validate/`; see
+[Validation](Validation). Whether a maintained pre-commit hook exists
+today has not been verified - treat the setup steps below as a historical
+reference, not a supported procedure, until reviewed.
+
 ## Introduction
 
 Git pre-commit hooks could enable an auto unit test for every git commit command. All the unit test information is printed if 'git commit' is called in a command window. If commit is issued by Github software GUI, the auto unit test will also be run, but no output information is visible.

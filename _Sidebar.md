@@ -10,15 +10,12 @@
 * [Eye movements](Eye-movements)
 * [Retinal ganglion cell (RGC) mosaics](Retinal-ganglion-cell-(RGC)-mosaics)
 ***
-* [INDEX](Index)
 * [Data](ISETBIO-data)
 * [Videos](ISETBio-Videos)
 * [Resources](Resources)
-* [Calculators](Numerical-calculators)
 * [For Developers](Developer-Information)
     * [Validation](Validation)
     * [Documentation format](Documentation-&-Formatting)
-    * [Variable naming](Documentation-Variables)
 ***
 * [DEVELOPMENT Time](Time)
 * [DEVELOPMENT Bipolars](bipolar)
