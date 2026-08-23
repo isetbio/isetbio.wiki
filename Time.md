@@ -9,7 +9,7 @@ One good page here with examples about coordinating the time base across differe
 
 ## Timing 
 
-The optical image has its time base that is part of the oiSequence structure.  
+The optical image has its time base that is part of the oiSequence structure; see [OI sequences](OI-Sequences).
 
 The computeForOISequence method in coneMosaic handles the timing relationship between the refresh of the optical image data and the timing of the eye movements. The eye movement sequence time base is always locked to the cone integration time.  
 

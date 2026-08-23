@@ -17,7 +17,7 @@ There are two methods to compute a time series of absorptions and current. A fir
 
 ### OI sequence
 
-A second method relies on simulating a time varying stimulus representation through the @oiSequence class.   You can use the two methods (eye movements and @oiSequence) in combination.
+A second method relies on simulating a time varying stimulus representation through the @oiSequence class. See [OI sequences](OI-Sequences) for how these are built. You can use the two methods (eye movements and @oiSequence) in combination.
 
     for ii=2:-1:1
       tParms(ii) = harmonicP;

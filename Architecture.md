@@ -31,10 +31,18 @@ The **cone mosaic** Matlab object combines the spectral irradiance image arrivin
 
 The cone mosaic object implements spatial sampling on a rectangular grid.  This is computationally efficient, but not biologically realistic.  A subclass of the cone mosaic object, the cone mosaic hex object, implements space varying hexagonal sampling, as well as jittered versions of hexagonal sampling.
 
-We note that in addition to the **optics** and **cone mosaic** other critical entities, such as the photopigment, macular pigment, and lens are implemented as Matlab objects. In addition **eye movements** are simulated and managed by a data structure. 
+We note that in addition to the **optics** and **cone mosaic** other critical entities, such as the photopigment, macular pigment, and lens are implemented as Matlab objects.
 
 In addition to the pigment absorptions and isomerizations, the **cone outer segment current** is calculated.  There are several models for calculating the current, ranging from simple and fast linear approximations to a more sophisticated biophysical difference-equation-based model.  
 
+### Eye movements
+ISETBio simulates fixational eye movements with the **fixationalEM** object,
+which generates biologically plausible eye-movement paths (tremor, drift,
+and microsaccades) rather than a fixed static gaze. A path is attached to a
+cone mosaic and shifts the retinal image between absorption samples, so
+the same optical image can generate different cone-absorption sequences
+depending on the simulated fixation behavior. See
+[Eye movements](Eye-movements).
 
 ### Retinal ganglion cells
 ISETBio has an initial set of code that models retinal ganglion cell (RGC)

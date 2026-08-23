@@ -6,7 +6,7 @@ The ISETBIO fixational eye movement model was implemented by Nicolas Cottaris, b
 </p>
 
 ### Fixational eye movement methods
-The basic steps to create the eye movements are to create the fixational eye movement object and a cone mosaic.
+The basic steps to create the eye movements are to create the fixational eye movement object and a cone mosaic. The examples below apply an eye-movement path to a dynamic stimulus built with `oisCreate`/`oiSequence`; see [OI sequences](OI-Sequences) for that part of the pipeline.
 
 The script `t_fixationalEyeMovementsToIsomerizations` illustrates how to calculate eye movements and plot the path on the cone mosaic.  This code snippet produces the image below
 ```

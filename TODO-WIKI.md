@@ -363,6 +363,24 @@ produced from it belongs here.
 - Installation merged into Getting Started (resolves the open decision below
   about whether they stay separate). `Installation.md` is now a short
   redirect stub; the sidebar's separate `Installation` entry was removed.
+- `Compute-overview.md` ("Compute methods") retired - it was an unfinished
+  placeholder; per-object pages now cover their own compute methods.
+- The "Scenes and stimuli" nav section is gone. `Scenes.md`, `2D-scenes.md`,
+  `Scene-pages.md`, and `Scene-1.md` were generic ISETCam scene mechanics
+  with no ISETBio-specific content; `Scenes.md` is now a short pointer to
+  the ISETCam wiki, and the other three are redirect stubs to it.
+  `Cone-isolating-stimuli.md` (genuinely ISETBio/vision-science content, not
+  generic scene mechanics) moved to a sub-item under `Cone mosaic` instead
+  of being retired with the rest of that section.
+- The main learning path in the sidebar now starts at
+  `Retinal image (OI)` right after Getting Started/Architecture/Tutorials.
+- `OI-Sequences.md` was mislabeled "Human optics 2D" in the sidebar (it is
+  actually about dynamic/time-varying stimuli, unrelated to human optics)
+  and was not linked from any of the pages that use the concept
+  (`Eye-movements.md`, `Cone-mosaic-computing.md`, `Time.md` all use
+  `oisCreate`/`oiSequence` without linking to it). Relabeled to "OI
+  sequences - dynamic stimuli" in the sidebar and added cross-links from
+  those three pages.
 
 ## Open decisions
 

@@ -1,14 +1,5 @@
-_(This page is under construction.)_
+# Scene pages (merged)
 
-The scene (spectral radiance) structure
-
-* [Scene creation](scene-creation)
-* [Scene parameters](scene-parameters)
-* [Scene plots](scene-plot)
-* [Scene 3D](scene-3D)
-* [Scene window](scene-window)
-
-
-***
-
-Online tutorials for how to create and interact with the ISET scene, which is very similar to the ISETBIO scene, can be [found here.](http://imageval.com/wiki/doku.php?id=scenes_scripts)
+This page's content has been merged into [Scenes](Scenes), which points to
+the [ISETCam wiki](https://github.com/ISET/isetcam/wiki) for scene
+mechanics.
