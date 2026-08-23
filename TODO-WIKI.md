@@ -1,0 +1,343 @@
+# ISETBio wiki update plan
+
+Status: draft for review. No user-facing wiki pages have been rewritten yet.
+The wiki-maintenance skills were audited and updated as part of preparing this
+plan.
+
+Scope: reorganize the ISETBio wiki around a current, task-oriented learning
+path; replace obsolete APIs and repository paths; curate tutorials and examples
+from the updated `../isetbio` repository; document current data and testing
+workflows; and preserve useful older material as clearly marked history.
+
+## Working principles
+
+- Treat `../isetbio` as the source of truth for APIs, tutorials, examples,
+  data loading, and tests. Its default branch is currently `main`.
+- Keep durable user orientation in the wiki. Link to current source, repository
+  docs, and task-specific skills for operational and implementation detail.
+- Verify every cited file and directory before publishing a link. Use
+  `blob/main` for files and `tree/main` for directories.
+- Prefer a rendered tutorial HTML link, followed by its source link in
+  parentheses, when a committed `.html` counterpart exists:
+  `[tutorial](https://htmlpreview.github.io/?<blob-url>) ([source](<m-file-url>))`.
+  Otherwise link the `.m` source directly; do not infer that HTML exists.
+- Clearly distinguish supported workflows from advanced, slow, external-data,
+  skipped, under-development, historical, and retired material.
+- Preserve useful page history with renames or short redirect stubs rather than
+  silently deleting pages.
+- Keep the wiki flat, as GitHub Wikis are, while using `_Sidebar.md` to express
+  the learning path.
+
+## Evidence from the current repositories
+
+This plan was prepared against the local repositories on 2026-08-23.
+
+- `isetbio` default branch: `main`.
+- ISETCam is a required dependency and supplies shared utilities such as
+  `ieInit`, `ieTestReport`, and the tutorial/example execution machinery.
+- Current public test runners are `isetbioUnitTest`, `isetbioTutorialTest`, and
+  `isetbioExampleTest` under `validate/`. Focused runners exist for cones, eye
+  movements, ganglion cells, optical images, and data.
+- Current cone-mosaic workflows center on `cMosaic`; `coneMosaicRect` remains
+  available. `coneMosaicHex` should leave the active learning path.
+- Current eye-movement workflows use `fixationalEM`; the legacy `emCreate`,
+  `emGet`, and `emSet` API has been removed.
+- Current retinal ganglion-cell simulation uses `mRGCMosaic`. The legacy
+  `rgcLayer`, `rgcMosaic`, bipolar-layer, LNP, and GLM pages do not describe the
+  supported path.
+- Large cone and midget-RGC mosaic data moved to the Stanford Digital
+  Repository deposit `isetbio-mosaics` and are downloaded on demand into
+  `data/sdr/isetbio-mosaics/`. RemoteDataToolbox is deprecated.
+- Four published tutorial HTML files currently exist:
+  `t_cMosaicBasic.html`, `t_cMosaicHarmonic.html`, `t_cMosaicPlots.html`, and
+  `t_cmosaicRectSizeEccentricity.html`. `t_cMosaicHarmonic.html` has no matching
+  current `.m` tutorial and should be reviewed as a potentially stale artifact
+  before the wiki links it.
+- Every current mRGC tutorial and every routine `tutorials/sceneEye/t_eye*.m`
+  tutorial carries `% SkipFile`. They can still be useful reading material,
+  but the wiki must not present them as ordinary, tested first-run tutorials.
+- The current `tutorials/Contents.m` is only a short directory-level comment,
+  not yet the promised complete tutorial catalogue.
+
+## Current wiki assessment
+
+The wiki contains 67 user-facing Markdown pages plus `_Sidebar.md` (the old
+planning page made the preview count 68 before it was renamed and excluded).
+It has useful scientific explanations and images, but much of its operational
+guidance predates the current repository organization.
+
+### High-priority issues
+
+- `Getting-Started.md` links to a nonexistent `Methods` page and to the retired
+  `master` branch. It says tutorials with “Introduction” in their names are the
+  entry path, but most current tutorial names no longer follow that convention.
+- `Installation.md` recommends removed tutorials and obsolete validation/data
+  dependencies, including RemoteDataToolbox, UnitTestToolbox, and
+  ExampleTestToolbox as user setup requirements.
+- `Guided-tutorials.md` labels itself incomplete and cites numerous moved or
+  removed tutorials.
+- `ISETBIO-data.md` still documents RemoteDataToolbox instead of the SDR-backed
+  on-demand cache.
+- `Validation.md` describes the retired validation infrastructure rather than
+  the current runners in `validate/`.
+- Cone-mosaic and eye-movement pages feature `coneMosaicHex` instead of
+  `cMosaic` and `fixationalEM`.
+- The main RGC page mixes current and obsolete material, uses `tree/main` URLs
+  for individual files, and cites tutorials that are all currently skipped.
+- 3D optics pages point to retired ISET3D/PBRT-v3 paths and old `isettools/`
+  locations. Current sceneEye guidance must be coordinated with ISET3D.
+- The Home page contains useful goals and history but has stale utility links,
+  an incomplete sentence introducing videos, and no concise current start
+  route.
+
+### Link and navigation audit
+
+The current local preview reports unresolved links in the sidebar and in pages
+covering 3D rendering, cone mosaics, retinal images, and scenes. The preview
+previously normalized case, underscores, and hyphens, which masked additional
+filename errors; it has been changed to exact matching.
+
+Known examples include:
+
+- Sidebar targets `ISETBIO-Data` and `bipolar` do not exactly match page
+  filenames.
+- `3d-rendering` and `3d-image-formation` do not match the actual capitalization.
+- Retinal-image and scene index pages link to pages that do not exist.
+- Many source URLs use `blob/master`, `tree/master`, removed `isettools/`
+  directories, or `tree/main` for individual files.
+- `fixactionalEM.md` is empty and its filename is misspelled.
+
+Re-run the stricter preview after each update batch to establish the complete
+exact-match list.
+
+## Proposed information architecture
+
+Keep scientific concepts visible, but organize the main path around what a new
+user does:
+
+```text
+Home
+Getting Started
+Tutorials
+  Visual stimulus and retinal image
+  Cone mosaics
+  Eye movements
+  Outer-segment current
+  Retinal ganglion-cell mosaics
+Examples
+Core Models
+  Scenes, stimuli, and optical images
+  Human optics and wavefronts
+  Cone mosaics
+  Eye movements
+  Outer segments
+  Retinal ganglion-cell mosaics
+Data
+Testing
+Videos and Other Resources
+Developer Information
+Legacy Reference
+```
+
+`Tutorials` and `Examples` should be separate because the current ISETBio
+authoring convention distinguishes short teaching scripts (`tutorials/`) from
+longer adaptable analyses (`examples/`). Topic pages can link to both where
+that is clearer than maintaining two fully parallel hierarchies.
+
+## Page plans
+
+### 1. Home and onboarding
+
+- Keep the icon, big-picture image, scientific goals, limitations, status, and
+  citation. Tighten the prose and add a prominent `Getting Started` route.
+- Move the long satellite/utility repository lists to a Resources page, keeping
+  only the most important integrations on Home.
+- Rewrite `Getting-Started.md` as the new-user path: prerequisites, initialize
+  MATLAB, run one compact tutorial, understand first-use SDR downloads, and
+  choose the next topic.
+- Merge the durable parts of `Installation.md` into Getting Started or retain
+  Installation as a short prerequisite page. Remove obsolete toolboxes and
+  removed tutorial names.
+- Verify the supported MATLAB release statement against current project policy
+  before retaining it.
+
+### 2. Tutorials
+
+Replace `Guided-tutorials.md` with a concise `Tutorials.md` landing page and
+curated paths based on files that exist now. Candidate starting points:
+
+| Topic | Suggested opening | Follow-on material | Notes |
+| --- | --- | --- | --- |
+| Cone mosaics | `tutorials/cmosaic/t_cMosaicBasic.m` | `t_cMosaicPlots.m`, `t_cMosaicGenerate.m`, `t_cMosaicOffAxis.m` | Basic and plotting tutorials already have HTML |
+| Eye movements | `tutorials/eyemovement/t_fixationalEM.m` | `t_fixationalEyeMovementsTypes.m`, `t_fixationalEyeMovementsCharacterize.m` | Avoid the skipped video tutorial as the first link |
+| Outer segments | `tutorials/outersegment/t_linearFilters.m` | `t_osLinearize.m`, `t_osFoveaPeriphery.m`, `t_osNoise.m` | Explain linear vs. biophysical models |
+| Optical-image sequences | `tutorials/oisequences/t_oiSequence.m` | `t_oisCreate.m`, `t_oisHarmonic.m` | Current dynamic retinal-image path |
+| Human optics | `tutorials/optics/t_humanLineSpreadOI.m` | wavefront and adaptive-optics tutorials | Separate ISETCam-owned general optics from ISETBio-specific human calculations |
+| mRGC mosaics | `tutorials/mrgc/t_mRGCMosaicBasic.m` | compute, inspect, visualize, checkerboard, dynamic, synthesis | All currently skipped; label this path advanced until reviewed |
+| sceneEye | `tutorials/sceneEye/t_eyeIntro.m` | FOV, focal distance, depth of field | All currently skipped; coordinate setup and ownership with ISET3D |
+
+For each cited tutorial:
+
+- verify the filename, header, `% SkipFile` status, data dependencies, and
+  selected test-runner behavior;
+- link a committed HTML rendering through `htmlpreview.github.io` when one
+  exists, with the `.m` source link beside it;
+- consider publishing the strongest opening tutorials with `iePublish` after
+  they pass review;
+- do not use `underDevelopment` scripts as first-copy examples.
+
+The repository's `tutorials/Contents.m` should eventually become a real
+catalogue or point to generated documentation, but that is an ISETBio source
+task rather than a wiki-only change.
+
+### 3. Examples
+
+- Add an `Examples.md` index explaining that examples are longer, adaptable
+  workflows rather than introductory lessons.
+- Curate representative examples for cone mosaics, human optics, eye
+  movements, outer segments, recipes, sceneEye, and ISET3D integration.
+- Verify every example with `isetbioExampleTest` status before recommending it.
+- Mark resource-heavy, skipped, publication-specific, or exploratory scripts.
+- Avoid presenting the entire `examples/` directory as a flat list; link its
+  source directory for completeness.
+
+### 4. Scenes, stimuli, retinal images, and optics
+
+- Consolidate `Scenes.md`, `Scene-pages.md`, `Scene-1.md`, `2D-scenes.md`, and
+  related object-documentation fragments around the current ISETCam pipeline.
+- Update `Retinal-image.md`, `Retinal-image-pages.md`, `OI-Sequences.md`, and
+  optical-image object pages using current `oi*` and `oiSequence` workflows.
+- Separate general ISETCam scene/OI mechanics from ISETBio-specific human
+  optics and retinal interpretation; link to ISETCam rather than duplicating
+  its API reference.
+- Rewrite or redirect the PBRT-v3-era 3D pages using current ISET3D sceneEye
+  documentation. Do not copy current Docker procedures into ISETBio's wiki.
+
+### 5. Cone mosaics and eye movements
+
+- Make `cMosaic` the principal cone-mosaic page and describe
+  `coneMosaicRect` as the supported rectangular alternative.
+- Merge useful material from the many `Cone-mosaic-*` pages into a small set of
+  conceptual pages plus curated tutorials.
+- Move `Cone-Mosaic-Hex.md` and old `coneMosaicHex` class documentation to the
+  legacy index unless current source confirms a supported compatibility role.
+- Rewrite `Eye-movements.md` around `fixationalEM`, current path generation,
+  and integration with `cMosaic`/`coneMosaicRect`.
+- Correct or retire the empty misspelled `fixactionalEM.md` page.
+
+### 6. Outer segments
+
+- Consolidate `Outer-Segment.md`, `Absorptions-to-current.md`, and the outer-
+  segment object pages around the current `outerSegment`, `osLinear`, and
+  `osBioPhys` models.
+- Use the current tutorials to explain model choice, adaptation, noise, and
+  foveal/peripheral differences without duplicating method internals.
+- Replace pinned historical `isettools/outersegment` source links with current
+  paths, or retain them only in a clearly historical note.
+
+### 7. Retinal ganglion-cell mosaics
+
+- Make one concise mRGC page the authoritative entry point for supported RGC
+  simulation.
+- State the current scope and limitations accurately: pre-baked ON-midget
+  circuits, current center/surround behavior, and modest-contrast linear
+  computations where applicable.
+- Explain first-use SDR download expectations and link
+  `docs/sdr-mosaic-data.md` for cache details.
+- Replace `tree/main` tutorial links with file links and reconcile every listed
+  filename with the current `tutorials/mrgc/` directory.
+- Treat the skipped tutorial set as advanced pending review; do not imply that
+  the routine tutorial runner executes it.
+- Link current tests and `docs/rgc-watson.md` where scientifically useful.
+- Archive legacy `rgcLayer`, `rgcMosaic`, bipolar-layer, LNP, GLM, and retinal-
+  architecture pages after retaining any useful scientific history.
+
+### 8. Data
+
+- Rewrite `ISETBIO-data.md` from `docs/sdr-mosaic-data.md` and
+  `docs/major-changes.md`.
+- Explain transparent first-use downloads, cache location, checksum validation,
+  cache removal, `mosaicLoad('list')`, and full-deposit mirroring at a user
+  level.
+- Distinguish cone lattices, mRGC lattices, serialized cone mosaics, pre-baked
+  mRGC circuits, and locally generated overrides.
+- Retire RemoteDataToolbox instructions and link the permanent SDR PURL.
+- Preserve detailed deposit-maintainer procedures in repository docs/skills,
+  not in the main user path.
+
+### 9. Testing and validation
+
+- Replace `Validation.md` and `Installation-and-Configuration-for-Validation.md`
+  with a `Testing.md` page centered on:
+  `isetbioUnitTest`, `isetbioTutorialTest`, and `isetbioExampleTest`.
+- Explain focused subsystem runners, `core` versus `full`/`FullOnly`,
+  `selection`, `start`, `% SkipFile`, checkpoint output, and `ieTestReport` only
+  to the depth useful to users and contributors.
+- Link the `matlab-testing` skill for operational detail.
+- Remove RemoteDataToolbox and old external test-toolbox setup unless a current
+  source dependency proves it is still required.
+- The updated repository references `docs/testing.md`, but that file is absent
+  from the current checkout. Track creation or correction of that source doc as
+  a repository documentation issue before making it the wiki's authority.
+
+### 10. Developer and historical material
+
+- Refresh `Developer-Information.md` around current repository instructions,
+  skills, testing, documentation, and tutorial/example authoring.
+- Review `Class-Documentation.md`, `Function-Documentation.md`,
+  `Tutorial-Documentation.md`, naming guidance, commit hooks, and old internal
+  architecture pages. Keep only guidance that still matches current practice.
+- Create `Legacy-Reference.md` as an index to preserved pages for
+  `coneMosaicHex`, old RGC/bipolar models, historical class documentation,
+  speculative retina/LGN/V1 architecture, and retired infrastructure.
+- Keep development and historical pages out of the normal sidebar path.
+
+## Suggested sequencing
+
+1. **Baseline audit and tools.** Finish the exact-link inventory; validate the
+   updated wiki skills and preview script; record current page classifications.
+2. **Home and Getting Started.** Establish the new-user route and remove the
+   dead `Methods` link.
+3. **Installation and Data.** Update prerequisites and publish the SDR-backed
+   data page early because first-run behavior depends on it.
+4. **Tutorials.** Build the curated landing page, review each opening script,
+   and add HTML preview links where published files exist.
+5. **Examples.** Add a separate curated index after the tutorial path is clear.
+6. **Core model pages.** Update scenes/OI/optics, cone mosaics, eye movements,
+   outer segments, and mRGC mosaics one topic at a time.
+7. **Testing.** Replace the validation pages after resolving the missing
+   `docs/testing.md` source-document issue.
+8. **Developer and legacy reference.** Archive superseded workflows and retain
+   useful scientific history.
+9. **Sidebar and publication pass.** Rebuild navigation, run exact internal-link
+   checks, validate source and image links, and perform newcomer walkthroughs.
+
+## Open decisions
+
+- Whether Installation remains a separate page or becomes the first section of
+  Getting Started.
+- Whether topic pages should combine tutorials and examples, or whether
+  Examples should remain fully parallel to Tutorials.
+- Which current tutorials should be reviewed and published to HTML first.
+- Whether the existing ISETBio Live Script wiki remains supported; if so,
+  verify ownership and current content before retaining it in navigation.
+- How much sceneEye setup belongs here versus links to the ISET3D wiki.
+- Whether the old `TODO.md` URL needs a redirect stub after this page's rename
+  to `TODO-WIKI.md`. This planning file should remain excluded from normal wiki
+  preview/navigation either way.
+
+## Completion checks
+
+- No unresolved exact-match internal wiki links.
+- Sidebar targets correspond exactly to page filenames.
+- Source links use the confirmed default branch and `blob` versus `tree`
+  correctly; published HTML links use `htmlpreview.github.io`.
+- Every cited tutorial/example exists and its skip/dependency status is stated
+  accurately.
+- No active page directs users to RemoteDataToolbox, retired `isettools/`
+  paths, `coneMosaicHex`, legacy RGC APIs, or removed tutorial names as a
+  supported workflow.
+- Images and diagrams render after page moves or merges.
+- Newcomer walkthroughs succeed for installation, one cone-mosaic tutorial,
+  one eye-movement/outer-segment path, one data download, and one mRGC path
+  with its advanced/skipped status clearly explained.

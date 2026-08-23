@@ -25,7 +25,8 @@ sibling `../isetbio` checkout when it is available:
 Do not duplicate MATLAB runtime, testing, or implementation instructions in
 the wiki. If the code repository is unavailable, do not infer current behavior:
 identify the claim as needing verification or use an authoritative ISETBio
-source on the `main` branch.
+source on the default branch. Confirm the branch with `git remote show origin`
+rather than assuming its name; `ISETBio/isetbio` uses `main` as of this writing.
 
 ## Scope the update
 
@@ -58,8 +59,17 @@ source on the `main` branch.
 
 - Verify cited tutorial, example, public-function, and test-runner names in
   the current source tree.
-- Link a source file with `blob/main` and a source directory with `tree/main`.
-  Do not introduce `master` or retired `isettools/` paths.
+- Link a source file with `blob/<default-branch>` and a source directory with
+  `tree/<default-branch>`, after confirming the repository's actual default
+  branch. A link using the wrong branch name is a GitHub 404. Do not introduce
+  retired `isettools/` paths.
+- Link a tutorial or example `.m` file through GitHub's ordinary `blob` view,
+  which displays syntax-highlighted source. For a published `.html` counterpart,
+  use `https://htmlpreview.github.io/?<blob-url-to-the-html-file>` because GitHub
+  otherwise displays HTML source instead of rendering the page. Offer the `.m`
+  source link alongside the rendered HTML link. Verify that the `.html` file is
+  committed before linking it; do not infer its existence from the `.m` file.
+  See ISETBio's `tutorial-example-authoring` skill for publication guidance.
 - Verify relative wiki links and image paths against files in this repository.
 - Use fenced `matlab` blocks for MATLAB examples when the language is known;
   do not guess a language merely to label a code block.

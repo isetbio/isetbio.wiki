@@ -1,6 +1,6 @@
 ---
-name: wiki-local-preview
-description: Preview iset3d.wiki locally in a browser before pushing — rendered HTML with the sidebar and inter-page links resolved, the same way it will look on GitHub. Use when the user wants to "see how this looks," "preview the wiki," "check links before committing," or asks how to view the wiki without pushing to GitHub first.
+name: isetbio-wiki-local-preview
+description: Preview isetbio.wiki locally in a browser before pushing — rendered HTML with the sidebar and inter-page links resolved, approximately as it will look on GitHub. Use when the user wants to see or preview the wiki, check internal links before committing, or view the wiki without pushing first.
 ---
 
 # Local wiki preview
@@ -26,7 +26,7 @@ pandoc`). The script resolves the wiki root relative to its own location,
 so it works from any checkout without editing paths.
 
 ```bash
-python3 .github/skills/wiki-local-preview/build_preview.py --serve
+python3 .github/skills/isetbio-wiki-local-preview/build_preview.py --serve
 ```
 
 This builds the site into a system temp directory (never inside the wiki
@@ -39,7 +39,7 @@ To just build without serving (e.g., to hand the output path to another
 tool, or because a server is already running from a previous build):
 
 ```bash
-python3 .github/skills/wiki-local-preview/build_preview.py
+python3 .github/skills/isetbio-wiki-local-preview/build_preview.py
 ```
 
 Re-run after any edit to `.md` files in the wiki and refresh the browser
@@ -50,10 +50,10 @@ Re-run after any edit to `.md` files in the wiki and refresh the browser
 The build prints any links it could not resolve to a known page, e.g.:
 
 ```
-Installation.md: unresolved links -> ['Docker-GPU']
+Getting-Started.md: unresolved links -> ['Methods']
 ```
 
-That means `Installation.md` links to a `Docker-GPU` page that doesn't
+That means `Getting-Started.md` links to a `Methods` page that doesn't
 exist anywhere in the wiki — a real dead link, not a preview artifact.
 The same links are highlighted in red (`class="missing-page"`) in the
 rendered HTML, so broken navigation is visible while clicking through the
@@ -65,5 +65,5 @@ ignore as a limitation of the preview tool.
 - Renders GitHub-flavored markdown reasonably closely but is not
   pixel-identical to GitHub's own CSS.
 - Only resolves links to other pages in this same wiki repo; links into
-  the main `ISET3d` code repository or external URLs are left untouched.
+  the main ISETBio code repository or external URLs are left untouched.
 - No live-reload; the loop is edit → re-run the script → refresh the tab.
