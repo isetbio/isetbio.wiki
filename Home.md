@@ -87,10 +87,10 @@ computations. That's right, LGN and V1, we're talking about you.
 If you use ISETBio, please cite it using the following publication:
 
 > Nicolas P. Cottaris, Haomiao Jiang, Xiaomao Ding, Brian A. Wandell, David
-> H. Brainard; A computational-observer model of spatial contrast
+> H. Brainard; [A computational-observer model of spatial contrast
 > sensitivity: Effects of wave-front-based optics, cone-mosaic structure,
-> and inference engine. Journal of Vision 2019;19(4):8. doi:
-> 10.1167/19.4.8.
+> and inference engine](https://jov.arvojournals.org/article.aspx?articleid=2730345). 
+> Journal of Vision 2019;19(4):8. doi:10.1167/19.4.8.
 
 Related publications describing ISETBio's goals, architecture, and models:
 
