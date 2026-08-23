@@ -17,8 +17,9 @@
 * [Retinal ganglion cell (RGC) mosaics](Retinal-ganglion-cell-(RGC)-mosaics)
 ***
 * [INDEX](Index)
-* [Data](ISETBIO-Data) 
+* [Data](ISETBIO-data)
 * [Videos](ISETBio-Videos)
+* [Resources](Resources)
 * [Calculators](Numerical-calculators)
 * [For Developers](Developer-Information)
     * [Validation](Validation)
