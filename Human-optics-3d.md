@@ -1,66 +1,42 @@
-* ISETBIO can calculate the retinal spectral irradiance of a 3D scene
-* [3d scene rendering](https://github.com/isetbio/isetbio/wiki/3D-rendering) describes generating scene spectral radiance
-* The sceneEye object applies the [Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273) of accommodated human optics and returns the retinal spectral irradiance.
+# Human optics 3D (sceneEye)
 
-***
+ISETBio can compute the retinal spectral irradiance formed when a 3D scene
+is viewed through a model human eye, rather than through the 2D optics
+models used elsewhere in the toolbox. The `sceneEye` object traces rays
+from a synthetic 3D scene through a geometrically and spectrally realistic
+optics model of the human eye (the accommodated
+[Navarro model](https://www.osapublishing.org/josaa/abstract.cfm?uri=josaa-2-8-1273),
+among others) and returns the retinal irradiance as an ordinary ISETBio
+optical image (OI). That OI can then be used with the rest of the ISETBio
+pipeline - cone mosaic absorptions, photocurrent, RGC mosaics - exactly
+like an OI produced from a 2D scene.
 
-# Installation
-3D optics calculations use both isetbio and [iset3d](https://github.com/isetcam/iset3d/wiki). See the installation instructions there.  (That toolbox requires that you install Docker).
+A full description of the method is in our paper: [_Ray tracing 3D
+spectral scenes through human optics
+models._](https://www.biorxiv.org/content/10.1101/589234v1)
 
-Installation instructions are have been tested extensively on OSX and Linux (Ubuntu), but little on Windows or Red Hat.
+## What is ISETBio-specific here
 
-# Tutorials
-We have a [few tutorial scripts](https://github.com/ISET/iset3d/tree/master/tutorials/sceneEye) in the iset3d repo. The script [t_rayTracingIntroduction.m](https://github.com/ISET/iset3d/blob/master/tutorials/sceneEye/t_rayTracingIntroduction.m) runs through the basics of using the sceneEye object.
+The parameters that matter for vision modeling are the ones that describe
+the eye and the retinal sample, not the rendering engine:
 
-The basic steps of the calculation are:
+* Where the eye is accommodated, in diopters (`accommodation`)
+* Pupil diameter, in millimeters (`pupilDiameter`)
+* The eccentricity of the retinal patch being rendered (`eccentricity`)
+* The field of view and resolution of the rendered retinal image (`fov`,
+  `resolution`)
 
-* Create a sceneEye object
-* Specify a 3D scene that can be rendered using iset3d (PBRT)
-* Set the rendering parameters.
-* Use the sceneEye.render method to trace scene rays through the Navarro optics model
+Rendering-quality parameters (ray/bounce counts, scene assets, Docker/cloud
+setup) belong to ISET3D; see [3D rendering](3D-rendering) and the
+[ISET3D wiki's sceneEye page](https://github.com/ISET/iset3d/wiki/Human-Eye-sceneEye)
+for the full API.
 
-The calculation returns a geometrically accurate spectral irradiance at the retina in an ISETBIO optical image. The returned oi structure can be used with the ISETBIO modeling tools (e.g. cones, RGC, etc.).
+## Current tutorial status
 
-# SceneEye 
-The virtual 3D scene and human optics rely on the [sceneEye object](https://github.com/isetbio/isetbio/tree/master/isettools/sceneEye). This is a special type of optics that includes enough information to invoke the 3D ray tracing software.
-
-To create a new sceneEye object, call it with a string defining the PBRT scene you would like to render. For example:
-
-    myScene = sceneEye('numbersAtDepth');
-
-This constructor creates a new sceneEye object, myScene, of the "numbersAtDepth" scene.
-
-The sceneEye parameters you are likely to change are:
-
-* Where the eye is located within the scene, in millimeters (`myScene.eyePos`)
-* Where the eye is pointing in the scene, in millimeters (`myScene.eyeTo` and `myScene.eyeUp`)
-* Where the eye is accommodated, in diopters (`myScene.accommodation`)
-* The pupil diameter, in millimeters (`myScene.pupilDiameter`)
-* The FOV of the rendered retinal image and it's resolution (`myScene.fov` and `myScene.resolution`). Note that the retinal image can only be square, at the moment. 
-* The eccentricity of the retinal image (`myScene.eccentricity`).
-* The quality of the rendering (`myScene.numRays` and `myScene.numBounces`). These parameters lead to a tradeoff between speed and realism/noise in the final rendered image, and is a consequence of using 3D graphics ray-tracing. 
-
-These parameters are further described in the help documentation for sceneEye. Further details on on the parameters can be found in the [tutorial scripts](https://github.com/ISETCAM/iset3d/blob/master/sceneEyeTutorials). 
-
-After you have set the parameters, you can generate the retinal irradiance and render it as follows: 
-```
-piDockerConfig;                        % Makes sure docker environment is configured.
-myScene = sceneEye('numbersAtDepth');  % Create the sceneEye object and identify the scene
-oi = myScene.render;                   % Render it
-ieAddObject(oi); oiWindow;             % Bring up the OI window
-```
-
-# NOTES
-
-Eye movements
-
-Stereo simulations
-
-Accommodation simulations
-
-
-
-
-
-
-
+`sceneEye` is implemented in [ISET3D](https://github.com/ISET/iset3d)
+(`human/@sceneEye/`); ISETBio depends on it. ISETBio's own
+[`tutorials/sceneEye/`](https://github.com/isetbio/isetbio/tree/main/tutorials/sceneEye)
+scripts (`t_eyeIntro.m`, `t_eyeFOV.m`, `t_eyeFocalDistance.m`,
+`t_eyeDoF.m`) currently all carry `% SkipFile` and are not run by the
+routine tutorial test suite. Treat them as advanced reading rather than a
+tested first-run path; coordinate any changes with ISET3D.

@@ -1,60 +1,56 @@
-There are several types of data in the repository.  
+# ISETBio data
 
-The files of general interest are those used to experiment with the main ISETBIO code. We store these in the resources path, and we describe the organization and content of the data here.
+ISETBio uses two kinds of data: retinal mosaic data (cone and midget-RGC
+lattices, serialized mosaics, and pre-baked RGC circuits) needed to run
+current tutorials and models, and older scene/validation data collections.
 
-There is another collection of files that we use for software validation (unit testing).  Those are described in the validation web page and are in the validation path on the server.
+## Retinal mosaic data (current)
 
-Please contact one of us if you think you would like us to add to specific files to the repository. 
+Cone and midget-RGC mosaic data is no longer stored in the Git repository.
+It is published in the Stanford Digital Repository (SDR) as the
+**isetbio-mosaics** deposit (59 files, about 1.2 GB) and downloaded
+automatically the first time your code needs a given file.
 
-## Downloading data
+```matlab
+% A precomputed cone mosaic: 0.5 x 0.5 degrees at the fovea
+cm = mosaicLoad([0.5 0.5], [0 0]);
 
-The repository is open so that anyone can download data from the site.  We use the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox) client software to download files from the repository.  While that is an independent repository right now, we are considering placing RemoteDataToolbox within ISETBIO as a submodule.  For now, please download the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox) and put it on your Matlab path.
+% See what the deposit publishes
+mosaicLoad('list');
 
-Examples showing how to use the RemodataToolbox to download ISETBIO data are described on [its Wiki Page](https://github.com/isetbio/RemoteDataToolbox/wiki).
+% Pre-baked ON-midget-RGC circuits
+mRGCMosaic.listPrebakedMosaics();
+```
 
-## Simple test data
+Nothing special is required to use it - loading a mosaic works the way it
+always did. The first call for a given file pauses to download it; later
+calls read a verified, checksummed local copy cached under
+`isetbio/data/sdr/isetbio-mosaics/`. A file you generate yourself (e.g.,
+with `retinalattice.generatePatch`) always takes precedence over the
+downloaded copy.
 
-A range of stimuli are precomputed to help develop code and create some intuitions about how the algorithm is working. These are not validation data (see below); they are simple stimuli that we find useful for code development and testing to save you time when you evaluate new algorithms.  These include very simple stimuli to full, high-dynamic, spectral radiance data of natural scenes.
+The **Remote Data Toolbox** is no longer used for this data and should not
+be installed for this purpose.
 
-Our aspirations are to have standard stimuli precomputed for these purposes:
+For deposit contents, cache layout, checksum behavior, offline mirroring,
+and troubleshooting, see `docs/sdr-mosaic-data.md` in the
+[isetbio repository](https://github.com/isetbio/isetbio/blob/main/docs/sdr-mosaic-data.md).
 
-* [Irradiance data to test absorptions]()
-* [Dynamic absorption data to test outer segment]()
-* [Dynamic cone mosaic responses to test RGC](RGC-test-data)
+## Scene and validation data (older collections)
 
-## Natural scene spectral radiance data
+ISETBio and ISETCam also reference older curated collections that predate
+the SDR migration:
 
-We have created ISETBIO spectral radiance scenes of different natural scenes, people, and targets.  These were captured using different instruments over different wavelength regions.  These scene data can be downloaded from the server using the RemoteDataToolbox functions.
+* Hyperspectral and multispectral natural-scene radiance data (Manchester
+  and Stanford scene sets)
+* High-dynamic-range RGB scenes collected by Feng Xiao and Jeffrey DiCarlo
 
-**Hyperspectral** data were captured by narrowband sensors across the wavelength dimension. 
+These collections still exist, but their download mechanism is being
+updated along with the rest of ISETBio's data infrastructure; do not rely
+on the Remote Data Toolbox to fetch them. If you need one of these
+collections, check the current
+[ISETCam](https://github.com/ISET/isetcam) project for its supported data
+path, or contact the maintainers.
 
-* [2002 Manchester landscapes (400 - 720 nm)](http://www.imageval.com/2002-manchester-database/)
-* [2004 Manchester landscapes (400 - 720 nm)](http://www.imageval.com/manchester-2004-database/)
-* [2012 Stanford High Resolution Faces (415 – 915 nm)](http://www.imageval.com/scene-database-4-faces-1-meter/)
-* [2012 Stanford Low Resolution Faces (415 –  915 nm)](http://www.imageval.com/scene-database-4-faces-3-meters/)
-* [2012 Stanford Landscape (415 –  915 nm)](http://www.imageval.com/scene-database-4-landscape-scenes/)
-* [2012 Stanford Fruit and Vegetables (415 –  915 nm)](http://www.imageval.com/scene-database-4-fruit-and-vegetables/)
-
-**Multispectral** data were captured by multiple broadband sensors and then processed to estimate the wavelength representation. Typically the processing involves linear models and some assumptions about likely wavelength functions.
-
-* [2004 Stanford Faces, Fruit, Vegetables, Toys, Flowers, Color Checker (400 – 700 nm)](http://www.imageval.com/scene-database-1-400-700-nm/)
-* [2008 Stanford Faces (400 – 700 nm)](http://www.imageval.com/scene-database-2-400-700-nm/)
-* [2009 Stanford Fruit, Vegetables, Books, Color Targets (380 – 1068 nm)](http://www.imageval.com/scene-database-3-380-1080-nm/)
-
-## High dynamic range scenes
-
-We have placed HDR data collected by Feng Xiao and Jeff DiCarlo (Stanford) on the Maven server. 
-
-* [HDR RGB data](http://52.32.77.154/repository/isetbio/resources/scenes/hdr/)
-
-The acquisition methods are described in [this paper by Feng Xiao, Jeffrey M. DiCarlo, Peter B. Catrysse and Brian A. Wandell](http://scarlet.stanford.edu/~brian/papers/pdc/CIC10_Paper88.pdf). 
-
-Here is a page showing [thumbnails of the images and statistical summaries](http://scarlet.stanford.edu/~brian/hdr/hdr.html).  We will update this when we get a chance.
-
-We have these data, but they remain to be curated and uploaded.
-
-* 2004 HDR Multispectral Images (400-700 nm): Backlight person, Person in Shadow, Stanford Memorial Church Interior (To be curated)
-
-## Validation data
-
-See the [validation page](https://github.com/isetbio/isetbio/wiki/ISETBIO%20Validation).
+Validation (ground-truth test) data is described with the current test
+runners; see [Validation](Validation).

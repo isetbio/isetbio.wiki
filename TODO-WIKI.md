@@ -203,15 +203,47 @@ task rather than a wiki-only change.
 
 ### 4. Scenes, stimuli, retinal images, and optics
 
-- Consolidate `Scenes.md`, `Scene-pages.md`, `Scene-1.md`, `2D-scenes.md`, and
-  related object-documentation fragments around the current ISETCam pipeline.
-- Update `Retinal-image.md`, `Retinal-image-pages.md`, `OI-Sequences.md`, and
-  optical-image object pages using current `oi*` and `oiSequence` workflows.
-- Separate general ISETCam scene/OI mechanics from ISETBio-specific human
-  optics and retinal interpretation; link to ISETCam rather than duplicating
-  its API reference.
+**Decision (2026-08-23):** general scene and optical-image mechanics belong
+in the ISETCam wiki, not here, now that ISETBio requires ISETCam as a
+dependency. The ISETCam wiki has not been updated yet, so we cannot yet link
+to specific rewritten pages there - but the direction is to stop duplicating
+that material in ISETBio's wiki and instead keep only what is specific to
+ISETBio: human optics/wavefront calculations, retinal-irradiance
+interpretation, and how scenes/OIs feed ISETBio-specific models
+(cone mosaics, eye movements, RGC mosaics).
+
+- Do not describe generic scene creation, OI computation, or display/sensor
+  mechanics here; that is ISETCam pipeline material. Once the ISETCam wiki
+  is updated, link to it instead.
+- Consolidate `Scenes.md`, `Scene-pages.md`, `Scene-1.md`, `2D-scenes.md`,
+  `Retinal-image.md`, `Retinal-image-pages.md`, `OI-Sequences.md`, and
+  optical-image object-documentation fragments into a much shorter set of
+  pages (or a single page) that states what ISETBio adds on top of ISETCam,
+  and links out for the rest. Expect significant page count reduction here,
+  not a like-for-like rewrite.
+- Keep ISETBio-specific optics (human wavefront aberrations, adaptive-optics
+  measurements, retinal-image interpretation for biology) here; do not move
+  that to ISETCam.
 - Rewrite or redirect the PBRT-v3-era 3D pages using current ISET3D sceneEye
   documentation. Do not copy current Docker procedures into ISETBio's wiki.
+- Until the ISETCam wiki is updated, it is fine to link to the ISETCam
+  *repository* source (`https://github.com/ISET/isetcam`) for a mechanic that
+  has no wiki page yet, rather than leaving it undocumented or duplicating it
+  here.
+
+**Done (2026-08-23):** the ISET3D wiki has now been drafted
+(`https://github.com/ISET/iset3d/wiki`), so the 3D-rendering pages were
+updated ahead of the rest of this section. `3D-rendering.md` now only points
+to ISET3D (Getting Started, Recipe Workflow, Local/Remote rendering,
+sceneEye API) and no longer describes Docker/PBRT/cloud-rendering mechanics.
+`Human-optics-3d.md` keeps the ISETBio-specific content: what `sceneEye`
+computes for vision modeling (accommodation, pupil diameter, eccentricity),
+how the returned OI feeds ISETBio's cone/RGC pipeline, the paper citation,
+and current `% SkipFile` status of ISETBio's `tutorials/sceneEye/` scripts.
+`3D-Image-Formation.md`, an orphaned page duplicating both, is now a short
+redirect stub. Rule going forward: material about *rendering* a 3D scene
+belongs in the ISET3D wiki; material about the *human eye / retinal image*
+produced from it belongs here.
 
 ### 5. Cone mosaics and eye movements
 
@@ -312,15 +344,31 @@ task rather than a wiki-only change.
 9. **Sidebar and publication pass.** Rebuild navigation, run exact internal-link
    checks, validate source and image links, and perform newcomer walkthroughs.
 
+## Decisions (2026-08-23)
+
+- Scene/optical-image mechanics move conceptually to the ISETCam wiki (not
+  yet updated); ISETBio's wiki keeps only ISETBio-specific material. See
+  section 4 above.
+- The ISETBioLiveScript repository is being retired - the user is removing
+  the live scripts from that repository in favor of tutorials (and possibly
+  examples). Live-script references have been removed from this wiki's
+  navigation and `Live-Scripts.md` marked historical/retired.
+- The `isetvalidate` repository is not part of the current supported
+  workflow; do not reference it as a user or contributor dependency. Current
+  testing runs through `isetbioUnitTest`, `isetbioTutorialTest`, and
+  `isetbioExampleTest` in `validate/`.
+- Retinal mosaic data reliance on the SDR (`isetbio-mosaics` deposit) is
+  confirmed as the supported path; RemoteDataToolbox is retired for this
+  purpose (already reflected in `ISETBIO-data.md`).
+- Installation merged into Getting Started (resolves the open decision below
+  about whether they stay separate). `Installation.md` is now a short
+  redirect stub; the sidebar's separate `Installation` entry was removed.
+
 ## Open decisions
 
-- Whether Installation remains a separate page or becomes the first section of
-  Getting Started.
 - Whether topic pages should combine tutorials and examples, or whether
   Examples should remain fully parallel to Tutorials.
 - Which current tutorials should be reviewed and published to HTML first.
-- Whether the existing ISETBio Live Script wiki remains supported; if so,
-  verify ownership and current content before retaining it in navigation.
 - How much sceneEye setup belongs here versus links to the ISET3D wiki.
 - Whether the old `TODO.md` URL needs a redirect stub after this page's rename
   to `TODO-WIKI.md`. This planning file should remain excluded from normal wiki
