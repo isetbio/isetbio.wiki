@@ -67,3 +67,22 @@ ignore as a limitation of the preview tool.
 - Only resolves links to other pages in this same wiki repo; links into
   the main ISETBio code repository or external URLs are left untouched.
 - No live-reload; the loop is edit → re-run the script → refresh the tab.
+
+## Known non-issue: YouTube links "erroring" in VS Code
+
+If a YouTube link (e.g. `[text](https://youtu.be/VIDEO_ID)`) shows a
+player with "An error occurred. Please try again later." when viewed
+inside VS Code, this is not a broken link and not caused by
+`build_preview.py` (which does no video embedding at all - confirmed by
+inspecting the script). It's VS Code's own Markdown Preview auto-embedding
+bare video links into a player inside its webview, and that webview's
+sandbox/CSP breaks YouTube's player script. Plain GitHub wiki markdown
+never embeds an `<iframe>` player at all (GitHub strips iframes from wiki
+pages for security) - a video link there is always just a normal
+hyperlink that opens the video in the browser. Confirmed 2026-08-23: the
+same link that errored in a VS Code preview played fine both directly on
+youtube.com and on the pushed GitHub wiki page. Don't try to "fix" this by
+editing the markdown; verify instead by checking the link on the actual
+published GitHub wiki page, or via YouTube's oEmbed endpoint
+(`https://www.youtube.com/oembed?url=<video-url>&format=json`, which
+returns 200 with metadata for a public video).

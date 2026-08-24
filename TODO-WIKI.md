@@ -1,13 +1,49 @@
 # ISETBio wiki update plan
 
-Status: draft for review. No user-facing wiki pages have been rewritten yet.
-The wiki-maintenance skills were audited and updated as part of preparing this
-plan.
+Status: in progress. Home, Getting Started (merged with Installation),
+Architecture, Data, 3D rendering/Human optics 3D, the "For Developers"
+section, the video pages, and initial sidebar/navigation cleanup have been
+rewritten and pushed. Tutorials, Examples, Cone mosaic/Eye movements
+content, RGC content, and the developer/documentation-standards pages
+(Class/Function/Tutorial-Documentation) are still pending.
 
 Scope: reorganize the ISETBio wiki around a current, task-oriented learning
 path; replace obsolete APIs and repository paths; curate tutorials and examples
 from the updated `../isetbio` repository; document current data and testing
 workflows; and preserve useful older material as clearly marked history.
+
+## Next session
+
+- **Illustrate tutorial computations with `iePublish`.** Use `iePublish`
+  (in ISETCam, `utility/iePublish.m`, shared across the ISET toolboxes) to
+  render a few of ISETBio's tutorial computations as published HTML for
+  the wiki, rather than only linking `.m` source. First candidate: creating
+  a `cMosaic` and rendering an image onto it (the `t_cMosaicBasic.m` /
+  existing `t_cMosaicBasic.html` territory from the tutorial table in
+  section 2 above) - confirm whether to republish that tutorial with
+  `iePublish` or treat it as an example of the pattern to apply to other
+  tutorials. See the `tutorial-example-authoring` skill in the ISETBio
+  repository for current publication guidance before generating new HTML.
+
+  Three more computations to illustrate the same way, each with a
+  candidate source tutorial checked against the current repository:
+
+  - **A stimulus with an eye-movement pattern.**
+    `tutorials/eyemovement/t_fixationalEM.m` is the basic starting point
+    (not `SkipFile`). `t_fixationalEyeMovementsAndConeMosaicVideo.m` is a
+    closer match to "stimulus + eye movements" but currently carries
+    `% SkipFile` - review it before using it as a published illustration.
+  - **A simple RGC calculation.**
+    `tutorials/mrgc/t_mRGCMosaicBasicComputation.m` looks like the
+    simplest compute-oriented mRGC tutorial, but it currently carries
+    `% SkipFile` like the rest of `tutorials/mrgc/` (see section 7 above)
+    - confirm it actually runs before treating it as a first-copy example,
+    or pick a smaller hand-built calculation instead.
+  - **Foveal vs. peripheral cone mosaic responses.**
+    `tutorials/cmosaic/t_cMosaicOffAxis.m` and
+    `tutorials/cmosaicrect/t_cmosaicRectSizeEccentricity.m` (which already
+    has a published `.html`) both look like direct matches and neither is
+    `SkipFile`.
 
 ## Working principles
 
