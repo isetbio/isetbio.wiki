@@ -65,7 +65,7 @@ and troubleshooting, see `docs/sdr-mosaic-data.md` in the
 Scene and image data sets (hyperspectral and multispectral natural scenes,
 HDR collections, and similar) are managed through ISETCam, using the same
 `ieWebGet` mechanism underneath. See the
-[ISETCam wiki's data page](https://github.com/ISET/isetcam/wiki/Spectral-scene-database).
+[ISETCam wiki's data page](https://github.com/ISET/isetcam/wiki/Spectral-Scene-Data).
 
 Validation (ground-truth test) data is described with the current test
 runners; see [Validation](Validation).

@@ -11,7 +11,7 @@ spectral irradiance image. That machinery, and its object/structure APIs,
 are documented in the
 [ISETCam wiki](https://github.com/ISET/isetcam/wiki) (see
 [Scene radiance](https://github.com/ISET/isetcam/wiki/Scene-radiance) and
-[Optics models](https://github.com/ISET/isetcam/wiki/Optics-Models)) rather
+[Optics and optical images](https://github.com/ISET/isetcam/wiki/Optics-and-Optical-Images)) rather
 than duplicated here.
 
 ### Optics specific to human vision

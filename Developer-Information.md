@@ -8,7 +8,7 @@ family of toolboxes (ISETCam, ISETBio, ISET3d): the `create`/`get`/`set`/
 `compute`/`plot`/`window` pattern, `nounVerb` function naming, the `ie`-
 prefixed namespace, and the `ieAddObject`/`ieGetObject` data-management
 functions. These are documented in the
-[ISETCam wiki's Programming page](https://github.com/ISET/isetcam/wiki/Programming).
+[ISETCam wiki's Programming Conventions page](https://github.com/ISET/isetcam/wiki/Programming-Conventions).
 
 **Note:** a single, canonical "For Developers" home for all ISET toolboxes
 is planned for the ISETCam wiki, but has not been written yet. Until it
