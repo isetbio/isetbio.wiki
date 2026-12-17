@@ -15,15 +15,19 @@ results = eyemovementUnitTest;
 results = opticalimageUnitTest;
 ```
 
-Tutorial and example scripts have their own runners, which discover `t_*`
-and `s_*` files:
+Tutorial and sample scripts have their own runners, which discover `t_*`
+and `s_*` files. A "sample" is a code sample: a standalone `s_*.m` program
+in `samples/`. That directory was called `examples/`, and its runner
+`isetbioExampleTest`, until December 2026; those names no longer exist.
+"Example" now refers only to the runnable code blocks under an `Examples:`
+comment inside a source file, which these runners do not execute.
 
 ```matlab
 tutorialRun = isetbioTutorialTest;
-exampleRun  = isetbioExampleTest;
+sampleRun  = isetbioSampleTest;
 
 run = isetbioTutorialTest('selection', 't_cMosaicBasic');
-run = isetbioExampleTest('selection', 's_matlabConv2');
+run = isetbioSampleTest('selection', 's_matlabConv2');
 ```
 
 The script runners also have a core mode, the default, and a full mode:

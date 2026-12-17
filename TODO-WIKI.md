@@ -3,12 +3,12 @@
 Status: in progress. Home, Getting Started (merged with Installation),
 Architecture, Data, 3D rendering/Human optics 3D, the "For Developers"
 section, the video pages, and initial sidebar/navigation cleanup have been
-rewritten and pushed. Tutorials, Examples, Cone mosaic/Eye movements
+rewritten and pushed. Tutorials, Samples, Cone mosaic/Eye movements
 content, RGC content, and the developer/documentation-standards pages
 (Class/Function/Tutorial-Documentation) are still pending.
 
 Scope: reorganize the ISETBio wiki around a current, task-oriented learning
-path; replace obsolete APIs and repository paths; curate tutorials and examples
+path; replace obsolete APIs and repository paths; curate tutorials and samples
 from the updated `../isetbio` repository; document current data and testing
 workflows; and preserve useful older material as clearly marked history.
 
@@ -22,7 +22,7 @@ workflows; and preserve useful older material as clearly marked history.
   existing `t_cMosaicBasic.html` territory from the tutorial table in
   section 2 above) - confirm whether to republish that tutorial with
   `iePublish` or treat it as an example of the pattern to apply to other
-  tutorials. See the `tutorial-example-authoring` skill in the ISETBio
+  tutorials. See the `tutorial-sample-authoring` skill in the ISETBio
   repository for current publication guidance before generating new HTML.
 
   Three more computations to illustrate the same way, each with a
@@ -49,7 +49,7 @@ workflows; and preserve useful older material as clearly marked history.
 
 ## Working principles
 
-- Treat `../isetbio` as the source of truth for APIs, tutorials, examples,
+- Treat `../isetbio` as the source of truth for APIs, tutorials, samples,
   data loading, and tests. Its default branch is currently `main`.
 - Keep durable user orientation in the wiki. Link to current source, repository
   docs, and task-specific skills for operational and implementation detail.
@@ -72,9 +72,9 @@ This plan was prepared against the local repositories on 2026-08-23.
 
 - `isetbio` default branch: `main`.
 - ISETCam is a required dependency and supplies shared utilities such as
-  `ieInit`, `ieTestReport`, and the tutorial/example execution machinery.
+  `ieInit`, `ieTestReport`, and the tutorial/sample execution machinery.
 - Current public test runners are `isetbioUnitTest`, `isetbioTutorialTest`, and
-  `isetbioExampleTest` under `validate/`. Focused runners exist for cones, eye
+  `isetbioSampleTest` under `validate/`. Focused runners exist for cones, eye
   movements, ganglion cells, optical images, and data.
 - Current cone-mosaic workflows center on `cMosaic`; `coneMosaicRect` remains
   available. `coneMosaicHex` should leave the active learning path.
@@ -164,7 +164,7 @@ Tutorials
   Eye movements
   Outer-segment current
   Retinal ganglion-cell mosaics
-Examples
+Samples
 Core Models
   Scenes, stimuli, and optical images
   Human optics and wavefronts
@@ -179,9 +179,9 @@ Developer Information
 Legacy Reference
 ```
 
-`Tutorials` and `Examples` should be separate because the current ISETBio
+`Tutorials` and `Samples` should be separate because the current ISETBio
 authoring convention distinguishes short teaching scripts (`tutorials/`) from
-longer adaptable analyses (`examples/`). Topic pages can link to both where
+longer adaptable analyses (`samples/`). Topic pages can link to both where
 that is clearer than maintaining two fully parallel hierarchies.
 
 ## Page plans
@@ -230,15 +230,15 @@ The repository's `tutorials/Contents.m` should eventually become a real
 catalogue or point to generated documentation, but that is an ISETBio source
 task rather than a wiki-only change.
 
-### 3. Examples
+### 3. Samples
 
-- Add an `Examples.md` index explaining that examples are longer, adaptable
+- Add a `Samples.md` index explaining that samples are longer, adaptable
   workflows rather than introductory lessons.
-- Curate representative examples for cone mosaics, human optics, eye
+- Curate representative samples for cone mosaics, human optics, eye
   movements, outer segments, recipes, sceneEye, and ISET3D integration.
-- Verify every example with `isetbioExampleTest` status before recommending it.
+- Verify every sample with `isetbioSampleTest` status before recommending it.
 - Mark resource-heavy, skipped, publication-specific, or exploratory scripts.
-- Avoid presenting the entire `examples/` directory as a flat list; link its
+- Avoid presenting the entire `samples/` directory as a flat list; link its
   source directory for completeness.
 
 ### 4. Scenes, stimuli, retinal images, and optics
@@ -341,7 +341,7 @@ produced from it belongs here.
 
 - Replace `Validation.md` and `Installation-and-Configuration-for-Validation.md`
   with a `Testing.md` page centered on:
-  `isetbioUnitTest`, `isetbioTutorialTest`, and `isetbioExampleTest`.
+  `isetbioUnitTest`, `isetbioTutorialTest`, and `isetbioSampleTest`.
 - Explain focused subsystem runners, `core` versus `full`/`FullOnly`,
   `selection`, `start`, `% SkipFile`, checkpoint output, and `ieTestReport` only
   to the depth useful to users and contributors.
@@ -355,7 +355,7 @@ produced from it belongs here.
 ### 10. Developer and historical material
 
 - Refresh `Developer-Information.md` around current repository instructions,
-  skills, testing, documentation, and tutorial/example authoring.
+  skills, testing, documentation, and tutorial/sample authoring.
 - Review `Class-Documentation.md`, `Function-Documentation.md`,
   `Tutorial-Documentation.md`, naming guidance, commit hooks, and old internal
   architecture pages. Keep only guidance that still matches current practice.
@@ -374,7 +374,7 @@ produced from it belongs here.
    data page early because first-run behavior depends on it.
 4. **Tutorials.** Build the curated landing page, review each opening script,
    and add HTML preview links where published files exist.
-5. **Examples.** Add a separate curated index after the tutorial path is clear.
+5. **Samples.** Add a separate curated index after the tutorial path is clear.
 6. **Core model pages.** Update scenes/OI/optics, cone mosaics, eye movements,
    outer segments, and mRGC mosaics one topic at a time.
 7. **Testing.** Replace the validation pages after resolving the missing
@@ -391,12 +391,12 @@ produced from it belongs here.
   section 4 above.
 - The ISETBioLiveScript repository is being retired - the user is removing
   the live scripts from that repository in favor of tutorials (and possibly
-  examples). Live-script references have been removed from this wiki's
+  samples). Live-script references have been removed from this wiki's
   navigation and `Live-Scripts.md` marked historical/retired.
 - The `isetvalidate` repository is not part of the current supported
   workflow; do not reference it as a user or contributor dependency. Current
   testing runs through `isetbioUnitTest`, `isetbioTutorialTest`, and
-  `isetbioExampleTest` in `validate/`.
+  `isetbioSampleTest` in `validate/`.
 - Retinal mosaic data reliance on the SDR (`isetbio-mosaics` deposit) is
   confirmed as the supported path; RemoteDataToolbox is retired for this
   purpose (already reflected in `ISETBIO-data.md`).
@@ -428,7 +428,7 @@ produced from it belongs here.
   already exists and is current) rather than duplicating them.
   `Developer-Information.md` rewritten as a short landing page on this
   basis. `Validation.md` rewritten around the current `isetbioUnitTest`/
-  `isetbioTutorialTest`/`isetbioExampleTest` runners (retiring the
+  `isetbioTutorialTest`/`isetbioSampleTest` runners (retiring the
   RemoteDataToolbox/UnitTestToolbox/`ieValidateFullAll` content - confirmed
   those functions no longer exist in the current source). `CommitHooks.md`
   marked historical (2014-era paths) rather than rewritten, since a current
@@ -439,8 +439,8 @@ produced from it belongs here.
 
 ## Open decisions
 
-- Whether topic pages should combine tutorials and examples, or whether
-  Examples should remain fully parallel to Tutorials.
+- Whether topic pages should combine tutorials and samples, or whether
+  Samples should remain fully parallel to Tutorials.
 - Which current tutorials should be reviewed and published to HTML first.
 - How much sceneEye setup belongs here versus links to the ISET3D wiki.
 - Whether the old `TODO.md` URL needs a redirect stub after this page's rename
@@ -453,7 +453,7 @@ produced from it belongs here.
 - Sidebar targets correspond exactly to page filenames.
 - Source links use the confirmed default branch and `blob` versus `tree`
   correctly; published HTML links use `htmlpreview.github.io`.
-- Every cited tutorial/example exists and its skip/dependency status is stated
+- Every cited tutorial/sample exists and its skip/dependency status is stated
   accurately.
 - No active page directs users to RemoteDataToolbox, retired `isettools/`
   paths, `coneMosaicHex`, legacy RGC APIs, or removed tutorial names as a

@@ -19,7 +19,7 @@ version exists.
 ## Testing
 
 ISETBio uses ISETCam's shared test engine. `isetbioUnitTest` runs the core
-unit suite; `isetbioTutorialTest` and `isetbioExampleTest` run the teaching
+unit suite; `isetbioTutorialTest` and `isetbioSampleTest` run the teaching
 scripts. See [Validation](Validation) and the `matlab-testing` skill in the
 ISETBio repository for details.
 

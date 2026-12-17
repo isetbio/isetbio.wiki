@@ -27,7 +27,7 @@ Research projects built on ISETBio:
 > here are no longer part of the supported ISETBio workflow. Mosaic data is
 > now fetched on demand from the Stanford Digital Repository; see
 > [ISETBIO-data](ISETBIO-data). Testing now uses `isetbioUnitTest`,
-> `isetbioTutorialTest`, and `isetbioExampleTest` under `validate/`; the
+> `isetbioTutorialTest`, and `isetbioSampleTest` under `validate/`; the
 > [Validation](Validation) page describing this is being updated.
 
 ## Related links
