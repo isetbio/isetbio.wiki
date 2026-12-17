@@ -31,14 +31,16 @@ workflows; and preserve useful older material as clearly marked history.
   - **A stimulus with an eye-movement pattern.**
     `tutorials/eyemovement/t_fixationalEM.m` is the basic starting point
     (not `SkipFile`). `t_fixationalEyeMovementsAndConeMosaicVideo.m` is a
-    closer match to "stimulus + eye movements" but currently carries
-    `% SkipFile` - review it before using it as a published illustration.
+    closer match to "stimulus + eye movements". It no longer carries
+    `% SkipFile` and runs in every pass (2026-12) - review its output
+    before using it as a published illustration.
   - **A simple RGC calculation.**
     `tutorials/mrgc/t_mRGCMosaicBasicComputation.m` looks like the
-    simplest compute-oriented mRGC tutorial, but it currently carries
-    `% SkipFile` like the rest of `tutorials/mrgc/` (see section 7 above)
-    - confirm it actually runs before treating it as a first-copy example,
-    or pick a smaller hand-built calculation instead.
+    simplest compute-oriented mRGC tutorial. Like most of
+    `tutorials/mrgc/` it now carries `% SkipUnlessFull` and passes in a
+    full-mode run (2026-12; see section 7 above) - inspect its output
+    before treating it as a first-copy example, or pick a smaller
+    hand-built calculation instead.
   - **Foveal vs. peripheral cone mosaic responses.**
     `tutorials/cmosaic/t_cMosaicOffAxis.m` and
     `tutorials/cmosaicrect/t_cmosaicRectSizeEccentricity.m` (which already
@@ -89,8 +91,10 @@ This plan was prepared against the local repositories on 2026-08-23.
   `t_cmosaicRectSizeEccentricity.html`. `t_cMosaicHarmonic.html` has no matching
   current `.m` tutorial and should be reviewed as a potentially stale artifact
   before the wiki links it.
-- Every current mRGC tutorial and every routine `tutorials/sceneEye/t_eye*.m`
-  tutorial carries `% SkipFile`. They can still be useful reading material,
+- Every routine `tutorials/sceneEye/t_eye*.m` tutorial carries `% SkipFile`.
+  As of 2026-12, ten mRGC tutorials carry `% SkipUnlessFull` and pass in
+  `isetbioTutorialTest('mode','full')`; `t_mRGCMosaicSynthesizeAtStage1.m`
+  still carries `% SkipFile`. They can still be useful reading material,
   but the wiki must not present them as ordinary, tested first-run tutorials.
 - The current `tutorials/Contents.m` is only a short directory-level comment,
   not yet the promised complete tutorial catalogue.
@@ -205,11 +209,11 @@ curated paths based on files that exist now. Candidate starting points:
 | Topic | Suggested opening | Follow-on material | Notes |
 | --- | --- | --- | --- |
 | Cone mosaics | `tutorials/cmosaic/t_cMosaicBasic.m` | `t_cMosaicPlots.m`, `t_cMosaicGenerate.m`, `t_cMosaicOffAxis.m` | Basic and plotting tutorials already have HTML |
-| Eye movements | `tutorials/eyemovement/t_fixationalEM.m` | `t_fixationalEyeMovementsTypes.m`, `t_fixationalEyeMovementsCharacterize.m` | Avoid the skipped video tutorial as the first link |
+| Eye movements | `tutorials/eyemovement/t_fixationalEM.m` | `t_fixationalEyeMovementsTypes.m`, `t_fixationalEyeMovementsCharacterize.m` | The video tutorial now runs in every pass (2026-12), but is still not the best first link |
 | Outer segments | `tutorials/outersegment/t_linearFilters.m` | `t_osLinearize.m`, `t_osFoveaPeriphery.m`, `t_osNoise.m` | Explain linear vs. biophysical models |
 | Optical-image sequences | `tutorials/oisequences/t_oiSequence.m` | `t_oisCreate.m`, `t_oisHarmonic.m` | Current dynamic retinal-image path |
 | Human optics | `tutorials/optics/t_humanLineSpreadOI.m` | wavefront and adaptive-optics tutorials | Separate ISETCam-owned general optics from ISETBio-specific human calculations |
-| mRGC mosaics | `tutorials/mrgc/t_mRGCMosaicBasic.m` | compute, inspect, visualize, checkerboard, dynamic, synthesis | All currently skipped; label this path advanced until reviewed |
+| mRGC mosaics | `tutorials/mrgc/t_mRGCMosaicBasic.m` | compute, inspect, visualize, checkerboard, dynamic, synthesis | Run only in full mode (`% SkipUnlessFull`, 2026-12); label this path advanced until reviewed |
 | sceneEye | `tutorials/sceneEye/t_eyeIntro.m` | FOV, focal distance, depth of field | All currently skipped; coordinate setup and ownership with ISET3D |
 
 For each cited tutorial:
